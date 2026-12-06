@@ -10,6 +10,10 @@
     "A Host not listed under 'hosts' falls back to 'default'. 'default' is empty,",
     "so the service FAILS CLOSED: an unknown Host answers nothing.",
     "",
+    "A renamed or moved repo keeps its OLD name next to its new one, so README badges on",
+    "either name keep working (GitHub redirects the old name). The seed script collapses",
+    "such aliases to GitHub's canonical full_name, so the UI lists the repo once.",
+    "",
     "Changing this file requires an image rebuild (the UI data is baked at build time).",
     "For an emergency runtime-only override, set ALLOWLIST_FILE to a mounted ConfigMap."
   ],
@@ -22,10 +26,16 @@
       "ever-co/ever-teams",
       "ever-co/ever-rec",
       "ever-co/ever-demand",
-      "ever-co/ever-traduora"
+      "ever-co/ever-traduora",
+      "ever-co/gauzy",
+      "ever-co/teams",
+      "ever-co/rec",
+      "ever-co/demand",
+      "ever-co/traduora"
     ],
 
     "stats-github.ever.works": [
+      "ever-co/works",
       "ever-co/ever-works",
       "ever-works/ever-works",
       "ever-works/directory-web-template",

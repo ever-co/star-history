@@ -209,6 +209,10 @@ const wanted = [...new Set(Object.values(allowlist.hosts ?? {}).flat().map((r) =
 console.log(`Seeding gh/data from ${wanted.length} allowlisted repos…`);
 
 const collected = [];
+// A renamed or moved repo is allowlisted under its old AND new name (so badges on either keep
+// working). GitHub resolves both to one canonical full_name; collect each repo once, or it
+// would appear twice in the leaderboard and count twice in its owner's rank and "#n of N".
+const seen = new Set();
 for (const name of wanted) {
   process.stdout.write(`  ${name} … `);
   let meta;
@@ -231,15 +235,25 @@ for (const name of wanted) {
     console.log("skipped (private)");
     continue;
   }
+  const canonical = meta.full_name.toLowerCase();
+  if (seen.has(canonical)) {
+    console.log(`skipped (alias of ${meta.full_name})`);
+    continue;
+  }
+  seen.add(canonical);
   const sinceISO = new Date(NOW.getTime() - 8 * WEEK_MS).toISOString().slice(0, 10);
-  const prev = previous.get(name.toLowerCase());
+  // The previous run may have stored the repo under its old name (before a rename).
+  const prev = previous.get(canonical) ?? previous.get(name.toLowerCase());
+  // Fetch every metric by the canonical name: search (`repo:<old name>`) does not follow
+  // renames and answers 422, which would freeze that metric at the previous run's value.
+  const repo = meta.full_name;
   const [stars, contributors, issues_closed, issues_closed_week, pushes] = await Promise.all([
-    metric(name, "new stars", () => newStars(name),
+    metric(repo, "new stars", () => newStars(repo),
       prev && { week: prev.weekly?.new_stars, eightWeeks: prev.window_8w?.new_stars }),
-    metric(name, "contributors", () => countViaLastPage(`/repos/${name}/contributors`), prev?.contributors_count),
-    metric(name, "issues closed (8 weeks)", () => issuesClosedSince(name, sinceISO), prev?.window_8w?.issues_closed),
-    metric(name, "issues closed (week)", () => issuesClosedLastWeek(name), prev?.weekly?.issues_closed),
-    metric(name, "commits", () => commits(name),
+    metric(repo, "contributors", () => countViaLastPage(`/repos/${repo}/contributors`), prev?.contributors_count),
+    metric(repo, "issues closed (8 weeks)", () => issuesClosedSince(repo, sinceISO), prev?.window_8w?.issues_closed),
+    metric(repo, "issues closed (week)", () => issuesClosedLastWeek(repo), prev?.weekly?.issues_closed),
+    metric(repo, "commits", () => commits(repo),
       prev && { week: prev.weekly?.pushes, eightWeeks: prev.window_8w?.pushes }),
   ]);
 

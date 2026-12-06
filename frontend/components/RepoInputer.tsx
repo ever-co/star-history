@@ -96,7 +96,7 @@ export default function RepoInputer({ setChartVisibility }: RepoInputerProps) {
         // Ever fork: upstream defaulted an empty input to "star-history/star-history",
         // which is not on any of our allowlists and would come back 403. Ask instead.
         if (rawRepos === "") {
-            toast.warn("Enter a repository, e.g. ever-co/ever-gauzy")
+            toast.warn("Enter a repository, e.g. ever-co/gauzy")
             return
         }
 
@@ -231,7 +231,7 @@ export default function RepoInputer({ setChartVisibility }: RepoInputerProps) {
                     onChange={(e) => setState((prev) => ({ ...prev, repo: e.target.value }))}
                     className="h-10 w-auto grow shrink bg-transparent px-5 text-sm text-gray-800 outline-none placeholder:text-gray-400 dark:text-gray-100 dark:placeholder:text-gray-500"
                     type="text"
-                    placeholder={state.repos.length > 0 ? "…add another repository" : "owner/repo — e.g. ever-co/ever-gauzy"}
+                    placeholder={state.repos.length > 0 ? "…add another repository" : "owner/repo — e.g. ever-co/gauzy"}
                     onPaste={handleInputerPasted}
                     onKeyDown={handleInputerKeyDown}
                 />
