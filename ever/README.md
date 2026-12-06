@@ -117,6 +117,11 @@ cache. Rules:
 - **Every** repo in a multi-repo request must be allowed, or the whole request is rejected.
 - Corrupt JSON refuses to start rather than falling open.
 - No allowlist file at all → allowlist disabled, upstream behaviour.
+- A renamed or moved repo is listed under its **old and new** name (2026-12-06: `ever-co/ever-gauzy` →
+  `ever-co/gauzy` and the other product repos, `ever-works/ever-works` → `ever-co/works`), so a README badge on
+  either name keeps working. Charts fetch by the requested name and GitHub redirects an old one, so the curve
+  is the same. `ever/seed-gh-data.mjs` collapses aliases to GitHub's canonical `full_name`, so the UI lists
+  each repo once.
 
 Editing the allowlist needs an image rebuild, because the UI's leaderboard and autocomplete are
 baked at build time from the same file. For an emergency runtime-only change, point
