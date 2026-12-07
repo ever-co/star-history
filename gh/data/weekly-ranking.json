@@ -1,60 +1,50 @@
 {
-  "updated_at": "2026-11-06",
+  "updated_at": "2026-12-07",
   "repos": [
     {
-      "name": "ever-co/ever-gauzy",
-      "new_stars": 45,
-      "stars_total": 8705
+      "name": "ever-co/gauzy",
+      "new_stars": 25,
+      "stars_total": 8931
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "new_stars": 10,
-      "stars_total": 79
-    },
-    {
-      "name": "ever-co/ever-works",
-      "new_stars": 6,
-      "stars_total": 189
-    },
-    {
-      "name": "ever-co/ever-works",
-      "new_stars": 6,
-      "stars_total": 189
-    },
-    {
-      "name": "ever-co/ever-teams",
-      "new_stars": 3,
-      "stars_total": 602
-    },
-    {
-      "name": "ever-co/ever-demand",
-      "new_stars": 2,
-      "stars_total": 1870
-    },
-    {
-      "name": "ever-works/awesome-time-tracking",
-      "new_stars": 2,
-      "stars_total": 240
+      "new_stars": 9,
+      "stars_total": 136
     },
     {
       "name": "ever-works/awesome-mcp-servers",
-      "new_stars": 2,
-      "stars_total": 130
+      "new_stars": 3,
+      "stars_total": 142
     },
     {
-      "name": "ever-works/awesome-rust-ai-libraries",
+      "name": "ever-co/teams",
       "new_stars": 2,
-      "stars_total": 24
+      "stars_total": 613
     },
     {
-      "name": "ever-co/ever-rec",
+      "name": "ever-co/works",
+      "new_stars": 2,
+      "stars_total": 206
+    },
+    {
+      "name": "ever-co/demand",
       "new_stars": 1,
-      "stars_total": 35
+      "stars_total": 1873
     },
     {
-      "name": "ever-co/ever-traduora",
+      "name": "ever-works/awesome-time-tracking",
+      "new_stars": 1,
+      "stars_total": 242
+    },
+    {
+      "name": "ever-co/traduora",
       "new_stars": 0,
-      "stars_total": 2139
+      "stars_total": 2138
+    },
+    {
+      "name": "ever-co/rec",
+      "new_stars": 0,
+      "stars_total": 36
     },
     {
       "name": "ever-works/awesome-vector-databases",
@@ -62,9 +52,14 @@
       "stars_total": 29
     },
     {
+      "name": "ever-works/awesome-rust-ai-libraries",
+      "new_stars": 0,
+      "stars_total": 26
+    },
+    {
       "name": "ever-works/directory-web-template",
       "new_stars": 0,
-      "stars_total": 20
+      "stars_total": 22
     },
     {
       "name": "ever-works/awesome-starters",

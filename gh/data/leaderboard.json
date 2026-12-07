@@ -1,45 +1,41 @@
 {
-  "updated_at": "2026-11-06",
+  "updated_at": "2026-12-07",
   "repos": [
     {
-      "name": "ever-co/ever-gauzy",
-      "stars_total": 8705
+      "name": "ever-co/gauzy",
+      "stars_total": 8931
     },
     {
-      "name": "ever-co/ever-traduora",
-      "stars_total": 2139
+      "name": "ever-co/traduora",
+      "stars_total": 2138
     },
     {
-      "name": "ever-co/ever-demand",
-      "stars_total": 1870
+      "name": "ever-co/demand",
+      "stars_total": 1873
     },
     {
-      "name": "ever-co/ever-teams",
-      "stars_total": 602
+      "name": "ever-co/teams",
+      "stars_total": 613
     },
     {
       "name": "ever-works/awesome-time-tracking",
-      "stars_total": 240
+      "stars_total": 242
     },
     {
-      "name": "ever-co/ever-works",
-      "stars_total": 189
-    },
-    {
-      "name": "ever-co/ever-works",
-      "stars_total": 189
+      "name": "ever-co/works",
+      "stars_total": 206
     },
     {
       "name": "ever-works/awesome-mcp-servers",
-      "stars_total": 130
+      "stars_total": 142
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 79
+      "stars_total": 136
     },
     {
-      "name": "ever-co/ever-rec",
-      "stars_total": 35
+      "name": "ever-co/rec",
+      "stars_total": 36
     },
     {
       "name": "ever-works/awesome-vector-databases",
@@ -47,11 +43,11 @@
     },
     {
       "name": "ever-works/awesome-rust-ai-libraries",
-      "stars_total": 24
+      "stars_total": 26
     },
     {
       "name": "ever-works/directory-web-template",
-      "stars_total": 20
+      "stars_total": 22
     },
     {
       "name": "ever-works/awesome-starters",

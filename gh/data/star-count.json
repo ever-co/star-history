@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-06",
+  "updated_at": "2026-12-07",
   "tiers": [
     {
       "threshold": 0,
       "label": "all",
-      "count": 21
+      "count": 20
     },
     {
       "threshold": 10,
       "label": "10+",
-      "count": 13
+      "count": 12
     },
     {
       "threshold": 100,
