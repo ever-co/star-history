@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 25,
-      "stars_total": 8931
+      "new_stars": 23,
+      "stars_total": 8933
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 9,
-      "stars_total": 136
+      "stars_total": 139
+    },
+    {
+      "name": "ever-co/works",
+      "new_stars": 3,
+      "stars_total": 207
     },
     {
       "name": "ever-works/awesome-mcp-servers",
@@ -20,11 +25,6 @@
       "name": "ever-co/teams",
       "new_stars": 2,
       "stars_total": 613
-    },
-    {
-      "name": "ever-co/works",
-      "new_stars": 2,
-      "stars_total": 206
     },
     {
       "name": "ever-co/demand",
