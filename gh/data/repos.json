@@ -4,7 +4,7 @@
     {
       "name": "ever-co/gauzy",
       "owner": "ever-co",
-      "stars_total": 8936,
+      "stars_total": 8937,
       "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
       "language": "TypeScript",
       "topics": [
@@ -31,20 +31,20 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://gauzy.co",
-      "forks_count": 1372,
-      "open_issues_count": 159,
+      "forks_count": 1373,
+      "open_issues_count": 160,
       "created_at": "2019-06-02T09:47:13Z",
       "archived": false,
-      "size": 341647,
+      "size": 345527,
       "weekly": {
-        "new_stars": 25,
-        "pushes": 293,
+        "new_stars": 21,
+        "pushes": 245,
         "issues_closed": 0
       },
       "contributors_count": 95,
       "window_8w": {
-        "new_stars": 629,
-        "pushes": 8096,
+        "new_stars": 621,
+        "pushes": 7742,
         "issues_closed": 450
       },
       "rank": 1,
@@ -83,19 +83,19 @@
       "license": "AGPL-3.0",
       "homepage": "https://traduora.co",
       "forks_count": 225,
-      "open_issues_count": 102,
+      "open_issues_count": 101,
       "created_at": "2019-03-05T07:46:09Z",
       "archived": false,
-      "size": 16252,
+      "size": 16081,
       "weekly": {
         "new_stars": 0,
-        "pushes": 40,
+        "pushes": 41,
         "issues_closed": 0
       },
       "contributors_count": 38,
       "window_8w": {
         "new_stars": 2,
-        "pushes": 330,
+        "pushes": 333,
         "issues_closed": 3
       },
       "rank": 2,
@@ -147,7 +147,7 @@
       "size": 39154,
       "weekly": {
         "new_stars": 2,
-        "pushes": 16,
+        "pushes": 12,
         "issues_closed": 0
       },
       "contributors_count": 29,
@@ -198,7 +198,7 @@
       "size": 133796,
       "weekly": {
         "new_stars": 3,
-        "pushes": 507,
+        "pushes": 500,
         "issues_closed": 3
       },
       "contributors_count": 46,
@@ -222,7 +222,7 @@
     {
       "name": "ever-works/awesome-time-tracking",
       "owner": "ever-works",
-      "stars_total": 242,
+      "stars_total": 244,
       "description": "Time Tracking - Software, Methodologies and Practices - https://timetrack.ever.works",
       "language": null,
       "topics": [
@@ -250,13 +250,13 @@
       "archived": false,
       "size": 6575,
       "weekly": {
-        "new_stars": 1,
+        "new_stars": 3,
         "pushes": 1,
         "issues_closed": 4
       },
       "contributors_count": 5,
       "window_8w": {
-        "new_stars": 8,
+        "new_stars": 10,
         "pushes": 10,
         "issues_closed": 4
       },
@@ -264,7 +264,7 @@
       "total_repos": 14,
       "attributes": {
         "stars": 48,
-        "new_stars": 26,
+        "new_stars": 28,
         "pushes": 32,
         "contributors": 29,
         "issues_closed": 23,
@@ -288,30 +288,67 @@
       "license": "AGPL-3.0",
       "homepage": "https://ever.works",
       "forks_count": 32,
-      "open_issues_count": 4,
+      "open_issues_count": 3,
       "created_at": "2025-01-06T16:50:16Z",
       "archived": false,
-      "size": 233383,
+      "size": 233542,
       "weekly": {
         "new_stars": 3,
-        "pushes": 251,
+        "pushes": 248,
         "issues_closed": 0
       },
       "contributors_count": 10,
       "window_8w": {
-        "new_stars": 40,
-        "pushes": 3269,
+        "new_stars": 39,
+        "pushes": 3279,
         "issues_closed": 6
       },
       "rank": 5,
       "total_repos": 6,
       "attributes": {
         "stars": 46,
-        "new_stars": 44,
+        "new_stars": 43,
         "pushes": 100,
         "contributors": 39,
         "issues_closed": 28,
         "forks": 35
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-startup-books",
+      "owner": "ever-works",
+      "stars_total": 143,
+      "description": "A curated list of books for Startups",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://startup-books.ever.works",
+      "forks_count": 21,
+      "open_issues_count": 0,
+      "created_at": "2025-11-07T18:15:57Z",
+      "archived": false,
+      "size": 1285,
+      "weekly": {
+        "new_stars": 9,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 84,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "rank": 2,
+      "total_repos": 14,
+      "attributes": {
+        "stars": 43,
+        "new_stars": 52,
+        "pushes": 18,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 31
       },
       "attributes_scale": "benchmark"
     },
@@ -334,68 +371,31 @@
       ],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://mcpserver.ever.works",
-      "forks_count": 163,
+      "forks_count": 167,
       "open_issues_count": 5,
       "created_at": "2025-05-14T01:00:14Z",
       "archived": false,
       "size": 8168,
       "weekly": {
-        "new_stars": 3,
-        "pushes": 3,
-        "issues_closed": 55
+        "new_stars": 2,
+        "pushes": 2,
+        "issues_closed": 56
       },
       "contributors_count": 2,
       "window_8w": {
         "new_stars": 23,
         "pushes": 29,
-        "issues_closed": 55
+        "issues_closed": 56
       },
-      "rank": 2,
+      "rank": 3,
       "total_repos": 14,
       "attributes": {
         "stars": 43,
         "new_stars": 37,
         "pushes": 45,
         "contributors": 18,
-        "issues_closed": 58,
-        "forks": 51
-      },
-      "attributes_scale": "benchmark"
-    },
-    {
-      "name": "ever-works/awesome-startup-books",
-      "owner": "ever-works",
-      "stars_total": 140,
-      "description": "A curated list of books for Startups",
-      "language": null,
-      "topics": [],
-      "license": "CC-BY-SA-4.0",
-      "homepage": "https://startup-books.ever.works",
-      "forks_count": 21,
-      "open_issues_count": 0,
-      "created_at": "2025-11-07T18:15:57Z",
-      "archived": false,
-      "size": 1285,
-      "weekly": {
-        "new_stars": 7,
-        "pushes": 1,
-        "issues_closed": 0
-      },
-      "contributors_count": 1,
-      "window_8w": {
-        "new_stars": 81,
-        "pushes": 3,
-        "issues_closed": 0
-      },
-      "rank": 3,
-      "total_repos": 14,
-      "attributes": {
-        "stars": 43,
-        "new_stars": 52,
-        "pushes": 18,
-        "contributors": 11,
-        "issues_closed": 0,
-        "forks": 31
+        "issues_closed": 59,
+        "forks": 52
       },
       "attributes_scale": "benchmark"
     },
@@ -425,19 +425,19 @@
       "license": "AGPL-3.0",
       "homepage": "https://rec.so",
       "forks_count": 17,
-      "open_issues_count": 19,
+      "open_issues_count": 18,
       "created_at": "2024-08-08T06:51:05Z",
       "archived": false,
-      "size": 20825,
+      "size": 20832,
       "weekly": {
         "new_stars": 0,
-        "pushes": 19,
+        "pushes": 17,
         "issues_closed": 0
       },
       "contributors_count": 8,
       "window_8w": {
         "new_stars": 2,
-        "pushes": 332,
+        "pushes": 335,
         "issues_closed": 6
       },
       "rank": 6,
@@ -445,7 +445,7 @@
       "attributes": {
         "stars": 31,
         "new_stars": 13,
-        "pushes": 76,
+        "pushes": 77,
         "contributors": 35,
         "issues_closed": 28,
         "forks": 29
@@ -514,13 +514,13 @@
       "weekly": {
         "new_stars": 0,
         "pushes": 1,
-        "issues_closed": 2
+        "issues_closed": 1
       },
       "contributors_count": 2,
       "window_8w": {
         "new_stars": 6,
         "pushes": 1,
-        "issues_closed": 2
+        "issues_closed": 1
       },
       "rank": 5,
       "total_repos": 14,
@@ -529,7 +529,7 @@
         "new_stars": 23,
         "pushes": 9,
         "contributors": 18,
-        "issues_closed": 16,
+        "issues_closed": 10,
         "forks": 20
       },
       "attributes_scale": "benchmark"
@@ -561,7 +561,7 @@
       "size": 50585,
       "weekly": {
         "new_stars": 0,
-        "pushes": 89,
+        "pushes": 88,
         "issues_closed": 0
       },
       "contributors_count": 11,
@@ -748,7 +748,7 @@
       "license": "CC-BY-SA-4.0",
       "homepage": null,
       "forks_count": 1,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "created_at": "2026-02-13T14:48:37Z",
       "archived": false,
       "size": 378,
