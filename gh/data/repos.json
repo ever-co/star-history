@@ -1,10 +1,10 @@
 {
-  "min_stars": 2,
+  "min_stars": 1,
   "repos": [
     {
       "name": "ever-co/gauzy",
       "owner": "ever-co",
-      "stars_total": 8942,
+      "stars_total": 8944,
       "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
       "language": "TypeScript",
       "topics": [
@@ -31,24 +31,24 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://gauzy.co",
-      "forks_count": 1374,
-      "open_issues_count": 146,
+      "forks_count": 1376,
+      "open_issues_count": 147,
       "created_at": "2019-06-02T09:47:13Z",
       "archived": false,
       "size": 342399,
       "weekly": {
-        "new_stars": 20,
+        "new_stars": 22,
         "pushes": 348,
         "issues_closed": 0
       },
       "contributors_count": 95,
       "window_8w": {
-        "new_stars": 612,
+        "new_stars": 614,
         "pushes": 7358,
         "issues_closed": 402
       },
       "rank": 1,
-      "total_repos": 6,
+      "total_repos": 53,
       "attributes": {
         "stars": 79,
         "new_stars": 75,
@@ -62,7 +62,7 @@
     {
       "name": "ever-co/traduora",
       "owner": "ever-co",
-      "stars_total": 2139,
+      "stars_total": 2140,
       "description": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co",
       "language": "TypeScript",
       "topics": [
@@ -86,23 +86,23 @@
       "open_issues_count": 97,
       "created_at": "2019-03-05T07:46:09Z",
       "archived": false,
-      "size": 18949,
+      "size": 18954,
       "weekly": {
-        "new_stars": 1,
+        "new_stars": 2,
         "pushes": 82,
         "issues_closed": 0
       },
       "contributors_count": 38,
       "window_8w": {
-        "new_stars": 3,
+        "new_stars": 4,
         "pushes": 376,
         "issues_closed": 3
       },
       "rank": 2,
-      "total_repos": 6,
+      "total_repos": 53,
       "attributes": {
         "stars": 67,
-        "new_stars": 16,
+        "new_stars": 19,
         "pushes": 78,
         "contributors": 59,
         "issues_closed": 20,
@@ -157,7 +157,7 @@
         "issues_closed": 1
       },
       "rank": 3,
-      "total_repos": 6,
+      "total_repos": 53,
       "attributes": {
         "stars": 65,
         "new_stars": 28,
@@ -171,7 +171,7 @@
     {
       "name": "ever-co/teams",
       "owner": "ever-co",
-      "stars_total": 614,
+      "stars_total": 615,
       "description": "Ever® Teams™ - The Workplace for Humans. Open Work & Productivity Platform - https://ever.team",
       "language": "TypeScript",
       "topics": [
@@ -197,18 +197,18 @@
       "archived": false,
       "size": 133869,
       "weekly": {
-        "new_stars": 1,
+        "new_stars": 2,
         "pushes": 193,
         "issues_closed": 3
       },
       "contributors_count": 46,
       "window_8w": {
-        "new_stars": 28,
+        "new_stars": 29,
         "pushes": 7401,
         "issues_closed": 314
       },
       "rank": 4,
-      "total_repos": 6,
+      "total_repos": 53,
       "attributes": {
         "stars": 56,
         "new_stars": 40,
@@ -244,7 +244,7 @@
       ],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://timetrack.ever.works",
-      "forks_count": 29,
+      "forks_count": 30,
       "open_issues_count": 0,
       "created_at": "2023-11-04T12:58:22Z",
       "archived": false,
@@ -261,21 +261,21 @@
         "issues_closed": 5
       },
       "rank": 1,
-      "total_repos": 14,
+      "total_repos": 54,
       "attributes": {
         "stars": 48,
         "new_stars": 29,
         "pushes": 32,
         "contributors": 29,
         "issues_closed": 26,
-        "forks": 34
+        "forks": 35
       },
       "attributes_scale": "benchmark"
     },
     {
       "name": "ever-co/works",
       "owner": "ever-co",
-      "stars_total": 208,
+      "stars_total": 209,
       "description": "Ever® Works™ - The Workshop for AI. An open agentic runtime that autonomously researches, ships, and maintains entire businesses, 24/7 - https://ever.works",
       "language": "TypeScript",
       "topics": [
@@ -288,26 +288,26 @@
       "license": "AGPL-3.0",
       "homepage": "https://ever.works",
       "forks_count": 32,
-      "open_issues_count": 4,
+      "open_issues_count": 8,
       "created_at": "2025-01-06T16:50:16Z",
       "archived": false,
-      "size": 236285,
+      "size": 236399,
       "weekly": {
-        "new_stars": 3,
+        "new_stars": 4,
         "pushes": 186,
         "issues_closed": 0
       },
       "contributors_count": 10,
       "window_8w": {
-        "new_stars": 39,
+        "new_stars": 40,
         "pushes": 2918,
         "issues_closed": 3
       },
       "rank": 5,
-      "total_repos": 6,
+      "total_repos": 53,
       "attributes": {
         "stars": 46,
-        "new_stars": 43,
+        "new_stars": 44,
         "pushes": 100,
         "contributors": 39,
         "issues_closed": 20,
@@ -318,37 +318,87 @@
     {
       "name": "ever-works/awesome-startup-books",
       "owner": "ever-works",
-      "stars_total": 145,
+      "stars_total": 147,
       "description": "A curated list of books for Startups",
       "language": null,
       "topics": [],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://startup-books.ever.works",
-      "forks_count": 22,
+      "forks_count": 23,
       "open_issues_count": 0,
       "created_at": "2025-11-07T18:15:57Z",
       "archived": false,
       "size": 1285,
       "weekly": {
-        "new_stars": 9,
+        "new_stars": 11,
         "pushes": 1,
         "issues_closed": 0
       },
       "contributors_count": 1,
       "window_8w": {
-        "new_stars": 85,
+        "new_stars": 87,
         "pushes": 3,
         "issues_closed": 0
       },
       "rank": 2,
-      "total_repos": 14,
+      "total_repos": 54,
       "attributes": {
         "stars": 43,
-        "new_stars": 52,
+        "new_stars": 53,
         "pushes": 18,
         "contributors": 11,
         "issues_closed": 0,
         "forks": 32
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/jobs",
+      "owner": "ever-co",
+      "stars_total": 144,
+      "description": "Ever® Jobs™ - aggregating jobs/gigs postings from multiple sources - https://hust.so/oss",
+      "language": "TypeScript",
+      "topics": [
+        "glassdoor",
+        "indeed",
+        "job",
+        "job-aggregator",
+        "job-scraper",
+        "job-search",
+        "jobs",
+        "jobs-scraper",
+        "jobs-search",
+        "jobsearch",
+        "linkedin",
+        "remote-work"
+      ],
+      "license": "MIT",
+      "homepage": "https://hust.so/oss",
+      "forks_count": 42,
+      "open_issues_count": 10,
+      "created_at": "2026-02-08T16:23:21Z",
+      "archived": false,
+      "size": 29331,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 7,
+        "issues_closed": 0
+      },
+      "contributors_count": 8,
+      "window_8w": {
+        "new_stars": 11,
+        "pushes": 103,
+        "issues_closed": 0
+      },
+      "rank": 6,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 43,
+        "new_stars": 29,
+        "pushes": 61,
+        "contributors": 35,
+        "issues_closed": 0,
+        "forks": 38
       },
       "attributes_scale": "benchmark"
     },
@@ -372,37 +422,125 @@
       "license": "CC-BY-SA-4.0",
       "homepage": "https://mcpserver.ever.works",
       "forks_count": 167,
-      "open_issues_count": 3,
+      "open_issues_count": 2,
       "created_at": "2025-05-14T01:00:14Z",
       "archived": false,
       "size": 8168,
       "weekly": {
         "new_stars": 0,
         "pushes": 1,
-        "issues_closed": 55
+        "issues_closed": 56
       },
       "contributors_count": 2,
       "window_8w": {
         "new_stars": 23,
         "pushes": 29,
-        "issues_closed": 55
+        "issues_closed": 56
       },
       "rank": 3,
-      "total_repos": 14,
+      "total_repos": 54,
       "attributes": {
         "stars": 43,
         "new_stars": 37,
         "pushes": 45,
         "contributors": 18,
-        "issues_closed": 58,
+        "issues_closed": 59,
         "forks": 52
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/opensaas",
+      "owner": "ever-co",
+      "stars_total": 66,
+      "description": "Ever® OpenSaaS™ - Open-Source solution for creating, managing, and deploying full-featured SaaS offerings.",
+      "language": null,
+      "topics": [
+        "opensaas",
+        "saas",
+        "saas-api",
+        "saas-boilerplate"
+      ],
+      "license": "NOASSERTION",
+      "homepage": "https://eversaas.dev",
+      "forks_count": 17,
+      "open_issues_count": 2,
+      "created_at": "2021-04-12T05:49:13Z",
+      "archived": false,
+      "size": 45,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 3,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 7,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 37,
+        "new_stars": 16,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 29
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/api-starter-kit",
+      "owner": "ever-co",
+      "stars_total": 49,
+      "description": "Ever® API Starter Kit™ - NestJs based Starter Kit / Boilerplate for Multi-Tenant / SaaS APIs",
+      "language": "TypeScript",
+      "topics": [
+        "backend-api",
+        "boilerplate",
+        "cqrs",
+        "graphql",
+        "nestjs",
+        "starter",
+        "starter-kit",
+        "starter-template"
+      ],
+      "license": "MIT",
+      "homepage": "https://ever.dev",
+      "forks_count": 7,
+      "open_issues_count": 12,
+      "created_at": "2023-08-15T20:46:10Z",
+      "archived": false,
+      "size": 1114,
+      "weekly": {
+        "new_stars": 2,
+        "pushes": 6,
+        "issues_closed": 0
+      },
+      "contributors_count": 5,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 13,
+        "issues_closed": 0
+      },
+      "rank": 8,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 34,
+        "new_stars": 13,
+        "pushes": 35,
+        "contributors": 29,
+        "issues_closed": 0,
+        "forks": 21
       },
       "attributes_scale": "benchmark"
     },
     {
       "name": "ever-co/rec",
       "owner": "ever-co",
-      "stars_total": 37,
+      "stars_total": 38,
       "description": "Ever® Rec™ - Open Screen Capture, Screen Recording, Images & Video Sharing Platform - https://rec.so",
       "language": "TypeScript",
       "topics": [
@@ -430,21 +568,21 @@
       "archived": false,
       "size": 20832,
       "weekly": {
-        "new_stars": 1,
+        "new_stars": 2,
         "pushes": 17,
         "issues_closed": 0
       },
       "contributors_count": 8,
       "window_8w": {
-        "new_stars": 3,
+        "new_stars": 4,
         "pushes": 335,
         "issues_closed": 6
       },
-      "rank": 6,
-      "total_repos": 6,
+      "rank": 9,
+      "total_repos": 53,
       "attributes": {
         "stars": 32,
-        "new_stars": 16,
+        "new_stars": 19,
         "pushes": 77,
         "contributors": 35,
         "issues_closed": 28,
@@ -486,7 +624,7 @@
         "issues_closed": 0
       },
       "rank": 4,
-      "total_repos": 14,
+      "total_repos": 54,
       "attributes": {
         "stars": 30,
         "new_stars": 0,
@@ -494,6 +632,132 @@
         "contributors": 18,
         "issues_closed": 0,
         "forks": 16
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-pulumi",
+      "owner": "ever-co",
+      "stars_total": 28,
+      "description": "Deploy and Manage Ever® Gauzy™ Platform on Clouds with Pulumi",
+      "language": "TypeScript",
+      "topics": [
+        "deployment",
+        "gauzy",
+        "pulumi"
+      ],
+      "license": "GPL-3.0",
+      "homepage": "https://gauzy.dev",
+      "forks_count": 7,
+      "open_issues_count": 29,
+      "created_at": "2019-08-18T13:56:05Z",
+      "archived": false,
+      "size": 2167,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 4,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 10,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 29,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 26,
+        "issues_closed": 0,
+        "forks": 21
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-desktop-timer",
+      "owner": "ever-co",
+      "stars_total": 27,
+      "description": "Ever® Gauzy™ Desktop Timer App - https://gauzy.co/downloads",
+      "language": null,
+      "topics": [
+        "clock",
+        "employee-tracker",
+        "time-tracker",
+        "time-tracking",
+        "time-tracking-app",
+        "timer",
+        "timers"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co/downloads",
+      "forks_count": 8,
+      "open_issues_count": 27,
+      "created_at": "2021-10-13T23:19:24Z",
+      "archived": false,
+      "size": 21,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 4,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 11,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 29,
+        "new_stars": 19,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 22
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/cli",
+      "owner": "ever-co",
+      "stars_total": 26,
+      "description": "Ever® CLI (command-line tool)",
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "ever"
+      ],
+      "license": "NOASSERTION",
+      "homepage": "https://www.npmjs.com/package/ever-cli",
+      "forks_count": 9,
+      "open_issues_count": 1,
+      "created_at": "2019-02-08T00:35:25Z",
+      "archived": false,
+      "size": 646,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 8,
+        "issues_closed": 0
+      },
+      "contributors_count": 7,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 17,
+        "issues_closed": 0
+      },
+      "rank": 12,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 29,
+        "new_stars": 13,
+        "pushes": 38,
+        "contributors": 33,
+        "issues_closed": 0,
+        "forks": 23
       },
       "attributes_scale": "benchmark"
     },
@@ -523,7 +787,7 @@
         "issues_closed": 2
       },
       "rank": 5,
-      "total_repos": 14,
+      "total_repos": 54,
       "attributes": {
         "stars": 29,
         "new_stars": 23,
@@ -531,6 +795,80 @@
         "contributors": 18,
         "issues_closed": 16,
         "forks": 20
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-desktop",
+      "owner": "ever-co",
+      "stars_total": 25,
+      "description": "Ever® Gauzy™ Desktop App - https://gauzy.co/downloads",
+      "language": null,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co/downloads",
+      "forks_count": 7,
+      "open_issues_count": 10,
+      "created_at": "2021-10-14T08:54:37Z",
+      "archived": false,
+      "size": 24,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 4,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 13,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 28,
+        "new_stars": 19,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 21
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/rec-desktop",
+      "owner": "ever-co",
+      "stars_total": 24,
+      "description": "Ever® Rec™ - Open Screen Capture, Screen Recording, Images & Video Sharing Platform - https://rec.so",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://rec.so",
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "created_at": "2024-07-06T19:56:43Z",
+      "archived": false,
+      "size": 27891,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 14,
+        "issues_closed": 0
+      },
+      "contributors_count": 3,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 28,
+        "issues_closed": 0
+      },
+      "rank": 14,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 28,
+        "new_stars": 8,
+        "pushes": 44,
+        "contributors": 22,
+        "issues_closed": 0,
+        "forks": 11
       },
       "attributes_scale": "benchmark"
     },
@@ -555,28 +893,430 @@
       "license": "AGPL-3.0",
       "homepage": "https://ever.works",
       "forks_count": 3,
-      "open_issues_count": 14,
+      "open_issues_count": 13,
       "created_at": "2025-01-06T16:51:42Z",
       "archived": false,
-      "size": 55330,
+      "size": 55385,
       "weekly": {
         "new_stars": 0,
-        "pushes": 99,
+        "pushes": 102,
         "issues_closed": 0
       },
       "contributors_count": 11,
       "window_8w": {
         "new_stars": 2,
-        "pushes": 436,
+        "pushes": 439,
         "issues_closed": 0
       },
       "rank": 6,
-      "total_repos": 14,
+      "total_repos": 54,
       "attributes": {
         "stars": 27,
         "new_stars": 13,
         "pushes": 80,
         "contributors": 40,
+        "issues_closed": 0,
+        "forks": 14
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-server",
+      "owner": "ever-co",
+      "stars_total": 18,
+      "description": "Ever® Gauzy™ Server - https://gauzy.co/downloads",
+      "language": null,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co/downloads",
+      "forks_count": 8,
+      "open_issues_count": 2,
+      "created_at": "2021-10-14T08:53:26Z",
+      "archived": false,
+      "size": 24,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 3,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 15,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 26,
+        "new_stars": 16,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 22
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/hiring",
+      "owner": "ever-co",
+      "stars_total": 17,
+      "description": "Ever Jobs",
+      "language": null,
+      "topics": [
+        "angular",
+        "designer",
+        "developer",
+        "engineer",
+        "jobs",
+        "nestjs",
+        "nextjs",
+        "react",
+        "typescript"
+      ],
+      "license": null,
+      "homepage": null,
+      "forks_count": 3,
+      "open_issues_count": 0,
+      "created_at": "2020-05-17T21:26:58Z",
+      "archived": false,
+      "size": 93,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 7,
+        "issues_closed": 0
+      },
+      "rank": 16,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 25,
+        "new_stars": 0,
+        "pushes": 27,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 14
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome",
+      "owner": "ever-works",
+      "stars_total": 15,
+      "description": "Awesome - meta collection of awesome directories - https://dir.ever.works",
+      "language": null,
+      "topics": [
+        "awesome",
+        "directory"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://dir.ever.works",
+      "forks_count": 4,
+      "open_issues_count": 0,
+      "created_at": "2025-05-04T18:16:52Z",
+      "archived": false,
+      "size": 4342,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 3,
+        "pushes": 10,
+        "issues_closed": 0
+      },
+      "rank": 7,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 24,
+        "new_stars": 16,
+        "pushes": 32,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 16
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-docs",
+      "owner": "ever-co",
+      "stars_total": 14,
+      "description": "Documentation for Ever® Gauzy™ Platform - https://docs.gauzy.co",
+      "language": "TypeScript",
+      "topics": [
+        "documentation",
+        "docusaurus"
+      ],
+      "license": "NOASSERTION",
+      "homepage": "https://docs.gauzy.co",
+      "forks_count": 5,
+      "open_issues_count": 13,
+      "created_at": "2019-08-05T16:28:25Z",
+      "archived": false,
+      "size": 15123,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 13,
+        "issues_closed": 0
+      },
+      "contributors_count": 8,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 52,
+        "issues_closed": 0
+      },
+      "rank": 17,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 24,
+        "new_stars": 8,
+        "pushes": 52,
+        "contributors": 35,
+        "issues_closed": 0,
+        "forks": 18
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/webapp-starter-kit",
+      "owner": "ever-co",
+      "stars_total": 14,
+      "description": "Ever® Web App Starter Kit™ - NextJs based starter kit / boilerplate for SaaS / Multi-Tenant Web Apps",
+      "language": null,
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "created_at": "2023-11-15T11:04:53Z",
+      "archived": false,
+      "size": 4,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 18,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 24,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/demand-docs",
+      "owner": "ever-co",
+      "stars_total": 13,
+      "description": "Documentation for Ever® Demand™ Platform - https://docs.everdemand.co",
+      "language": "TypeScript",
+      "topics": [
+        "commerce-platform",
+        "documentation",
+        "docusaurus",
+        "ever",
+        "on-demand"
+      ],
+      "license": "NOASSERTION",
+      "homepage": "https://ever-co.github.io/demand-docs/",
+      "forks_count": 6,
+      "open_issues_count": 9,
+      "created_at": "2018-09-28T21:30:40Z",
+      "archived": false,
+      "size": 42950,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 4,
+        "issues_closed": 0
+      },
+      "contributors_count": 9,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 26,
+        "issues_closed": 0
+      },
+      "rank": 19,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 23,
+        "new_stars": 0,
+        "pushes": 43,
+        "contributors": 37,
+        "issues_closed": 0,
+        "forks": 20
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/feature-requests",
+      "owner": "ever-co",
+      "stars_total": 11,
+      "description": "Feature requests for Ever® Platforms",
+      "language": null,
+      "topics": [
+        "commerce-platform",
+        "ever",
+        "features",
+        "on-demand"
+      ],
+      "license": null,
+      "homepage": "https://ever.co",
+      "forks_count": 1,
+      "open_issues_count": 61,
+      "created_at": "2018-08-25T16:23:46Z",
+      "archived": false,
+      "size": 3,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 20,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 22,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/handbook",
+      "owner": "ever-co",
+      "stars_total": 11,
+      "description": "Ever Employee Handbook",
+      "language": null,
+      "topics": [
+        "benefits",
+        "compensation",
+        "employee",
+        "handbook"
+      ],
+      "license": null,
+      "homepage": "https://ever.co",
+      "forks_count": 3,
+      "open_issues_count": 0,
+      "created_at": "2020-01-26T08:28:03Z",
+      "archived": false,
+      "size": 103,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 21,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 22,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 14
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/hust",
+      "owner": "ever-co",
+      "stars_total": 11,
+      "description": "Ever® Hust™ - The Anti-Hustle Career OS. An open agentic job-search platform that finds, evaluates and tailors your applications, then tracks every one from first search to signed offer  - https://hust.so",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://hust.so",
+      "forks_count": 1,
+      "open_issues_count": 5,
+      "created_at": "2026-02-14T18:29:50Z",
+      "archived": false,
+      "size": 4671,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 105,
+        "issues_closed": 0
+      },
+      "rank": 22,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 22,
+        "new_stars": 8,
+        "pushes": 61,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-agent",
+      "owner": "ever-co",
+      "stars_total": 6,
+      "description": "Ever® Gauzy™ Agent - https://gauzy.co/downloads",
+      "language": null,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co/downloads",
+      "forks_count": 3,
+      "open_issues_count": 2,
+      "created_at": "2025-03-16T17:30:03Z",
+      "archived": false,
+      "size": 16,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 23,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 17,
+        "new_stars": 8,
+        "pushes": 14,
+        "contributors": 11,
         "issues_closed": 0,
         "forks": 14
       },
@@ -607,8 +1347,8 @@
         "pushes": 10,
         "issues_closed": 0
       },
-      "rank": 7,
-      "total_repos": 14,
+      "rank": 8,
+      "total_repos": 54,
       "attributes": {
         "stars": 17,
         "new_stars": 0,
@@ -616,6 +1356,207 @@
         "contributors": 18,
         "issues_closed": 0,
         "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-mcp-servers-data",
+      "owner": "ever-works",
+      "stars_total": 6,
+      "description": "machine-readable data for awesome-mcp-servers - https://mcpserver.works",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://mcpserver.works",
+      "forks_count": 61,
+      "open_issues_count": 1,
+      "created_at": "2025-05-14T00:02:15Z",
+      "archived": false,
+      "size": 14872,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 127,
+        "issues_closed": 0
+      },
+      "contributors_count": 54,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 371,
+        "issues_closed": 4
+      },
+      "rank": 9,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 17,
+        "new_stars": 13,
+        "pushes": 78,
+        "contributors": 64,
+        "issues_closed": 23,
+        "forks": 42
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/massaza-website",
+      "owner": "ever-co",
+      "stars_total": 5,
+      "description": "The code that powers Massaza website",
+      "language": "TypeScript",
+      "topics": [
+        "massage",
+        "massaza",
+        "website"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://massaza.co",
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "created_at": "2019-12-20T22:37:33Z",
+      "archived": false,
+      "size": 9933,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 24,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 16,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/dev-pulumi",
+      "owner": "ever-co",
+      "stars_total": 5,
+      "description": "Deploy and Manage our company Development resources on Clouds",
+      "language": "TypeScript",
+      "topics": [
+        "ansible",
+        "docker",
+        "eks",
+        "jenkins",
+        "kubernetes",
+        "pulumi",
+        "sonarqube"
+      ],
+      "license": "GPL-3.0",
+      "homepage": "https://ever.tech",
+      "forks_count": 1,
+      "open_issues_count": 2,
+      "created_at": "2020-07-03T11:05:05Z",
+      "archived": false,
+      "size": 102,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 25,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 16,
+        "new_stars": 8,
+        "pushes": 0,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-mcp-server",
+      "owner": "ever-co",
+      "stars_total": 5,
+      "description": "Ever® Gauzy™ MCP Server - https://gauzy.co/downloads",
+      "language": null,
+      "topics": [
+        "electron",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co/downloads",
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2025-07-26T18:09:01Z",
+      "archived": false,
+      "size": 19,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 3,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 26,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 16,
+        "new_stars": 16,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-vector-databases-data",
+      "owner": "ever-works",
+      "stars_total": 5,
+      "description": "A curated list of vector database solutions, libraries, and resources for AI applications - https://vectordb.works",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://vectordb.works",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2025-05-13T22:26:13Z",
+      "archived": false,
+      "size": 4886,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 10,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 16,
+        "new_stars": 8,
+        "pushes": 14,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
       },
       "attributes_scale": "benchmark"
     },
@@ -652,8 +1593,8 @@
         "pushes": 1,
         "issues_closed": 0
       },
-      "rank": 8,
-      "total_repos": 14,
+      "rank": 11,
+      "total_repos": 54,
       "attributes": {
         "stars": 16,
         "new_stars": 0,
@@ -661,43 +1602,6 @@
         "contributors": 22,
         "issues_closed": 0,
         "forks": 22
-      },
-      "attributes_scale": "benchmark"
-    },
-    {
-      "name": "ever-works/awesome-memos",
-      "owner": "ever-works",
-      "stars_total": 5,
-      "description": "Collection of the best memos, each featuring an image and descriptions covering meaning, creation process, and context.",
-      "language": null,
-      "topics": [],
-      "license": "CC-BY-SA-4.0",
-      "homepage": null,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "created_at": "2026-04-28T13:06:31Z",
-      "archived": false,
-      "size": 262,
-      "weekly": {
-        "new_stars": 0,
-        "pushes": 0,
-        "issues_closed": 0
-      },
-      "contributors_count": 1,
-      "window_8w": {
-        "new_stars": 0,
-        "pushes": 2,
-        "issues_closed": 0
-      },
-      "rank": 9,
-      "total_repos": 14,
-      "attributes": {
-        "stars": 16,
-        "new_stars": 0,
-        "pushes": 14,
-        "contributors": 11,
-        "issues_closed": 0,
-        "forks": 0
       },
       "attributes_scale": "benchmark"
     },
@@ -726,8 +1630,8 @@
         "pushes": 4,
         "issues_closed": 0
       },
-      "rank": 10,
-      "total_repos": 14,
+      "rank": 12,
+      "total_repos": 54,
       "attributes": {
         "stars": 16,
         "new_stars": 13,
@@ -735,6 +1639,277 @@
         "contributors": 18,
         "issues_closed": 0,
         "forks": 11
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-memos",
+      "owner": "ever-works",
+      "stars_total": 5,
+      "description": "Collection of the best memos, each featuring an image and descriptions covering meaning, creation process, and context.",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-04-28T13:06:31Z",
+      "archived": false,
+      "size": 262,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 13,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 16,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/demand-pulumi",
+      "owner": "ever-co",
+      "stars_total": 4,
+      "description": "Deploy and Manage Ever® Demand™ Platform on Clouds with Pulumi",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "GPL-3.0",
+      "homepage": null,
+      "forks_count": 3,
+      "open_issues_count": 31,
+      "created_at": "2020-07-03T11:03:42Z",
+      "archived": false,
+      "size": 5072,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 27,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 14
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/teams-docs",
+      "owner": "ever-co",
+      "stars_total": 4,
+      "description": "Documentation for Ever® Teams™ Platform - https://docs.ever.team",
+      "language": "CSS",
+      "topics": [
+        "documentation",
+        "docusaurus"
+      ],
+      "license": "NOASSERTION",
+      "homepage": "https://docs.ever.team",
+      "forks_count": 1,
+      "open_issues_count": 9,
+      "created_at": "2023-11-02T20:19:50Z",
+      "archived": false,
+      "size": 74906,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 4,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 49,
+        "issues_closed": 0
+      },
+      "rank": 28,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 8,
+        "pushes": 51,
+        "contributors": 26,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/charts",
+      "owner": "ever-co",
+      "stars_total": 4,
+      "description": "Helm Charts for Ever Platform - https://charts.ever.co",
+      "language": "HTML",
+      "topics": [
+        "charts",
+        "helm",
+        "helm-chart",
+        "helm-charts"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://charts.ever.co",
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "created_at": "2023-11-20T21:21:51Z",
+      "archived": false,
+      "size": 5490,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 4,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 29,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 26,
+        "issues_closed": 0,
+        "forks": 11
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-terraform",
+      "owner": "ever-co",
+      "stars_total": 4,
+      "description": "Ever® Gauzy™ Terraform - https://gauzy.co",
+      "language": null,
+      "topics": [
+        "terraform"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2023-12-13T19:06:27Z",
+      "archived": false,
+      "size": 27,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 30,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-terraform-aws",
+      "owner": "ever-co",
+      "stars_total": 4,
+      "description": "Ever® Gauzy™ Terraform for AWS - https://gauzy.co",
+      "language": "HCL",
+      "topics": [
+        "terraform"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co",
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2024-02-27T09:29:45Z",
+      "archived": false,
+      "size": 77,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 31,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-time-tracking-data",
+      "owner": "ever-works",
+      "stars_total": 4,
+      "description": "Machine-readable data for Time Tracking - Software, Methodologies and Practices - https://timetrack.works",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://timetrack.works",
+      "forks_count": 11,
+      "open_issues_count": 0,
+      "created_at": "2025-05-13T22:44:34Z",
+      "archived": false,
+      "size": 13307,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 29,
+        "issues_closed": 0
+      },
+      "contributors_count": 12,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 52,
+        "issues_closed": 0
+      },
+      "rank": 14,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 8,
+        "pushes": 52,
+        "contributors": 41,
+        "issues_closed": 0,
+        "forks": 25
       },
       "attributes_scale": "benchmark"
     },
@@ -763,14 +1938,433 @@
         "pushes": 1,
         "issues_closed": 1
       },
-      "rank": 11,
-      "total_repos": 14,
+      "rank": 15,
+      "total_repos": 54,
       "attributes": {
         "stars": 14,
         "new_stars": 0,
         "pushes": 9,
         "contributors": 18,
         "issues_closed": 10,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/templates",
+      "owner": "ever-works",
+      "stars_total": 4,
+      "description": "The curated listing of Ever Works App Blueprints and Website/Work Templates.",
+      "language": "JavaScript",
+      "topics": [],
+      "license": "MIT",
+      "homepage": "https://ever.works",
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "created_at": "2026-09-17T19:55:29Z",
+      "archived": false,
+      "size": 108,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "rank": 16,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 14,
+        "new_stars": 8,
+        "pushes": 18,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-api-server",
+      "owner": "ever-co",
+      "stars_total": 3,
+      "description": "Ever® Gauzy™ API Server - https://gauzy.co/downloads",
+      "language": null,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co/downloads",
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2024-05-30T20:44:37Z",
+      "archived": false,
+      "size": 21,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 32,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 13,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-plugins-plane",
+      "owner": "ever-co",
+      "stars_total": 3,
+      "description": "Ever® Gauzy™ Integration with Plane (https://github.com/makeplane/plane) - https://gauzy.co",
+      "language": "TypeScript",
+      "topics": [
+        "gauzy",
+        "integrations",
+        "issue-tracker",
+        "jira-alternative",
+        "plugins",
+        "project-management",
+        "project-planning",
+        "work-management"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.co",
+      "forks_count": 1,
+      "open_issues_count": 15,
+      "created_at": "2024-07-21T09:44:30Z",
+      "archived": false,
+      "size": 2024,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 7,
+        "issues_closed": 0
+      },
+      "contributors_count": 3,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 22,
+        "issues_closed": 0
+      },
+      "rank": 33,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 0,
+        "pushes": 41,
+        "contributors": 22,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-ai",
+      "owner": "ever-co",
+      "stars_total": 3,
+      "description": "Ever® Gauzy AI™ - Open Business Services and AI Intelligence Platform: APIs and services that gather, analyze and act on business data for the Ever Gauzy ecosystem",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://gauzy.ai",
+      "forks_count": 0,
+      "open_issues_count": 5,
+      "created_at": "2026-11-05T13:28:29Z",
+      "archived": false,
+      "size": 3190,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 6,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 3,
+        "pushes": 10,
+        "issues_closed": 0
+      },
+      "rank": 34,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 16,
+        "pushes": 32,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-data",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "Awesome - meta collection of awesome directories - https://dir.works",
+      "language": null,
+      "topics": [
+        "awesome",
+        "directory"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://dir.works",
+      "forks_count": 4,
+      "open_issues_count": 0,
+      "created_at": "2025-05-04T18:14:58Z",
+      "archived": false,
+      "size": 9556,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 116,
+        "issues_closed": 0
+      },
+      "contributors_count": 4,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 128,
+        "issues_closed": 0
+      },
+      "rank": 17,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 8,
+        "pushes": 64,
+        "contributors": 26,
+        "issues_closed": 0,
+        "forks": 16
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-startup-books-data",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "machine-readable data for awesome-startup-books",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2025-11-07T18:11:32Z",
+      "archived": false,
+      "size": 3311,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 18,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-chairs",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "A directory of the best computer and gaming chairs for people who sit all day! ",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://chairs.ever.works",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2025-11-07T18:51:16Z",
+      "archived": false,
+      "size": 2506,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 4,
+        "issues_closed": 0
+      },
+      "rank": 19,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 0,
+        "pushes": 21,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-compliance-automation-data",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "machine-readable data for awesome-compliance-automation",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2025-12-31T16:01:40Z",
+      "archived": false,
+      "size": 1204,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 10,
+        "issues_closed": 0
+      },
+      "rank": 20,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 0,
+        "pushes": 32,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/react-components-hub",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "Directory for React Components Hub",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-02-15T13:28:21Z",
+      "archived": false,
+      "size": 1434,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 21,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/sustainable-fashion",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "A collection of sustainable fashion brands",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-02-26T08:57:18Z",
+      "archived": false,
+      "size": 1244,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "rank": 22,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 0,
+        "pushes": 18,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-rust-ai-libraries-data",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "machine-readable data for awesome-rust-ai-libraries",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2026-04-01T12:33:14Z",
+      "archived": false,
+      "size": 2038,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 6,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 8,
+        "issues_closed": 0
+      },
+      "rank": 23,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 8,
+        "pushes": 29,
+        "contributors": 18,
+        "issues_closed": 0,
         "forks": 7
       },
       "attributes_scale": "benchmark"
@@ -812,8 +2406,8 @@
         "pushes": 89,
         "issues_closed": 0
       },
-      "rank": 12,
-      "total_repos": 14,
+      "rank": 24,
+      "total_repos": 54,
       "attributes": {
         "stars": 12,
         "new_stars": 0,
@@ -825,19 +2419,56 @@
       "attributes_scale": "benchmark"
     },
     {
-      "name": "ever-works/awesome-chairs",
+      "name": "ever-works/awesome-memos-data",
       "owner": "ever-works",
       "stars_total": 3,
-      "description": "A directory of the best computer and gaming chairs for people who sit all day! ",
+      "description": "machine-readable data for awesome-memos",
       "language": null,
       "topics": [],
       "license": "CC-BY-SA-4.0",
-      "homepage": "https://chairs.ever.works",
+      "homepage": null,
       "forks_count": 0,
       "open_issues_count": 0,
-      "created_at": "2025-11-07T18:51:16Z",
+      "created_at": "2026-04-28T13:06:25Z",
       "archived": false,
-      "size": 2506,
+      "size": 1335,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 25,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 12,
+        "new_stars": 8,
+        "pushes": 0,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-rust-tools-and-frameworks",
+      "owner": "ever-works",
+      "stars_total": 3,
+      "description": "Awesome Rust Tools and Frameworks",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-08-23T08:46:55Z",
+      "archived": false,
+      "size": 63,
       "weekly": {
         "new_stars": 0,
         "pushes": 0,
@@ -846,16 +2477,439 @@
       "contributors_count": 1,
       "window_8w": {
         "new_stars": 0,
-        "pushes": 4,
+        "pushes": 2,
         "issues_closed": 0
       },
-      "rank": 13,
-      "total_repos": 14,
+      "rank": 26,
+      "total_repos": 54,
       "attributes": {
         "stars": 12,
         "new_stars": 0,
-        "pushes": 21,
+        "pushes": 14,
         "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/devops",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Ever DevOps",
+      "language": null,
+      "topics": [],
+      "license": null,
+      "homepage": null,
+      "forks_count": 1,
+      "open_issues_count": 3,
+      "created_at": "2020-07-04T13:43:24Z",
+      "archived": false,
+      "size": 12,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 35,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/.github",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Ever® - The Everything Platform for Independent Businesses™ - Keep your independence. Gain the power of many.",
+      "language": null,
+      "topics": [
+        "commerce",
+        "ecommerce-platform",
+        "marketplace",
+        "multivendor",
+        "on-demand",
+        "platform"
+      ],
+      "license": null,
+      "homepage": "https://ever.co",
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "created_at": "2021-09-17T13:25:25Z",
+      "archived": false,
+      "size": 171,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 7,
+        "issues_closed": 0
+      },
+      "rank": 36,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 13,
+        "pushes": 27,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 11
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/terms-acceptance",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Versioned, provable terms-of-service acceptance records — storage-agnostic core + adapters for TypeORM/NestJS, Better Auth, Clerk and Firebase Auth, with an optional React checkbox and re-accept modal.",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 4,
+      "created_at": "2026-08-02T11:59:49Z",
+      "archived": false,
+      "size": 183,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 9,
+        "issues_closed": 1
+      },
+      "rank": 37,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 30,
+        "contributors": 11,
+        "issues_closed": 10,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/async",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Ever® Async™ - Open context layer for async work - https://async.ever.co",
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "async",
+        "communication",
+        "ever",
+        "productivity",
+        "rust",
+        "slack",
+        "solidjs"
+      ],
+      "license": "Apache-2.0",
+      "homepage": "https://async.ever.co",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-08-06T23:46:01Z",
+      "archived": false,
+      "size": 1204,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 6,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 12,
+        "issues_closed": 0
+      },
+      "rank": 38,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 34,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/sh",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Ever® Platform™ self-hosting - https://ever.sh",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.sh",
+      "forks_count": 1,
+      "open_issues_count": 3,
+      "created_at": "2026-10-01T09:51:22Z",
+      "archived": false,
+      "size": 298,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 39,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/connect-sdk",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Ever® Platform™ connection SDK: contracts, fixtures, mock platform and egress test harness",
+      "language": "JavaScript",
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.co",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-10-02T02:04:14Z",
+      "archived": false,
+      "size": 2326,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 20,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 104,
+        "issues_closed": 0
+      },
+      "rank": 40,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 61,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/ui",
+      "owner": "ever-co",
+      "stars_total": 2,
+      "description": "Ever® UI™  - Ever Design System, Components, etc. - https://ever.co",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.co",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-12T09:41:33Z",
+      "archived": false,
+      "size": 3454,
+      "weekly": {
+        "new_stars": 2,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 41,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 13,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-remote-team-tools-data",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "machine-readable data for remote-team-tools",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2026-02-13T14:48:35Z",
+      "archived": false,
+      "size": 1587,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "contributors_count": 3,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 7,
+        "issues_closed": 0
+      },
+      "rank": 27,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 27,
+        "contributors": 22,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/sustainable-fashion-data",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "machine-readable data for sustainable-fashion",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-02-26T08:57:13Z",
+      "archived": false,
+      "size": 2482,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 28,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-open-source-llms-data",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "machine-readable data for open-source-llms",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-03-03T13:09:03Z",
+      "archived": false,
+      "size": 2126,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "rank": 29,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 18,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-memes-data",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "machine-readable data for awesome-memes",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-05-02T15:48:09Z",
+      "archived": false,
+      "size": 1330,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 30,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 18,
         "issues_closed": 0,
         "forks": 0
       },
@@ -886,12 +2940,1330 @@
         "pushes": 2,
         "issues_closed": 0
       },
-      "rank": 14,
-      "total_repos": 14,
+      "rank": 31,
+      "total_repos": 54,
       "attributes": {
         "stars": 10,
         "new_stars": 0,
         "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/agents",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Ever® Works™ — catalog of reusable Agent templates - https://ever.works",
+      "language": "JavaScript",
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.works",
+      "forks_count": 1,
+      "open_issues_count": 2,
+      "created_at": "2026-05-29T12:22:33Z",
+      "archived": false,
+      "size": 618,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 4,
+        "issues_closed": 0
+      },
+      "rank": 32,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 8,
+        "pushes": 21,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/missions",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Ever Works — Missions catalog: reusable Mission templates (prompt + cadence + guardrails) for the Workshop.",
+      "language": null,
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.works",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-05-29T12:22:36Z",
+      "archived": false,
+      "size": 26,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "rank": 33,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 18,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/works",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Ever® Works™ - catalog of Work templates - https://ever.works",
+      "language": "JavaScript",
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.works",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-05-29T12:22:44Z",
+      "archived": false,
+      "size": 23,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 34,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/orgs",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Ever® Works™ - catalog of ready-to-deploy agent organizations - https://ever.works",
+      "language": "JavaScript",
+      "topics": [],
+      "license": "MIT",
+      "homepage": "https://ever.works",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-07-17T19:32:41Z",
+      "archived": false,
+      "size": 1002,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 35,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-rust-tools-and-frameworks-data",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "machine-readable data for awesome-rust-tools-and-frameworks",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-08-23T08:45:59Z",
+      "archived": false,
+      "size": 141,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 36,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/.github",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Ever® - The Everything Platform for Independent Businesses™ - Keep your independence. Gain the power of many.",
+      "language": null,
+      "topics": [],
+      "license": null,
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-05T17:45:02Z",
+      "archived": false,
+      "size": 7,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 4,
+        "issues_closed": 0
+      },
+      "rank": 37,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 13,
+        "pushes": 21,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-website-builders",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Imported from https://github.com/ever-works/awesome-website-builders-data",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-21T01:09:27Z",
+      "archived": false,
+      "size": 46,
+      "weekly": {
+        "new_stars": 2,
+        "pushes": 4,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 38,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 13,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-log-management",
+      "owner": "ever-works",
+      "stars_total": 2,
+      "description": "Imported from https://github.com/ever-works/awesome-log-management-data",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-21T01:23:24Z",
+      "archived": false,
+      "size": 27,
+      "weekly": {
+        "new_stars": 2,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 2,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 39,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 10,
+        "new_stars": 13,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/moppaza-website",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "The code that powers Moppaza website",
+      "language": null,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://moppaza.co",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2020-03-25T16:30:13Z",
+      "archived": false,
+      "size": 14,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 42,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/teams-desktop",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Teams™ Desktop App - https://ever.team/downloads",
+      "language": null,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "homepage": "https://ever.team/downloads",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2023-10-21T07:48:41Z",
+      "archived": false,
+      "size": 16,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 43,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/docs",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Documentation for Ever® Platform - https://docs.ever.co",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": "https://docs.ever.co",
+      "forks_count": 0,
+      "open_issues_count": 8,
+      "created_at": "2024-12-09T10:28:40Z",
+      "archived": false,
+      "size": 1724,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 6,
+        "issues_closed": 0
+      },
+      "contributors_count": 3,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 21,
+        "issues_closed": 0
+      },
+      "rank": 44,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 41,
+        "contributors": 22,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-blog",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever Gauzy Blog",
+      "language": null,
+      "topics": [],
+      "license": null,
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2025-03-02T10:40:59Z",
+      "archived": false,
+      "size": 18,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 45,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-sdk-python",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Gauzy™ Python SDK",
+      "language": "Python",
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-02-13T16:02:46Z",
+      "archived": false,
+      "size": 17,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 46,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-sdk-typescript",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Gauzy™ TypeScript SDK",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 2,
+      "created_at": "2026-02-13T16:04:41Z",
+      "archived": false,
+      "size": 144,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 9,
+        "issues_closed": 0
+      },
+      "rank": 47,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 30,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-sdk-csharp",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Gauzy™ C# SDK",
+      "language": null,
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-02-13T16:05:18Z",
+      "archived": false,
+      "size": 18,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 48,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-sdk-java",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Gauzy™ Java SDK",
+      "language": null,
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "created_at": "2026-02-13T16:05:59Z",
+      "archived": false,
+      "size": 21,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 49,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/gauzy-sdk-go",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Gauzy™ Go SDK",
+      "language": "Go",
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "created_at": "2026-02-13T16:06:28Z",
+      "archived": false,
+      "size": 16,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 50,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/packages-registry",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Verdaccio Packages Registry (Proxy) for Ever projects",
+      "language": "Dockerfile",
+      "topics": [
+        "npm",
+        "packages",
+        "registry"
+      ],
+      "license": "MIT",
+      "homepage": "https://packages.ever.co",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-03-02T08:42:08Z",
+      "archived": false,
+      "size": 28,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 51,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/consent-kit",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Structural cookie-consent gating: declare trackers with a category, the library refuses to inject until it is granted. Vanilla + optional React. Published to npm as consent-gate.",
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 1,
+      "open_issues_count": 3,
+      "created_at": "2026-08-02T12:30:41Z",
+      "archived": false,
+      "size": 214,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 8,
+        "issues_closed": 0
+      },
+      "rank": 52,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 29,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-co/works-desktop",
+      "owner": "ever-co",
+      "stars_total": 1,
+      "description": "Ever® Works™ Desktop App - https://ever.works/downloads",
+      "language": null,
+      "topics": [],
+      "license": null,
+      "homepage": "https://ever.works/downloads",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-11T19:25:10Z",
+      "archived": false,
+      "size": 0,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "rank": 53,
+      "total_repos": 53,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 9,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-chairs-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "machine-readable data for awesome-chairs",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2025-11-07T18:50:51Z",
+      "archived": false,
+      "size": 4061,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 40,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/react-components-hub-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "machine-readable data for react-components-hub",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-02-15T13:28:19Z",
+      "archived": false,
+      "size": 2778,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 41,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 0,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/skills",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Ever® Works™ — Skills catalog - https://ever.works",
+      "language": "Python",
+      "topics": [],
+      "license": "Apache-2.0",
+      "homepage": "https://ever.works",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-07-17T19:43:51Z",
+      "archived": false,
+      "size": 193,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 8,
+        "issues_closed": 0
+      },
+      "rank": 42,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 29,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/web-template",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Ever Works general-purpose website template (Next.js) — marketing, landing & content sites. Part of the Ever Works template family.",
+      "language": "TypeScript",
+      "topics": [
+        "boilerplate",
+        "ever-works",
+        "landing-page",
+        "marketing",
+        "nextjs",
+        "tailwindcss",
+        "template",
+        "website"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": null,
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "created_at": "2026-07-18T21:27:57Z",
+      "archived": false,
+      "size": 383,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 22,
+        "issues_closed": 0
+      },
+      "contributors_count": 2,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 93,
+        "issues_closed": 0
+      },
+      "rank": 43,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 60,
+        "contributors": 18,
+        "issues_closed": 0,
+        "forks": 7
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/web-minimal-template",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Ever Works general-purpose minimal website template (Astro, static) — marketing, landing & content sites. Part of the Ever Works template family.",
+      "language": "TypeScript",
+      "topics": [
+        "astro",
+        "boilerplate",
+        "ever-works",
+        "landing-page",
+        "marketing",
+        "static",
+        "tailwindcss",
+        "template",
+        "website"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "created_at": "2026-07-18T21:28:27Z",
+      "archived": false,
+      "size": 196,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 19,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 23,
+        "issues_closed": 0
+      },
+      "rank": 44,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 42,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/demo-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Fictional demo content for demo.ever.works — the public Ever Works directory demo",
+      "language": null,
+      "topics": [],
+      "license": "MIT",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-08-24T09:06:15Z",
+      "archived": false,
+      "size": 99,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "rank": 45,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 9,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/platforms",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "The Ever platform catalog the Ever Works App Launcher reads",
+      "language": "JavaScript",
+      "topics": [],
+      "license": "MIT",
+      "homepage": "https://ever.works",
+      "forks_count": 0,
+      "open_issues_count": 2,
+      "created_at": "2026-09-17T19:56:38Z",
+      "archived": false,
+      "size": 40,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 46,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 0,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-uptime-monitoring-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Data for Awesome Uptime Monitoring — https://uptime-monitoring.ever.works (built with Ever Works)",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "created_at": "2026-11-21T01:01:34Z",
+      "archived": false,
+      "size": 171,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 4,
+        "issues_closed": 1
+      },
+      "contributors_count": 3,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 11,
+        "issues_closed": 1
+      },
+      "rank": 47,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 33,
+        "contributors": 22,
+        "issues_closed": 10,
+        "forks": 11
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-uptime-monitoring",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Imported from https://github.com/ever-works/awesome-uptime-monitoring-data",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-21T01:01:54Z",
+      "archived": false,
+      "size": 94,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 3,
+        "issues_closed": 0
+      },
+      "rank": 48,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 18,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-webhooks",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Imported from https://github.com/ever-works/awesome-webhooks-data",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-21T01:49:47Z",
+      "archived": false,
+      "size": 6,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "rank": 49,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 9,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-erp-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Data for Awesome ERP — https://erp.ever.works (built with Ever Works)",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-21T18:41:10Z",
+      "archived": false,
+      "size": 68,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 5,
+        "issues_closed": 0
+      },
+      "rank": 50,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 24,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-legal-tech",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "A curated directory of legal-tech software: practice management, legal AI, contract management, e-discovery and billing.",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-22T04:59:23Z",
+      "archived": false,
+      "size": 9,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 1,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "rank": 51,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 14,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-nonprofit-software-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Data for Awesome Nonprofit Software — https://nonprofits.ever.works (built with Ever Works)",
+      "language": null,
+      "topics": [],
+      "license": "NOASSERTION",
+      "homepage": null,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-11-22T05:11:55Z",
+      "archived": false,
+      "size": 116,
+      "weekly": {
+        "new_stars": 0,
+        "pushes": 2,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 7,
+        "issues_closed": 0
+      },
+      "rank": 52,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 27,
+        "contributors": 11,
+        "issues_closed": 0,
+        "forks": 0
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/awesome-ai-startups-data",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Machine-readable data for awesome-ai-startups: AI companies by sector, https://aistartups.ever.works",
+      "language": null,
+      "topics": [],
+      "license": "CC-BY-SA-4.0",
+      "homepage": "https://aistartups.ever.works",
+      "forks_count": 5,
+      "open_issues_count": 0,
+      "created_at": "2026-12-07T17:51:50Z",
+      "archived": false,
+      "size": 3712,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 20,
+        "issues_closed": 1
+      },
+      "contributors_count": 4,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 20,
+        "issues_closed": 1
+      },
+      "rank": 53,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 40,
+        "contributors": 26,
+        "issues_closed": 10,
+        "forks": 18
+      },
+      "attributes_scale": "benchmark"
+    },
+    {
+      "name": "ever-works/ever-gauzy-template",
+      "owner": "ever-works",
+      "stars_total": 1,
+      "description": "Ever Works App Blueprint for Ever Gauzy: one company's own installation (API, web app, worker, Postgres, Redis) on its own address.",
+      "language": null,
+      "topics": [],
+      "license": "MIT",
+      "homepage": "https://github.com/ever-works/templates",
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "created_at": "2026-12-12T10:17:03Z",
+      "archived": false,
+      "size": 18,
+      "weekly": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "contributors_count": 1,
+      "window_8w": {
+        "new_stars": 1,
+        "pushes": 0,
+        "issues_closed": 0
+      },
+      "rank": 54,
+      "total_repos": 54,
+      "attributes": {
+        "stars": 6,
+        "new_stars": 8,
+        "pushes": 0,
         "contributors": 11,
         "issues_closed": 0,
         "forks": 0

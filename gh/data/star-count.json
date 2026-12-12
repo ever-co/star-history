@@ -4,17 +4,17 @@
     {
       "threshold": 0,
       "label": "all",
-      "count": 20
+      "count": 107
     },
     {
       "threshold": 10,
       "label": "10+",
-      "count": 12
+      "count": 29
     },
     {
       "threshold": 100,
       "label": "100+",
-      "count": 8
+      "count": 9
     },
     {
       "threshold": 500,

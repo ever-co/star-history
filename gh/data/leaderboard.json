@@ -3,11 +3,11 @@
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8942
+      "stars_total": 8944
     },
     {
       "name": "ever-co/traduora",
-      "stars_total": 2139
+      "stars_total": 2140
     },
     {
       "name": "ever-co/demand",
@@ -15,7 +15,7 @@
     },
     {
       "name": "ever-co/teams",
-      "stars_total": 614
+      "stars_total": 615
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -23,42 +23,130 @@
     },
     {
       "name": "ever-co/works",
-      "stars_total": 208
+      "stars_total": 209
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 145
+      "stars_total": 147
+    },
+    {
+      "name": "ever-co/jobs",
+      "stars_total": 144
     },
     {
       "name": "ever-works/awesome-mcp-servers",
       "stars_total": 142
     },
     {
+      "name": "ever-co/opensaas",
+      "stars_total": 66
+    },
+    {
+      "name": "ever-co/api-starter-kit",
+      "stars_total": 49
+    },
+    {
       "name": "ever-co/rec",
-      "stars_total": 37
+      "stars_total": 38
     },
     {
       "name": "ever-works/awesome-vector-databases",
       "stars_total": 29
     },
     {
+      "name": "ever-co/gauzy-pulumi",
+      "stars_total": 28
+    },
+    {
+      "name": "ever-co/gauzy-desktop-timer",
+      "stars_total": 27
+    },
+    {
+      "name": "ever-co/cli",
+      "stars_total": 26
+    },
+    {
       "name": "ever-works/awesome-rust-ai-libraries",
       "stars_total": 26
+    },
+    {
+      "name": "ever-co/gauzy-desktop",
+      "stars_total": 25
+    },
+    {
+      "name": "ever-co/rec-desktop",
+      "stars_total": 24
     },
     {
       "name": "ever-works/directory-web-template",
       "stars_total": 22
     },
     {
+      "name": "ever-co/gauzy-server",
+      "stars_total": 18
+    },
+    {
+      "name": "ever-co/hiring",
+      "stars_total": 17
+    },
+    {
+      "name": "ever-works/awesome",
+      "stars_total": 15
+    },
+    {
+      "name": "ever-co/gauzy-docs",
+      "stars_total": 14
+    },
+    {
+      "name": "ever-co/webapp-starter-kit",
+      "stars_total": 14
+    },
+    {
+      "name": "ever-co/demand-docs",
+      "stars_total": 13
+    },
+    {
+      "name": "ever-co/feature-requests",
+      "stars_total": 11
+    },
+    {
+      "name": "ever-co/handbook",
+      "stars_total": 11
+    },
+    {
+      "name": "ever-co/hust",
+      "stars_total": 11
+    },
+    {
+      "name": "ever-co/gauzy-agent",
+      "stars_total": 6
+    },
+    {
       "name": "ever-works/awesome-starters",
       "stars_total": 6
     },
     {
-      "name": "ever-works/awesome-compliance-automation",
+      "name": "ever-works/awesome-mcp-servers-data",
+      "stars_total": 6
+    },
+    {
+      "name": "ever-co/massaza-website",
       "stars_total": 5
     },
     {
-      "name": "ever-works/awesome-memos",
+      "name": "ever-co/dev-pulumi",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-co/gauzy-mcp-server",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-works/awesome-vector-databases-data",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-works/awesome-compliance-automation",
       "stars_total": 5
     },
     {
@@ -66,11 +154,59 @@
       "stars_total": 5
     },
     {
+      "name": "ever-works/awesome-memos",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-co/demand-pulumi",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-co/teams-docs",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-co/charts",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-co/gauzy-terraform",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-co/gauzy-terraform-aws",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-works/awesome-time-tracking-data",
+      "stars_total": 4
+    },
+    {
       "name": "ever-works/awesome-remote-team-tools",
       "stars_total": 4
     },
     {
-      "name": "ever-works/directory-web-minimal-template",
+      "name": "ever-works/templates",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-co/gauzy-api-server",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-co/gauzy-plugins-plane",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-co/gauzy-ai",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/awesome-data",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/awesome-startup-books-data",
       "stars_total": 3
     },
     {
@@ -78,8 +214,220 @@
       "stars_total": 3
     },
     {
+      "name": "ever-works/awesome-compliance-automation-data",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/react-components-hub",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/sustainable-fashion",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/awesome-rust-ai-libraries-data",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/directory-web-minimal-template",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/awesome-memos-data",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-works/awesome-rust-tools-and-frameworks",
+      "stars_total": 3
+    },
+    {
+      "name": "ever-co/devops",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/.github",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/terms-acceptance",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/async",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/sh",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/connect-sdk",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/ui",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-remote-team-tools-data",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/sustainable-fashion-data",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-open-source-llms-data",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-memes-data",
+      "stars_total": 2
+    },
+    {
       "name": "ever-works/awesome-memes",
       "stars_total": 2
+    },
+    {
+      "name": "ever-works/agents",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/missions",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/works",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/orgs",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-rust-tools-and-frameworks-data",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/.github",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-website-builders",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-log-management",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/moppaza-website",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/teams-desktop",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/docs",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/gauzy-blog",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/gauzy-sdk-python",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/gauzy-sdk-typescript",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/gauzy-sdk-csharp",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/gauzy-sdk-java",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/gauzy-sdk-go",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/packages-registry",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/consent-kit",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/works-desktop",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-chairs-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/react-components-hub-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/skills",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/web-template",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/web-minimal-template",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/demo-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/platforms",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-uptime-monitoring-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-uptime-monitoring",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-webhooks",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-erp-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-legal-tech",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-nonprofit-software-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-ai-startups-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/ever-gauzy-template",
+      "stars_total": 1
     }
   ]
 }
