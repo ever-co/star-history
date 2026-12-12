@@ -4,7 +4,7 @@
     {
       "name": "ever-co/gauzy",
       "owner": "ever-co",
-      "stars_total": 8941,
+      "stars_total": 8942,
       "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
       "language": "TypeScript",
       "topics": [
@@ -32,20 +32,20 @@
       "license": "AGPL-3.0",
       "homepage": "https://gauzy.co",
       "forks_count": 1374,
-      "open_issues_count": 158,
+      "open_issues_count": 146,
       "created_at": "2019-06-02T09:47:13Z",
       "archived": false,
-      "size": 341919,
+      "size": 342399,
       "weekly": {
-        "new_stars": 19,
-        "pushes": 192,
+        "new_stars": 20,
+        "pushes": 348,
         "issues_closed": 0
       },
       "contributors_count": 95,
       "window_8w": {
-        "new_stars": 617,
-        "pushes": 7601,
-        "issues_closed": 450
+        "new_stars": 612,
+        "pushes": 7358,
+        "issues_closed": 402
       },
       "rank": 1,
       "total_repos": 6,
@@ -54,7 +54,7 @@
         "new_stars": 75,
         "pushes": 100,
         "contributors": 73,
-        "issues_closed": 88,
+        "issues_closed": 87,
         "forks": 73
       },
       "attributes_scale": "benchmark"
@@ -62,7 +62,7 @@
     {
       "name": "ever-co/traduora",
       "owner": "ever-co",
-      "stars_total": 2138,
+      "stars_total": 2139,
       "description": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co",
       "language": "TypeScript",
       "topics": [
@@ -83,27 +83,27 @@
       "license": "AGPL-3.0",
       "homepage": "https://traduora.co",
       "forks_count": 225,
-      "open_issues_count": 99,
+      "open_issues_count": 97,
       "created_at": "2019-03-05T07:46:09Z",
       "archived": false,
-      "size": 17836,
+      "size": 18949,
       "weekly": {
-        "new_stars": 0,
-        "pushes": 55,
+        "new_stars": 1,
+        "pushes": 82,
         "issues_closed": 0
       },
       "contributors_count": 38,
       "window_8w": {
-        "new_stars": 2,
-        "pushes": 349,
+        "new_stars": 3,
+        "pushes": 376,
         "issues_closed": 3
       },
       "rank": 2,
       "total_repos": 6,
       "attributes": {
         "stars": 67,
-        "new_stars": 13,
-        "pushes": 77,
+        "new_stars": 16,
+        "pushes": 78,
         "contributors": 59,
         "issues_closed": 20,
         "forks": 55
@@ -113,7 +113,7 @@
     {
       "name": "ever-co/demand",
       "owner": "ever-co",
-      "stars_total": 1874,
+      "stars_total": 1875,
       "description": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
       "language": "TypeScript",
       "topics": [
@@ -146,7 +146,7 @@
       "archived": false,
       "size": 39154,
       "weekly": {
-        "new_stars": 2,
+        "new_stars": 3,
         "pushes": 8,
         "issues_closed": 0
       },
@@ -191,20 +191,20 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://ever.team",
-      "forks_count": 118,
+      "forks_count": 119,
       "open_issues_count": 220,
       "created_at": "2022-10-11T15:31:48Z",
       "archived": false,
-      "size": 133796,
+      "size": 133869,
       "weekly": {
         "new_stars": 1,
-        "pushes": 423,
+        "pushes": 193,
         "issues_closed": 3
       },
       "contributors_count": 46,
       "window_8w": {
         "new_stars": 28,
-        "pushes": 7399,
+        "pushes": 7401,
         "issues_closed": 314
       },
       "rank": 4,
@@ -245,20 +245,20 @@
       "license": "CC-BY-SA-4.0",
       "homepage": "https://timetrack.ever.works",
       "forks_count": 29,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "created_at": "2023-11-04T12:58:22Z",
       "archived": false,
       "size": 6575,
       "weekly": {
         "new_stars": 3,
         "pushes": 1,
-        "issues_closed": 4
+        "issues_closed": 5
       },
       "contributors_count": 5,
       "window_8w": {
         "new_stars": 11,
         "pushes": 10,
-        "issues_closed": 4
+        "issues_closed": 5
       },
       "rank": 1,
       "total_repos": 14,
@@ -267,7 +267,7 @@
         "new_stars": 29,
         "pushes": 32,
         "contributors": 29,
-        "issues_closed": 23,
+        "issues_closed": 26,
         "forks": 34
       },
       "attributes_scale": "benchmark"
@@ -275,7 +275,7 @@
     {
       "name": "ever-co/works",
       "owner": "ever-co",
-      "stars_total": 207,
+      "stars_total": 208,
       "description": "Ever® Works™ - The Workshop for AI. An open agentic runtime that autonomously researches, ships, and maintains entire businesses, 24/7 - https://ever.works",
       "language": "TypeScript",
       "topics": [
@@ -291,17 +291,17 @@
       "open_issues_count": 4,
       "created_at": "2025-01-06T16:50:16Z",
       "archived": false,
-      "size": 233859,
+      "size": 236285,
       "weekly": {
         "new_stars": 3,
-        "pushes": 210,
+        "pushes": 186,
         "issues_closed": 0
       },
       "contributors_count": 10,
       "window_8w": {
-        "new_stars": 38,
-        "pushes": 3237,
-        "issues_closed": 5
+        "new_stars": 39,
+        "pushes": 2918,
+        "issues_closed": 3
       },
       "rank": 5,
       "total_repos": 6,
@@ -310,7 +310,7 @@
         "new_stars": 43,
         "pushes": 100,
         "contributors": 39,
-        "issues_closed": 26,
+        "issues_closed": 20,
         "forks": 35
       },
       "attributes_scale": "benchmark"
@@ -318,7 +318,7 @@
     {
       "name": "ever-works/awesome-startup-books",
       "owner": "ever-works",
-      "stars_total": 143,
+      "stars_total": 145,
       "description": "A curated list of books for Startups",
       "language": null,
       "topics": [],
@@ -336,7 +336,7 @@
       },
       "contributors_count": 1,
       "window_8w": {
-        "new_stars": 84,
+        "new_stars": 85,
         "pushes": 3,
         "issues_closed": 0
       },
@@ -371,13 +371,13 @@
       ],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://mcpserver.ever.works",
-      "forks_count": 166,
-      "open_issues_count": 1,
+      "forks_count": 167,
+      "open_issues_count": 3,
       "created_at": "2025-05-14T01:00:14Z",
       "archived": false,
       "size": 8168,
       "weekly": {
-        "new_stars": 1,
+        "new_stars": 0,
         "pushes": 1,
         "issues_closed": 55
       },
@@ -402,7 +402,7 @@
     {
       "name": "ever-co/rec",
       "owner": "ever-co",
-      "stars_total": 36,
+      "stars_total": 37,
       "description": "Ever® Rec™ - Open Screen Capture, Screen Recording, Images & Video Sharing Platform - https://rec.so",
       "language": "TypeScript",
       "topics": [
@@ -430,21 +430,21 @@
       "archived": false,
       "size": 20832,
       "weekly": {
-        "new_stars": 0,
+        "new_stars": 1,
         "pushes": 17,
         "issues_closed": 0
       },
       "contributors_count": 8,
       "window_8w": {
-        "new_stars": 2,
+        "new_stars": 3,
         "pushes": 335,
         "issues_closed": 6
       },
       "rank": 6,
       "total_repos": 6,
       "attributes": {
-        "stars": 31,
-        "new_stars": 13,
+        "stars": 32,
+        "new_stars": 16,
         "pushes": 77,
         "contributors": 35,
         "issues_closed": 28,
@@ -507,20 +507,20 @@
       "license": "CC-BY-SA-4.0",
       "homepage": null,
       "forks_count": 6,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "created_at": "2026-04-01T12:33:19Z",
       "archived": false,
       "size": 898,
       "weekly": {
         "new_stars": 0,
         "pushes": 1,
-        "issues_closed": 1
+        "issues_closed": 2
       },
       "contributors_count": 2,
       "window_8w": {
         "new_stars": 6,
         "pushes": 1,
-        "issues_closed": 1
+        "issues_closed": 2
       },
       "rank": 5,
       "total_repos": 14,
@@ -529,7 +529,7 @@
         "new_stars": 23,
         "pushes": 9,
         "contributors": 18,
-        "issues_closed": 10,
+        "issues_closed": 16,
         "forks": 20
       },
       "attributes_scale": "benchmark"
@@ -555,19 +555,19 @@
       "license": "AGPL-3.0",
       "homepage": "https://ever.works",
       "forks_count": 3,
-      "open_issues_count": 13,
+      "open_issues_count": 14,
       "created_at": "2025-01-06T16:51:42Z",
       "archived": false,
-      "size": 52394,
+      "size": 55330,
       "weekly": {
         "new_stars": 0,
-        "pushes": 94,
+        "pushes": 99,
         "issues_closed": 0
       },
       "contributors_count": 11,
       "window_8w": {
         "new_stars": 2,
-        "pushes": 431,
+        "pushes": 436,
         "issues_closed": 0
       },
       "rank": 6,
@@ -797,19 +797,19 @@
       "license": "AGPL-3.0",
       "homepage": "https://ever.works",
       "forks_count": 2,
-      "open_issues_count": 3,
+      "open_issues_count": 2,
       "created_at": "2026-04-10T20:37:44Z",
       "archived": false,
-      "size": 5197,
+      "size": 5201,
       "weekly": {
         "new_stars": 0,
-        "pushes": 37,
+        "pushes": 38,
         "issues_closed": 0
       },
       "contributors_count": 3,
       "window_8w": {
         "new_stars": 0,
-        "pushes": 88,
+        "pushes": 89,
         "issues_closed": 0
       },
       "rank": 12,
@@ -870,7 +870,7 @@
       "topics": [],
       "license": "CC-BY-SA-4.0",
       "homepage": null,
-      "forks_count": 1,
+      "forks_count": 0,
       "open_issues_count": 0,
       "created_at": "2026-05-02T15:48:12Z",
       "archived": false,
@@ -894,7 +894,7 @@
         "pushes": 14,
         "contributors": 11,
         "issues_closed": 0,
-        "forks": 7
+        "forks": 0
       },
       "attributes_scale": "benchmark"
     }

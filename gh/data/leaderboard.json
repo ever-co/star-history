@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8941
+      "stars_total": 8942
     },
     {
       "name": "ever-co/traduora",
-      "stars_total": 2138
+      "stars_total": 2139
     },
     {
       "name": "ever-co/demand",
-      "stars_total": 1874
+      "stars_total": 1875
     },
     {
       "name": "ever-co/teams",
@@ -23,11 +23,11 @@
     },
     {
       "name": "ever-co/works",
-      "stars_total": 207
+      "stars_total": 208
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 143
+      "stars_total": 145
     },
     {
       "name": "ever-works/awesome-mcp-servers",
@@ -35,7 +35,7 @@
     },
     {
       "name": "ever-co/rec",
-      "stars_total": 36
+      "stars_total": 37
     },
     {
       "name": "ever-works/awesome-vector-databases",

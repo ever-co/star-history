@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 19,
-      "stars_total": 8941
+      "new_stars": 20,
+      "stars_total": 8942
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 9,
-      "stars_total": 143
+      "stars_total": 145
+    },
+    {
+      "name": "ever-co/demand",
+      "new_stars": 3,
+      "stars_total": 1875
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -19,12 +24,12 @@
     {
       "name": "ever-co/works",
       "new_stars": 3,
-      "stars_total": 207
+      "stars_total": 208
     },
     {
-      "name": "ever-co/demand",
-      "new_stars": 2,
-      "stars_total": 1874
+      "name": "ever-co/traduora",
+      "new_stars": 1,
+      "stars_total": 2139
     },
     {
       "name": "ever-co/teams",
@@ -32,19 +37,14 @@
       "stars_total": 614
     },
     {
-      "name": "ever-works/awesome-mcp-servers",
-      "new_stars": 1,
-      "stars_total": 142
-    },
-    {
-      "name": "ever-co/traduora",
-      "new_stars": 0,
-      "stars_total": 2138
-    },
-    {
       "name": "ever-co/rec",
+      "new_stars": 1,
+      "stars_total": 37
+    },
+    {
+      "name": "ever-works/awesome-mcp-servers",
       "new_stars": 0,
-      "stars_total": 36
+      "stars_total": 142
     },
     {
       "name": "ever-works/awesome-vector-databases",
