@@ -108,24 +108,49 @@ on this host", never "paste a token".
 
 ## The allowlist
 
-`ever/allowlist.json` maps **Host → allowed repos**. The gate runs in `/svg` before any cache
-lookup, GitHub call or render, so a rejected repo can never consume our PAT quota or land in the
-cache. Rules:
+`ever/allowlist.json` maps **Host → allowed repos**. The gate runs in `/svg` and `/api/star-data`
+before any cache lookup, chart fetch or render, so a rejected repo can never land in the cache.
+Since 2026-12-12 both Ever hosts (`stats-github.ever.co` and `.ever.works`) answer
+**`ever-co/*` and `ever-works/*`**, so a new product repo works the day it is public, with no edit here.
+Rules:
 
-- Matching is case-insensitive; `owner/*` wildcards work.
+- Matching is case-insensitive.
+- **`owner/*` = the owner's public repos, as GitHub lists them right now** (`GET /orgs/{owner}/repos?type=public`,
+  falling back to `/users/{owner}/repos`). The backend reads each listing at startup and re-reads it every
+  10 minutes, and at most once a minute when a request names a repo the listing does not have yet (so a repo
+  made public a minute ago works on the next request). Consequences:
+  - a **private** repo never matches, although our PAT is an admin on it, so its stars and even its name cannot
+    leak through a public chart (`ever-co/now` and `ever-co/zero` answer 403 until they are opened);
+  - a **made-up** name costs no PAT call, and a flood of them re-reads a listing at most once a minute;
+  - if GitHub cannot be listed at all, the wildcard matches nothing (fails closed) until a read succeeds; a
+    failed re-read keeps the last good listing for at most an hour, then fails closed too.
+- **An exact entry is served only while the repo it points at is public** (`GET /repos/{name}`, following
+  GitHub's redirect, cached and refreshed the same way). `cloc-co/zero` redirects to the private
+  `ever-co/zero`, and until 2026-12-12 `stats-github.cloc.com` charted it; it now answers 403.
+- `/svg` and `/api/star-data` trim and lowercase each name once and use that spelling for the gate, the cache
+  key and the GitHub URL, so case or whitespace variants share one cache entry. `/api/star-data` still echoes
+  each name as the caller wrote it, because the UI looks its data up by what the visitor typed.
+- `/healthz` shows what each wildcard resolved to (`allowlist.owners`: public repo count and when it was read).
+- A name that is not a valid GitHub `owner/repo` (`..`, a third path segment, `?`, `%`, …) is rejected before
+  matching, so a wildcard can never turn into a different GitHub API URL.
 - A Host that isn't listed falls back to `default`, which is empty → **fails closed**.
 - **Every** repo in a multi-repo request must be allowed, or the whole request is rejected.
 - Corrupt JSON refuses to start rather than falling open.
 - No allowlist file at all → allowlist disabled, upstream behaviour.
-- A renamed or moved repo is listed under its **old and new** name (2026-12-06: `ever-co/ever-gauzy` →
-  `ever-co/gauzy` and the other product repos, `ever-works/ever-works` → `ever-co/works`), so a README badge on
-  either name keeps working. Charts fetch by the requested name and GitHub redirects an old one, so the curve
-  is the same. `ever/seed-gh-data.mjs` collapses aliases to GitHub's canonical `full_name`, so the UI lists
-  each repo once.
+- A renamed or moved repo keeps its **old** name as an exact entry (2026-12-06: `ever-co/ever-gauzy` →
+  `ever-co/gauzy` and the other product repos, `ever-works/ever-works` → `ever-co/works`): GitHub redirects the
+  old name but no longer lists it, so the wildcard alone would 403 a README badge that still uses it. Charts
+  fetch by the requested name and GitHub redirects an old one, so the curve is the same.
+  `ever/seed-gh-data.mjs` collapses aliases to GitHub's canonical `full_name`, so the UI lists each repo once.
+- The UI (leaderboard, `/owner/repo` pages, autocomplete) is narrower than the gate: the seed adds a wildcard
+  owner's repos that are public, not forks, not archived and have at least `SEED_MIN_STARS` stars (default 1),
+  which keeps the ~230 zero-star data repos under `ever-works` out of the sidebar. A repo below that still
+  charts on `/svg` and `/#owner/repo`.
 
-Editing the allowlist needs an image rebuild, because the UI's leaderboard and autocomplete are
-baked at build time from the same file. For an emergency runtime-only change, point
-`ALLOWLIST_FILE` at a mounted ConfigMap.
+A new public repo under a wildcard owner needs **nothing**: charts work within a minute, and the
+next daily data refresh adds its page and leaderboard row. Editing the allowlist itself needs an
+image rebuild, because the UI's leaderboard and autocomplete are baked at build time from the same
+file. For an emergency runtime-only change, point `ALLOWLIST_FILE` at a mounted ConfigMap.
 
 After changing the repo list, regenerate the UI data:
 
@@ -142,6 +167,7 @@ Repos the token cannot see are skipped with a warning rather than failing the ru
 |---|---|---|
 | `ENVPATH` | backend | Path to the token file, one PAT per line. |
 | `ALLOWLIST_FILE` | backend | Override the allowlist path. |
+| `SEED_MIN_STARS` | `ever/seed-gh-data.mjs` | Fewest stars a wildcard-discovered repo needs to get a page and a leaderboard row. Default 1. |
 | `CACHE_TTL_SECONDS` | backend | Cache TTL and emitted `max-age`. Floor 3600, default 86400. |
 | `PORT` | backend | Listen port, default 8080. |
 | `NEXT_PUBLIC_API_URL` | frontend build | `same-origin` in our deployment — see below. |

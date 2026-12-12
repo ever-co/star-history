@@ -2,58 +2,50 @@
   "_readme": [
     "CANONICAL repo allowlist for the Ever self-hosted star-history instance.",
     "This ONE file drives three things, so edit it here and nowhere else:",
-    "  1. backend/allowlist.ts  - which repos /svg will answer for, per Host header",
-    "  2. ever/seed-gh-data.mjs - the leaderboard + autocomplete data baked into the UI",
+    "  1. backend/allowlist.ts  - which repos /svg and /api/star-data answer for, per Host header",
+    "  2. ever/seed-gh-data.mjs - the leaderboard + repo pages + autocomplete baked into the UI",
     "  3. the README badges in each product repo",
     "",
-    "Matching is case-insensitive. 'owner/*' wildcards are supported.",
+    "Two kinds of entry. Matching is case-insensitive.",
+    "  'owner/*'    every PUBLIC repo the owner has on GitHub right now, read from GitHub's own",
+    "               listing (re-read every 10 min). A new or newly opened repo works with no edit",
+    "               here; a private repo never matches, so its stars cannot leak through our PAT.",
+    "               The seed adds such repos to the UI if they are not forks, not archived and",
+    "               have at least SEED_MIN_STARS stars (default 1).",
+    "  'owner/repo' one exact repo. Needed for the OLD name of a renamed or moved repo, which",
+    "               GitHub redirects but no longer lists, so README badges on that name keep working.",
+    "               Served only while the repo it lands on is public (cloc-co/zero -> private ever-co/zero: 403).",
+    "",
     "A Host not listed under 'hosts' falls back to 'default'. 'default' is empty,",
     "so the service FAILS CLOSED: an unknown Host answers nothing.",
-    "",
-    "A renamed or moved repo keeps its OLD name next to its new one, so README badges on",
-    "either name keep working (GitHub redirects the old name). The seed script collapses",
-    "such aliases to GitHub's canonical full_name, so the UI lists the repo once.",
     "",
     "Changing this file requires an image rebuild (the UI data is baked at build time).",
     "For an emergency runtime-only override, set ALLOWLIST_FILE to a mounted ConfigMap."
   ],
-
   "default": [],
-
   "hosts": {
     "stats-github.ever.co": [
+      "ever-co/*",
+      "ever-works/*",
       "ever-co/ever-gauzy",
       "ever-co/ever-teams",
       "ever-co/ever-rec",
       "ever-co/ever-demand",
       "ever-co/ever-traduora",
-      "ever-co/gauzy",
-      "ever-co/teams",
-      "ever-co/rec",
-      "ever-co/demand",
-      "ever-co/traduora"
-    ],
-
-    "stats-github.ever.works": [
-      "ever-co/works",
       "ever-co/ever-works",
-      "ever-works/ever-works",
-      "ever-works/directory-web-template",
-      "ever-works/directory-web-minimal-template",
-      "ever-works/awesome-chairs",
-      "ever-works/awesome-compliance-automation",
-      "ever-works/awesome-mcp-servers",
-      "ever-works/awesome-memes",
-      "ever-works/awesome-memos",
-      "ever-works/awesome-open-source-llms",
-      "ever-works/awesome-remote-team-tools",
-      "ever-works/awesome-rust-ai-libraries",
-      "ever-works/awesome-starters",
-      "ever-works/awesome-startup-books",
-      "ever-works/awesome-time-tracking",
-      "ever-works/awesome-vector-databases"
+      "ever-works/ever-works"
     ],
-
+    "stats-github.ever.works": [
+      "ever-co/*",
+      "ever-works/*",
+      "ever-co/ever-gauzy",
+      "ever-co/ever-teams",
+      "ever-co/ever-rec",
+      "ever-co/ever-demand",
+      "ever-co/ever-traduora",
+      "ever-co/ever-works",
+      "ever-works/ever-works"
+    ],
     "stats-github.cloc.com": [
       "cloc-co/zero"
     ]
