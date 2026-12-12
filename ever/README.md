@@ -122,8 +122,14 @@ Rules:
   - a **private** repo never matches, although our PAT is an admin on it, so its stars and even its name cannot
     leak through a public chart (`ever-co/now` and `ever-co/zero` answer 403 until they are opened);
   - a **made-up** name costs no PAT call, and a flood of them re-reads a listing at most once a minute;
-  - if GitHub cannot be listed at all, the wildcard matches nothing (fails closed) until a read succeeds, and a
-    failed re-read keeps the last good listing.
+  - if GitHub cannot be listed at all, the wildcard matches nothing (fails closed) until a read succeeds; a
+    failed re-read keeps the last good listing for at most an hour, then fails closed too.
+- **An exact entry is served only while the repo it points at is public** (`GET /repos/{name}`, following
+  GitHub's redirect, cached and refreshed the same way). `cloc-co/zero` redirects to the private
+  `ever-co/zero`, and until 2026-12-12 `stats-github.cloc.com` charted it; it now answers 403.
+- `/svg` and `/api/star-data` trim and lowercase each name once and use that spelling for the gate, the cache
+  key and the GitHub URL, so case or whitespace variants share one cache entry. `/api/star-data` still echoes
+  each name as the caller wrote it, because the UI looks its data up by what the visitor typed.
 - `/healthz` shows what each wildcard resolved to (`allowlist.owners`: public repo count and when it was read).
 - A name that is not a valid GitHub `owner/repo` (`..`, a third path segment, `?`, `%`, …) is rejected before
   matching, so a wildcard can never turn into a different GitHub API URL.

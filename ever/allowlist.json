@@ -14,6 +14,7 @@
     "               have at least SEED_MIN_STARS stars (default 1).",
     "  'owner/repo' one exact repo. Needed for the OLD name of a renamed or moved repo, which",
     "               GitHub redirects but no longer lists, so README badges on that name keep working.",
+    "               Served only while the repo it lands on is public (cloc-co/zero -> private ever-co/zero: 403).",
     "",
     "A Host not listed under 'hosts' falls back to 'default'. 'default' is empty,",
     "so the service FAILS CLOSED: an unknown Host answers nothing.",

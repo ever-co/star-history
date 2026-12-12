@@ -15,7 +15,7 @@ import {
   getBase64Image,
 } from "./utils.js";
 import { getNextToken, markTokenExhausted, initTokenFromEnv } from "./token.js";
-import { initAllowlist, rejectedRepos, allowedFor, isAllowlistEnabled, ownerListingStats } from "./allowlist.js";
+import { initAllowlist, rejectedRepos, allowedFor, isAllowlistEnabled, ownerListingStats, normalizeRepo } from "./allowlist.js";
 import { CHART_SIZES, MAX_REQUEST_AMOUNT, MAX_REPOS_PER_REQUEST } from "./const.js";
 import { initOgAssets, renderOgCard } from "./og-card.js";
 import { loadRepos } from "../shared/common/repo-data.js";
@@ -85,17 +85,23 @@ const startServer = async () => {
     if (!reposParam) {
       return c.json({ error: "Repo name required" }, 400);
     }
-    const repos = reposParam.split(",").map((r) => r.trim()).filter(Boolean);
-    if (repos.length > MAX_REPOS_PER_REQUEST) {
+    // `requested` is what the caller wrote (echoed back, so the UI finds its own keys);
+    // `repos` is the ONE normalized spelling used for the gate, the cache key and the GitHub
+    // URL. Checking one spelling and fetching another let case variants of an allowed repo
+    // each miss the cache and refetch its whole history.
+    const requested = reposParam.split(",").map((r) => r.trim()).filter(Boolean);
+    if (requested.length > MAX_REPOS_PER_REQUEST) {
       return c.json({ error: `Too many repos: max ${MAX_REPOS_PER_REQUEST} per request` }, 400);
     }
+    const repos = Array.from(new Set(requested.map(normalizeRepo)));
+    const asRequested = (repo: string) => requested.find((r) => normalizeRepo(r) === repo) ?? repo;
 
     const host = c.req.header("host");
     const rejected = await rejectedRepos(host, repos);
     if (rejected.length > 0) {
       return c.json(
         {
-          error: `Not allowed on this host: ${rejected.join(", ")}`,
+          error: `Not allowed on this host: ${rejected.map(asRequested).join(", ")}`,
           allowed: allowedFor(host),
         },
         403
@@ -136,13 +142,19 @@ const startServer = async () => {
       } catch (error: any) {
         const status = error.status || 400;
         if (status === 403) markTokenExhausted(token);
-        return c.json({ error: error.message || "Failed to fetch star data", repo: error.repo }, status);
+        const repo = typeof error.repo === "string" ? asRequested(normalizeRepo(error.repo)) : error.repo;
+        return c.json({ error: error.message || "Failed to fetch star data", repo }, status);
       }
     }
 
     // Order the response the way the caller asked for, so chart series colours are stable.
-    const byRepo = new Map(data.map((d) => [d.repo.toLowerCase(), d]));
-    const ordered = repos.map((r) => byRepo.get(r.toLowerCase())).filter(Boolean);
+    const byRepo = new Map(data.map((d) => [normalizeRepo(d.repo), d]));
+    const ordered = requested
+      .map((r) => {
+        const d = byRepo.get(normalizeRepo(r));
+        return d && { ...d, repo: r };
+      })
+      .filter(Boolean);
 
     return c.json({ data: ordered }, 200, {
       "Cache-Control": `public, max-age=${CACHE_TTL_SECONDS}, s-maxage=${CACHE_TTL_SECONDS}`,
@@ -176,7 +188,10 @@ const startServer = async () => {
     if (!reposParam) {
       return c.text("Repo name required", 400);
     }
-    const repos = reposParam.split(",").filter(Boolean);
+    // Normalize here too, not only in the redirect above: that middleware parses the query
+    // differently (an encoded key such as "re%70os" slips past it), and the gate, the cache
+    // key and the GitHub URL must all see the same spelling.
+    const repos = Array.from(new Set(reposParam.split(",").map(normalizeRepo).filter(Boolean)));
     if (repos.length > MAX_REPOS_PER_REQUEST) {
       return c.text(`Too many repos: max ${MAX_REPOS_PER_REQUEST} per request`, 400);
     }

@@ -226,20 +226,23 @@ const listOwnerRepos = async (owner) => {
       throw err;
     }
   }
-  return found
-    .filter((r) => r.private === false && !r.fork && !r.archived && r.stargazers_count >= SEED_MIN_STARS)
-    .map((r) => r.full_name);
+  return found.filter((r) => r.private === false && !r.fork && !r.archived && r.stargazers_count >= SEED_MIN_STARS);
 };
 
 const allowlist = JSON.parse(readFileSync(join(HERE, "allowlist.json"), "utf-8"));
 const entries = [...new Set(Object.values(allowlist.hosts ?? {}).flat().map((r) => r.trim().toLowerCase()))];
 const wildcardOwners = entries.filter((r) => r.endsWith("/*")).map((r) => r.slice(0, -2));
 const wanted = entries.filter((r) => !r.endsWith("/*"));
+// The listing already holds each repo's metadata (the same object GET /repos/{name} returns
+// for these fields), so a listed repo skips that call: ~100 fewer requests a run.
+const listedMeta = new Map();
 for (const owner of wildcardOwners) {
   const listed = await listOwnerRepos(owner);
   console.log(`${owner}/*: ${listed.length} public repos (not forks, not archived, ${SEED_MIN_STARS}+ stars)`);
-  for (const name of listed) {
-    if (!wanted.includes(name.toLowerCase())) wanted.push(name.toLowerCase());
+  for (const r of listed) {
+    const name = r.full_name.toLowerCase();
+    listedMeta.set(name, r);
+    if (!wanted.includes(name)) wanted.push(name);
   }
 }
 
@@ -254,7 +257,7 @@ for (const name of wanted) {
   process.stdout.write(`  ${name} … `);
   let meta;
   try {
-    meta = await gh(`/repos/${name}`);
+    meta = listedMeta.get(name) ?? (await gh(`/repos/${name}`));
   } catch (err) {
     // A private repo (e.g. cloc-co/zero before it is opened) simply isn't in the UI yet.
     // Anything else (5xx, network) must FAIL the run: skipping it would drop the repo's
