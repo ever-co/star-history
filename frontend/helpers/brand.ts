@@ -92,7 +92,8 @@ export const BRANDS: Record<BrandId, Brand> = {
     },
 }
 
-/** Same mapping the backend allowlist uses, keyed by hostname. */
+/** Which brand (and whose repos the sidebar lists) a hostname gets. The backend charts
+ * ever-co/* and ever-works/* on both Ever hosts; the brand only decides the chrome. */
 export function brandFromHostname(hostname: string | undefined | null): Brand {
     const h = (hostname || "").toLowerCase()
     if (h.includes("ever.works")) return BRANDS["ever-works"]

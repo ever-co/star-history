@@ -6,7 +6,8 @@
  * (gh/star-fetch.ts + gh/star-generate.ts). We serve only our own repos, so the
  * global leaderboard is both unavailable to us and meaningless here. This script
  * builds the same four files straight from the GitHub REST API, scoped to the
- * repos in ever/allowlist.json:
+ * repos in ever/allowlist.json (an "owner/*" entry adds that owner's public, non-fork,
+ * non-archived repos with SEED_MIN_STARS+ stars, so a new product needs no edit):
  *
  *   repos.json          - per-repo cards (drives /[owner]/[repo] pages + autocomplete)
  *   leaderboard.json    - all-time star ranking across our repos
@@ -202,9 +203,45 @@ const metric = async (repo, label, fetchIt, kept) => {
 
 // --- collect the allowlisted repos (union across hosts, deduped) ---------------
 
+/**
+ * An owner's public repos that belong in the UI: not forks (someone else's project), not
+ * archived, and with at least SEED_MIN_STARS stars, so the hundreds of zero-star data repos
+ * under ever-works do not bury the products. The backend still charts every public repo of a
+ * wildcard owner; this only decides which get a card, a page and a leaderboard row.
+ */
+const SEED_MIN_STARS = Number(process.env.SEED_MIN_STARS ?? 1);
+const listOwnerRepos = async (owner) => {
+  const found = [];
+  for (const base of [`/orgs/${owner}/repos?type=public`, `/users/${owner}/repos?type=owner`]) {
+    try {
+      for (let page = 1; page <= 20; page++) {
+        const items = await gh(`${base}&per_page=100&page=${page}`);
+        found.push(...items);
+        if (items.length < 100) break;
+      }
+      break;
+    } catch (err) {
+      // /orgs/{user} is a 404: try /users/{user}. Anything else must fail the run.
+      if (err.status === 404 && base.startsWith("/orgs/")) continue;
+      throw err;
+    }
+  }
+  return found
+    .filter((r) => r.private === false && !r.fork && !r.archived && r.stargazers_count >= SEED_MIN_STARS)
+    .map((r) => r.full_name);
+};
+
 const allowlist = JSON.parse(readFileSync(join(HERE, "allowlist.json"), "utf-8"));
-const wanted = [...new Set(Object.values(allowlist.hosts ?? {}).flat().map((r) => r.trim()))]
-  .filter((r) => !r.endsWith("/*"));
+const entries = [...new Set(Object.values(allowlist.hosts ?? {}).flat().map((r) => r.trim().toLowerCase()))];
+const wildcardOwners = entries.filter((r) => r.endsWith("/*")).map((r) => r.slice(0, -2));
+const wanted = entries.filter((r) => !r.endsWith("/*"));
+for (const owner of wildcardOwners) {
+  const listed = await listOwnerRepos(owner);
+  console.log(`${owner}/*: ${listed.length} public repos (not forks, not archived, ${SEED_MIN_STARS}+ stars)`);
+  for (const name of listed) {
+    if (!wanted.includes(name.toLowerCase())) wanted.push(name.toLowerCase());
+  }
+}
 
 console.log(`Seeding gh/data from ${wanted.length} allowlisted repos…`);
 

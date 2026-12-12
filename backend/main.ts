@@ -15,7 +15,7 @@ import {
   getBase64Image,
 } from "./utils.js";
 import { getNextToken, markTokenExhausted, initTokenFromEnv } from "./token.js";
-import { initAllowlist, rejectedRepos, allowedFor, isAllowlistEnabled } from "./allowlist.js";
+import { initAllowlist, rejectedRepos, allowedFor, isAllowlistEnabled, ownerListingStats } from "./allowlist.js";
 import { CHART_SIZES, MAX_REQUEST_AMOUNT, MAX_REPOS_PER_REQUEST } from "./const.js";
 import { initOgAssets, renderOgCard } from "./og-card.js";
 import { loadRepos } from "../shared/common/repo-data.js";
@@ -63,6 +63,8 @@ const startServer = async () => {
         // Scoped to the requesting Host so a probe shows exactly what this vhost serves.
         host: c.req.header("host") ?? null,
         allowed: allowedFor(c.req.header("host")),
+        // What each "owner/*" resolved to: that owner's public repos on GitHub, re-read every 10 min.
+        owners: ownerListingStats(),
       },
     }, 200);
   });
@@ -89,7 +91,7 @@ const startServer = async () => {
     }
 
     const host = c.req.header("host");
-    const rejected = rejectedRepos(host, repos);
+    const rejected = await rejectedRepos(host, repos);
     if (rejected.length > 0) {
       return c.json(
         {
@@ -182,12 +184,13 @@ const startServer = async () => {
     // Allowlist gate — BEFORE any cache lookup, GitHub call or render, so a rejected
     // repo can never consume one of our PAT's rate-limit units or land in the cache.
     const host = c.req.header("host");
-    const rejected = rejectedRepos(host, repos);
+    const rejected = await rejectedRepos(host, repos);
     if (rejected.length > 0) {
       logger.warn(`403 ${host ?? "(no host)"} — not allowlisted: ${rejected.join(", ")}`);
       return c.text(
         `Not allowed on this host: ${rejected.join(", ")}\n` +
-          `${host ?? "this host"} serves only: ${allowedFor(host).join(", ") || "(nothing)"}\n`,
+          `${host ?? "this host"} serves only: ${allowedFor(host).join(", ") || "(nothing)"}\n` +
+          `("owner/*" means that owner's public repositories.)\n`,
         403
       );
     }

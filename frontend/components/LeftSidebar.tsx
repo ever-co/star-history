@@ -24,9 +24,10 @@ const LeftSidebar: React.FC = () => {
     // Weekly tab opened on a wall of "+0" and looked broken.
     const [activeTab, setActiveTab] = useState<Tab>("alltime")
 
-    // Ever fork: one build serves every host, and each host answers only for its own org,
-    // so list only that org's repos. Resolved after mount like the rest of the brand; the
-    // list stays invisible until then so the other orgs' rows never flash.
+    // Ever fork: one build serves every host, and each host is branded for one org, so list
+    // only that org's repos (the backend charts both Ever orgs on both Ever hosts). Resolved
+    // after mount like the rest of the brand; the list stays invisible until then so the
+    // other orgs' rows never flash.
     const [org, setOrg] = useState<string | null>(null)
     useEffect(() => setOrg(currentBrand().org.toLowerCase()), [])
     const ownRepo = (name: string) => org !== null && name.toLowerCase().startsWith(`${org}/`)

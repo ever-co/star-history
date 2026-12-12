@@ -528,7 +528,7 @@ export const getStaticProps: GetStaticProps<RepoPageProps> = async ({ params }) 
     }
 
     // Ever fork: prev/next stay within the repo's own owner, the set its rank is computed
-    // over. Each host serves one owner, so crossing owners linked to repos that host 403s.
+    // over. Each host is branded for one owner, so prev/next never wander into the other org.
     const siblings = store.repos.filter(r => r.owner.toLowerCase() === repo.owner.toLowerCase())
     const idx = siblings.findIndex(r => r.name.toLowerCase() === slug.join("/").toLowerCase())
     const prev = idx > 0 ? siblings[idx - 1] : null
