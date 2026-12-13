@@ -1,25 +1,15 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 22,
-      "stars_total": 8944
+      "new_stars": 20,
+      "stars_total": 8946
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "new_stars": 11,
-      "stars_total": 147
-    },
-    {
-      "name": "ever-co/works",
-      "new_stars": 4,
-      "stars_total": 209
-    },
-    {
-      "name": "ever-co/demand",
-      "new_stars": 3,
-      "stars_total": 1875
+      "new_stars": 12,
+      "stars_total": 148
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -27,9 +17,19 @@
       "stars_total": 245
     },
     {
+      "name": "ever-co/works",
+      "new_stars": 3,
+      "stars_total": 209
+    },
+    {
       "name": "ever-co/traduora",
       "new_stars": 2,
-      "stars_total": 2140
+      "stars_total": 2139
+    },
+    {
+      "name": "ever-co/demand",
+      "new_stars": 2,
+      "stars_total": 1875
     },
     {
       "name": "ever-co/teams",
