@@ -1,25 +1,20 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 20,
-      "stars_total": 8946
+      "new_stars": 19,
+      "stars_total": 8949
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "new_stars": 12,
-      "stars_total": 148
+      "new_stars": 13,
+      "stars_total": 152
     },
     {
       "name": "ever-works/awesome-time-tracking",
       "new_stars": 3,
       "stars_total": 245
-    },
-    {
-      "name": "ever-co/works",
-      "new_stars": 3,
-      "stars_total": 209
     },
     {
       "name": "ever-co/traduora",
@@ -32,9 +27,9 @@
       "stars_total": 1875
     },
     {
-      "name": "ever-co/teams",
+      "name": "ever-co/works",
       "new_stars": 2,
-      "stars_total": 615
+      "stars_total": 209
     },
     {
       "name": "ever-co/api-starter-kit",
@@ -52,14 +47,9 @@
       "stars_total": 2
     },
     {
-      "name": "ever-works/awesome-website-builders",
-      "new_stars": 2,
-      "stars_total": 2
-    },
-    {
-      "name": "ever-works/awesome-log-management",
-      "new_stars": 2,
-      "stars_total": 2
+      "name": "ever-co/teams",
+      "new_stars": 1,
+      "stars_total": 615
     },
     {
       "name": "ever-co/opensaas",
@@ -103,11 +93,6 @@
     },
     {
       "name": "ever-co/gauzy-agent",
-      "new_stars": 1,
-      "stars_total": 6
-    },
-    {
-      "name": "ever-works/awesome-mcp-servers-data",
       "new_stars": 1,
       "stars_total": 6
     },
@@ -172,12 +157,32 @@
       "stars_total": 2
     },
     {
+      "name": "ever-works/awesome-website-builders",
+      "new_stars": 1,
+      "stars_total": 2
+    },
+    {
+      "name": "ever-works/awesome-log-management",
+      "new_stars": 1,
+      "stars_total": 2
+    },
+    {
       "name": "ever-co/works-desktop",
       "new_stars": 1,
       "stars_total": 1
     },
     {
       "name": "ever-works/awesome-ai-startups-data",
+      "new_stars": 1,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-ai-tools-data",
+      "new_stars": 1,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-ai-tools",
       "new_stars": 1,
       "stars_total": 1
     },
@@ -248,6 +253,11 @@
     },
     {
       "name": "ever-works/awesome-starters",
+      "new_stars": 0,
+      "stars_total": 6
+    },
+    {
+      "name": "ever-works/awesome-mcp-servers-data",
       "new_stars": 0,
       "stars_total": 6
     },
