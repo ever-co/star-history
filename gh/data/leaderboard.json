@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "repos": [
     {
       "name": "ever-co/gauzy",
@@ -27,7 +27,7 @@
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 153
+      "stars_total": 158
     },
     {
       "name": "ever-co/jobs",
@@ -186,6 +186,10 @@
       "stars_total": 4
     },
     {
+      "name": "ever-works/directory-web-minimal-template",
+      "stars_total": 4
+    },
+    {
       "name": "ever-works/templates",
       "stars_total": 4
     },
@@ -227,10 +231,6 @@
     },
     {
       "name": "ever-works/awesome-rust-ai-libraries-data",
-      "stars_total": 3
-    },
-    {
-      "name": "ever-works/directory-web-minimal-template",
       "stars_total": 3
     },
     {
@@ -366,6 +366,14 @@
       "stars_total": 1
     },
     {
+      "name": "ever-co/primitives",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/modules",
+      "stars_total": 1
+    },
+    {
       "name": "ever-co/works-desktop",
       "stars_total": 1
     },
@@ -403,10 +411,6 @@
     },
     {
       "name": "ever-works/awesome-uptime-monitoring",
-      "stars_total": 1
-    },
-    {
-      "name": "ever-works/awesome-webhooks",
       "stars_total": 1
     },
     {
