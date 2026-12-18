@@ -66,11 +66,11 @@
 
 <a href="https://serpapi.com/?utm_source=starhistory"><img src="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/serpapi/landing.webp" /></a>
 
-### CodeRabbit
+### ModelGo
 
-[CodeRabbit](https://coderabbit.link/sh) AI code reviews for teams that move fast (but don’t break things)
+[ModelGo](https://modelgo.ai/?utm_source=star-history&utm_medium=sponsorship&utm_content=readme&campaign_id=star-history&ad_group_id=readme) is an enterprise-grade AI model gateway: one API for every major LLM, with workspace isolation, budget controls and usage auditing
 
-<a href="https://coderabbit.link/sh"><img src="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/coderabbit/landing.webp" /></a>
+[![ModelGo AI model gateway](frontend/public/assets/ft/modelgo/ModelGo-README.png)](https://modelgo.ai/?utm_source=star-history&utm_medium=sponsorship&utm_content=readme&campaign_id=star-history&ad_group_id=readme)
 
 ### pgplex
 
@@ -133,7 +133,7 @@ Load the built `./dist` folder as **unpacked project** to chrome extensions page
 
 ### API Server
 
-**API server** is an **`experimental feature`**. It's mainly used to **generate chart `SVG`** image file that can be embeded into **`GitHub readme`**.
+**API server** is an **`experimental feature`**. It's mainly used to **generate chart `SVG`** image file that can be embedded into **`GitHub readme`**.
 
 ```shell
 cd backend && pnpm i && pnpm dev
