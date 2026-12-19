@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "repos": [
     {
       "name": "ever-co/gauzy",
       "new_stars": 20,
-      "stars_total": 8961
+      "stars_total": 8963
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 16,
-      "stars_total": 162
+      "stars_total": 164
     },
     {
       "name": "ever-co/works",
@@ -22,7 +22,7 @@
       "stars_total": 617
     },
     {
-      "name": "ever-co/ui",
+      "name": "ever-co/primitives",
       "new_stars": 2,
       "stars_total": 2
     },
@@ -42,14 +42,24 @@
       "stars_total": 1876
     },
     {
+      "name": "ever-works/awesome-time-tracking",
+      "new_stars": 1,
+      "stars_total": 246
+    },
+    {
+      "name": "ever-works/awesome-mcp-servers",
+      "new_stars": 1,
+      "stars_total": 143
+    },
+    {
+      "name": "ever-works/awesome-rust-ai-libraries",
+      "new_stars": 1,
+      "stars_total": 27
+    },
+    {
       "name": "ever-works/directory-web-minimal-template",
       "new_stars": 1,
       "stars_total": 4
-    },
-    {
-      "name": "ever-co/primitives",
-      "new_stars": 1,
-      "stars_total": 1
     },
     {
       "name": "ever-co/modules",
@@ -67,24 +77,9 @@
       "stars_total": 1
     },
     {
-      "name": "ever-works/ever-gauzy-template",
-      "new_stars": 1,
-      "stars_total": 1
-    },
-    {
-      "name": "ever-works/awesome-time-tracking",
-      "new_stars": 0,
-      "stars_total": 245
-    },
-    {
       "name": "ever-co/jobs",
       "new_stars": 0,
       "stars_total": 144
-    },
-    {
-      "name": "ever-works/awesome-mcp-servers",
-      "new_stars": 0,
-      "stars_total": 142
     },
     {
       "name": "ever-co/opensaas",
@@ -118,11 +113,6 @@
     },
     {
       "name": "ever-co/cli",
-      "new_stars": 0,
-      "stars_total": 26
-    },
-    {
-      "name": "ever-works/awesome-rust-ai-libraries",
       "new_stars": 0,
       "stars_total": 26
     },
@@ -367,6 +357,11 @@
       "stars_total": 2
     },
     {
+      "name": "ever-co/ui",
+      "new_stars": 0,
+      "stars_total": 2
+    },
+    {
       "name": "ever-works/awesome-remote-team-tools-data",
       "new_stars": 0,
       "stars_total": 2
@@ -553,6 +548,11 @@
     },
     {
       "name": "ever-works/awesome-ai-startups-data",
+      "new_stars": 0,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/ever-gauzy-template",
       "new_stars": 0,
       "stars_total": 1
     }
