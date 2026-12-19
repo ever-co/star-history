@@ -21,7 +21,7 @@
  */
 import { execFileSync } from "node:child_process";
 import http from "node:http";
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -30,8 +30,7 @@ const BACKEND = "ghcr.io/ever-co/star-history-backend";
 const FRONTEND = "ghcr.io/ever-co/star-history-frontend";
 const GITOPS = process.env.PIN_REPO || "https://github.com/ever-co/k8s-gitops.git";
 const APP_DIR = "clusters/ever-nbg/apps/star-history-prod";
-// Argo CD lets an override file win over the kustomization, so while there is one, that is the pin.
-const PIN_FILES = [".argocd-source-nbg-star-history-prod.yaml", "kustomization.yaml"];
+const PIN_FILE = `${APP_DIR}/kustomization.yaml`;
 
 const run = (cmd, args, opts = {}) =>
   execFileSync(cmd, args, { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 1 << 28, ...opts }).trim();
@@ -92,8 +91,7 @@ export const unreleasedCode = (released, commit, cwd = process.cwd()) => {
 const DIGEST = "sha256:[0-9a-f]{64}";
 const pinOf = (image) => {
   const name = image.replaceAll(".", "\\.");
-  // `- <image>:prod@sha256:…` (override file), or `- name: <image>` / `newTag: prod` / `digest: sha256:…` (kustomization)
-  return new RegExp(`(- ${name}:prod@|- name: ${name}\\r?\\n +newTag: prod\\r?\\n +digest: )(${DIGEST})(?=\\s|$)`, "g");
+  return new RegExp(`(- name: ${name}\\r?\\n +newTag: prod\\r?\\n +digest: )(${DIGEST})(?=\\s|$)`, "g");
 };
 export const readPin = (text, image) => {
   const found = [...text.matchAll(pinOf(image))];
@@ -116,21 +114,20 @@ export const commitPin = async ({ digests, commit, assertReleasable, repo = GITO
     git("config", "user.name", "star-history-pin");
     git("config", "user.email", "star-history-pin@ever-k8s");
     for (let attempt = 1; attempt <= 10; attempt++) {
-      const file = PIN_FILES.map((f) => `${APP_DIR}/${f}`).find((f) => existsSync(join(dir, f)));
-      const before = readFileSync(join(dir, file), "utf8");
+      const before = readFileSync(join(dir, PIN_FILE), "utf8");
       const changed = Object.entries(digests).filter(([image, digest]) => readPin(before, image) !== digest);
-      if (changed.length === 0) return { pushed: false, file };
+      if (changed.length === 0) return { pushed: false };
       for (const image of Object.keys(digests)) await assertReleasable(image, readPin(before, image));
 
-      writeFileSync(join(dir, file), changed.reduce((text, [image, digest]) => writePin(text, image, digest), before));
+      writeFileSync(join(dir, PIN_FILE), changed.reduce((text, [image, digest]) => writePin(text, image, digest), before));
       const moves = changed.map(([image, digest]) => `${image}\n  ${readPin(before, image)}\n  -> ${digest}`);
       git("commit", "-q", "-m", `star-history-prod: pin the daily star data of ${commit.slice(0, 9)}`, "-m",
         `Automatic: ever-co/star-history ever/pin-release.mjs, data refresh only, both images checked.\n\n${moves.join("\n")}`,
-        "--", file);
+        "--", PIN_FILE);
       await beforePush(attempt);
       try {
         git("push", "-q", "origin", "HEAD:main");
-        return { pushed: true, file, pin: git("rev-parse", "HEAD") };
+        return { pushed: true, pin: git("rev-parse", "HEAD") };
       } catch {
         console.warn(`push ${attempt} refused, starting over from the new main`);
         await sleep(pause * (1 + Math.random()));
@@ -277,7 +274,7 @@ const main = async () => {
   if (!isDailyRefresh({ author, subject })) {
     return console.log("not the daily data refresh: release it with a reviewed pin commit in ever-co/k8s-gitops");
   }
-  const { pushed, file, pin } = await commitPin({
+  const { pushed, pin } = await commitPin({
     digests,
     commit,
     assertReleasable: async (image, digest) => {
@@ -291,7 +288,7 @@ const main = async () => {
       }
     },
   });
-  console.log(pushed ? `pinned in ever-co/k8s-gitops ${pin} (${file})` : `already pinned (${file})`);
+  console.log(pushed ? `pinned in ever-co/k8s-gitops ${pin}` : "already pinned");
 };
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

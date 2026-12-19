@@ -29,7 +29,6 @@ images:
     digest: ${sha("b")}
 patches: []
 `;
-const OVERRIDE = `kustomize:\n  images:\n  - ${BACKEND}:prod@${sha("a")}\n  - ${FRONTEND}:prod@${sha("b")}\n`;
 
 const made = [];
 after(() => made.forEach((d) => rmSync(d, { recursive: true, force: true, maxRetries: 5 })));
@@ -103,11 +102,9 @@ test("a shallow checkout still finds the released commit", () => {
   assert.deepEqual(unreleasedCode(repo.first, gitIn(shallow)("rev-parse", "HEAD"), shallow), []);
 });
 
-test("both pin formats are read and written, nothing else changes", () => {
-  for (const text of [KUSTOMIZATION, OVERRIDE]) {
-    assert.equal(readPin(text, FRONTEND), sha("b"));
-    assert.equal(writePin(text, FRONTEND, sha("2")), text.replace(sha("b"), sha("2")));
-  }
+test("one image's digest is read and written, nothing else changes", () => {
+  assert.equal(readPin(KUSTOMIZATION, FRONTEND), sha("b"));
+  assert.equal(writePin(KUSTOMIZATION, FRONTEND, sha("2")), KUSTOMIZATION.replace(sha("b"), sha("2")));
   assert.throws(() => readPin("images: []\n", BACKEND), /found 0/);
   assert.throws(() => readPin(KUSTOMIZATION + KUSTOMIZATION, BACKEND), /found 2/);
   assert.throws(() => writePin(KUSTOMIZATION, BACKEND, "latest"), /not a digest/);
@@ -118,12 +115,6 @@ test("one commit changes the two digests", async () => {
   assert.equal((await pin(repo)).pushed, true);
   assert.equal(repo.show(`${APP}/kustomization.yaml`), KUSTOMIZATION.replace(sha("a"), sha("1")).replace(sha("b"), sha("2")).trim());
   assert.deepEqual(repo.log(), ["star-history-pin|star-history-prod: pin the daily star data of ccccccccc", "t|x"]);
-});
-
-test("the override file is the pin while there is one", async () => {
-  const repo = repoWith({ [`${APP}/kustomization.yaml`]: "resources: []\n", [`${APP}/.argocd-source-nbg-star-history-prod.yaml`]: OVERRIDE });
-  assert.match((await pin(repo)).file, /argocd-source/);
-  assert.match(repo.show(`${APP}/.argocd-source-nbg-star-history-prod.yaml`), new RegExp(sha("1")));
 });
 
 test("the same digests make no commit", async () => {
