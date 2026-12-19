@@ -3,7 +3,7 @@
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8963
+      "stars_total": 8965
     },
     {
       "name": "ever-co/traduora",
@@ -31,7 +31,7 @@
     },
     {
       "name": "ever-co/jobs",
-      "stars_total": 144
+      "stars_total": 145
     },
     {
       "name": "ever-works/awesome-mcp-servers",
@@ -58,11 +58,11 @@
       "stars_total": 28
     },
     {
-      "name": "ever-co/gauzy-desktop-timer",
-      "stars_total": 27
+      "name": "ever-works/awesome-rust-ai-libraries",
+      "stars_total": 28
     },
     {
-      "name": "ever-works/awesome-rust-ai-libraries",
+      "name": "ever-co/gauzy-desktop-timer",
       "stars_total": 27
     },
     {
@@ -106,15 +106,15 @@
       "stars_total": 13
     },
     {
+      "name": "ever-co/hust",
+      "stars_total": 12
+    },
+    {
       "name": "ever-co/feature-requests",
       "stars_total": 11
     },
     {
       "name": "ever-co/handbook",
-      "stars_total": 11
-    },
-    {
-      "name": "ever-co/hust",
       "stars_total": 11
     },
     {
