@@ -46,14 +46,15 @@ badges are backed by our own PAT quota and our own uptime.
 | `frontend/next-sitemap.config.js` | `siteUrl` follows `NEXT_PUBLIC_SITE_URL`. |
 | `.dockerignore` | **New.** See below. |
 | `.gitignore` | `gh/data/*.json` is now committed (we generate it, upstream doesn't). |
-| `.github/workflows/k8s-build.yml` | **New.** Fleet-standard build to GHCR. |
+| `.github/workflows/k8s-build.yml` | **New.** Fleet-standard build to GHCR, then a check of both images. See "Releases". |
 | `.github/workflows/ever-refresh-data.yml` | **New.** Daily: re-runs the seed script, commits `gh/data`, dispatches `k8s-build`. See "Data freshness". |
+| `ever/pin-release.mjs` | **New.** Checks the built images and pins the daily refresh in production. See "Releases". |
 | `shared/common/star-history.ts` | **New.** Exact star curves from GitHub's public `stargazers/history` endpoint. See "GitHub's stargazer restriction". |
 | `shared/common/api.tsx` | `getRepoStarRecords()` tries `star-history.ts` first; upstream's sampler is the fallback. |
 | `shared/packages/card-landscape1.tsx` | Palette/theme/watermark; the "Weekly" row and contributor count show real counts (`weekly`, `contributors`) instead of percentiles. |
 | `frontend/components/LeftSidebar.tsx` | Lists and pyramid show only the current host's org. |
 | `frontend/pages/[...slug].tsx` | Prev/next links and "#n of N" stay within the repo's owner; meta description uses real counts. |
-| `ever/test/` | **New.** `backend/node_modules/.bin/tsx --test ever/test/*.test.ts` |
+| `ever/test/` | **New.** `backend/node_modules/.bin/tsx --test ever/test/*.test.ts`, and `node --test ever/test/pin-release.test.mjs` |
 
 ## Branding: one build, three brands
 
@@ -149,8 +150,8 @@ Rules:
 
 A new public repo under a wildcard owner needs **nothing**: charts work within a minute, and the
 next daily data refresh adds its page and leaderboard row. Editing the allowlist itself needs an
-image rebuild, because the UI's leaderboard and autocomplete are baked at build time from the same
-file. For an emergency runtime-only change, point `ALLOWLIST_FILE` at a mounted ConfigMap.
+image rebuild and a release (see "Releases"), because the UI's leaderboard and autocomplete are baked at
+build time from the same file. For an emergency runtime-only change, point `ALLOWLIST_FILE` at a mounted ConfigMap.
 
 After changing the repo list, regenerate the UI data:
 
@@ -214,6 +215,21 @@ contributors 500, and per 8 weeks new stars 5k, commits 2k, issues closed 1k. Ho
 shows the real number and `score N/100`. `attributes_scale: "benchmark"` in `repos.json`
 marks this; `RADAR_SCALE=percentile` restores within-owner percentiles. Tune the benchmarks in
 `ever/seed-gh-data.mjs` if the shapes look too full or too small.
+
+## Releases
+
+Production (`star-history-prod`) runs the two image digests named in `ever-co/k8s-gitops`. A merge to `main` builds the
+images, starts them and checks the star counts they serve; it releases nothing.
+
+- **The daily data refresh pins itself.** After that check, `ever/pin-release.mjs` (last job of `k8s-build.yml`, in-cluster
+  only) commits the new digests there, and Argo CD rolls them out. It does so only for the commit of `ever-refresh-data.yml`,
+  and only when nothing but data changed since the commit production runs.
+- **Code is released by a person** with a reviewed pin commit of both digests (`sha-<commit>` tags; `k8s-gitops` README,
+  "Release to production"). "Code" is every file that can end up in an image, so also `ever/allowlist.json` and
+  `k8s-build.yml`; the list of what is not is `NOT_CODE` in the script.
+- **Release a merge to `main` the same day.** Until then the refresh is held: its build fails on purpose ("held: production
+  runs …"), naming the files, and the pages keep the last pinned counts.
+- After a failed check the old images stay in production. The build's commit status (`ci-builds/k8s-build.yml`) is red.
 
 ## GitHub's stargazer restriction (July 2026) and the new history endpoint
 
