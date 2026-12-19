@@ -1,6 +1,7 @@
 # Ever fork only — builds the two images that back the self-hosted instance on
 # stats-github.ever.co / .ever.works / .cloc.com. Follows the fleet CI/CD standard:
-# GitHub Actions -> self-hosted ARC runner -> buildx -> GHCR -> ArgoCD Image Updater.
+# in-cluster runner (ever-co/k8s-gitops apps/ci-builds) -> buildx -> GHCR -> pin commit in ever-co/k8s-gitops -> Argo CD.
+# A merge to main only builds. A person releases it with a reviewed pin commit; the daily data refresh pins itself (job `pin`).
 name: k8s-build
 on:
   workflow_dispatch:
@@ -91,3 +92,22 @@ jobs:
             ghcr.io/${{ github.repository_owner }}/${{ matrix.image }}:sha-${{ github.sha }}
           cache-from: type=registry,ref=ghcr.io/${{ github.repository_owner }}/${{ matrix.image }}:buildcache
           cache-to: type=registry,ref=ghcr.io/${{ github.repository_owner }}/${{ matrix.image }}:buildcache,mode=max
+  # Starts both images and checks the star counts they serve. Then, only for the daily data refresh, commits their digests to
+  # ever-co/k8s-gitops; a failure here leaves production on its old images. In-cluster only: the credential that can write
+  # there is the runner's own, so on Actions and in forks (no CI_IN_CLUSTER variable) this job does not run.
+  pin:
+    needs: build
+    if: vars.CI_IN_CLUSTER == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.RUNNER_LINUX_X64_4 || 'ubuntu-latest' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - uses: docker/login-action@v4.4.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - run: node ever/pin-release.mjs
