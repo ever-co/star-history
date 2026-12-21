@@ -1,25 +1,15 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 19,
-      "stars_total": 8966
+      "new_stars": 20,
+      "stars_total": 8969
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 13,
-      "stars_total": 165
-    },
-    {
-      "name": "ever-co/works",
-      "new_stars": 3,
-      "stars_total": 212
-    },
-    {
-      "name": "ever-co/teams",
-      "new_stars": 2,
-      "stars_total": 617
+      "stars_total": 166
     },
     {
       "name": "ever-works/awesome-rust-ai-libraries",
@@ -35,11 +25,6 @@
       "name": "ever-co/traduora",
       "new_stars": 1,
       "stars_total": 2140
-    },
-    {
-      "name": "ever-co/demand",
-      "new_stars": 1,
-      "stars_total": 1876
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -62,6 +47,11 @@
       "stars_total": 12
     },
     {
+      "name": "ever-works/awesome-mcp-servers-data",
+      "new_stars": 1,
+      "stars_total": 7
+    },
+    {
       "name": "ever-works/directory-web-minimal-template",
       "new_stars": 1,
       "stars_total": 4
@@ -80,6 +70,21 @@
       "name": "ever-works/awesome-startup-tools",
       "new_stars": 1,
       "stars_total": 1
+    },
+    {
+      "name": "ever-co/demand",
+      "new_stars": 0,
+      "stars_total": 1876
+    },
+    {
+      "name": "ever-co/teams",
+      "new_stars": 0,
+      "stars_total": 617
+    },
+    {
+      "name": "ever-co/works",
+      "new_stars": 0,
+      "stars_total": 212
     },
     {
       "name": "ever-co/opensaas",
@@ -178,11 +183,6 @@
     },
     {
       "name": "ever-works/awesome-starters",
-      "new_stars": 0,
-      "stars_total": 6
-    },
-    {
-      "name": "ever-works/awesome-mcp-servers-data",
       "new_stars": 0,
       "stars_total": 6
     },

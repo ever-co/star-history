@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8966
+      "stars_total": 8969
     },
     {
       "name": "ever-co/traduora",
@@ -27,7 +27,7 @@
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 165
+      "stars_total": 166
     },
     {
       "name": "ever-co/jobs",
@@ -118,15 +118,15 @@
       "stars_total": 11
     },
     {
+      "name": "ever-works/awesome-mcp-servers-data",
+      "stars_total": 7
+    },
+    {
       "name": "ever-co/gauzy-agent",
       "stars_total": 6
     },
     {
       "name": "ever-works/awesome-starters",
-      "stars_total": 6
-    },
-    {
-      "name": "ever-works/awesome-mcp-servers-data",
       "stars_total": 6
     },
     {
