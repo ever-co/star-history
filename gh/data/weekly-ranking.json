@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 20,
-      "stars_total": 8969
+      "new_stars": 22,
+      "stars_total": 8972
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 13,
-      "stars_total": 166
+      "stars_total": 168
+    },
+    {
+      "name": "ever-co/jobs",
+      "new_stars": 2,
+      "stars_total": 146
     },
     {
       "name": "ever-works/awesome-rust-ai-libraries",
@@ -17,24 +22,9 @@
       "stars_total": 28
     },
     {
-      "name": "ever-co/primitives",
-      "new_stars": 2,
-      "stars_total": 2
-    },
-    {
-      "name": "ever-co/traduora",
-      "new_stars": 1,
-      "stars_total": 2140
-    },
-    {
       "name": "ever-works/awesome-time-tracking",
       "new_stars": 1,
       "stars_total": 246
-    },
-    {
-      "name": "ever-co/jobs",
-      "new_stars": 1,
-      "stars_total": 145
     },
     {
       "name": "ever-works/awesome-mcp-servers",
@@ -57,19 +47,24 @@
       "stars_total": 4
     },
     {
+      "name": "ever-co/primitives",
+      "new_stars": 1,
+      "stars_total": 2
+    },
+    {
       "name": "ever-works/awesome-ai-tools-data",
       "new_stars": 1,
       "stars_total": 2
     },
     {
-      "name": "ever-co/modules",
+      "name": "ever-works/awesome-startup-tools",
       "new_stars": 1,
       "stars_total": 1
     },
     {
-      "name": "ever-works/awesome-startup-tools",
-      "new_stars": 1,
-      "stars_total": 1
+      "name": "ever-co/traduora",
+      "new_stars": 0,
+      "stars_total": 2140
     },
     {
       "name": "ever-co/demand",
@@ -94,7 +89,7 @@
     {
       "name": "ever-co/api-starter-kit",
       "new_stars": 0,
-      "stars_total": 49
+      "stars_total": 48
     },
     {
       "name": "ever-co/rec",
@@ -473,6 +468,11 @@
     },
     {
       "name": "ever-co/consent-kit",
+      "new_stars": 0,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/modules",
       "new_stars": 0,
       "stars_total": 1
     },
