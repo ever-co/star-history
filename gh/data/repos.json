@@ -4,7 +4,7 @@
     {
       "name": "ever-co/gauzy",
       "owner": "ever-co",
-      "stars_total": 8972,
+      "stars_total": 8976,
       "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
       "language": "TypeScript",
       "topics": [
@@ -32,19 +32,19 @@
       "license": "AGPL-3.0",
       "homepage": "https://gauzy.co",
       "forks_count": 1384,
-      "open_issues_count": 63,
+      "open_issues_count": 66,
       "created_at": "2019-06-02T09:47:13Z",
       "archived": false,
-      "size": 350524,
+      "size": 351922,
       "weekly": {
-        "new_stars": 22,
-        "pushes": 346,
+        "new_stars": 24,
+        "pushes": 341,
         "issues_closed": 0
       },
       "contributors_count": 97,
       "window_8w": {
-        "new_stars": 387,
-        "pushes": 5908,
+        "new_stars": 378,
+        "pushes": 5844,
         "issues_closed": 432
       },
       "rank": 1,
@@ -62,7 +62,7 @@
     {
       "name": "ever-co/traduora",
       "owner": "ever-co",
-      "stars_total": 2140,
+      "stars_total": 2141,
       "description": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co",
       "language": "TypeScript",
       "topics": [
@@ -82,19 +82,19 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://traduora.co",
-      "forks_count": 224,
+      "forks_count": 225,
       "open_issues_count": 99,
       "created_at": "2019-03-05T07:46:09Z",
       "archived": false,
       "size": 17562,
       "weekly": {
-        "new_stars": 0,
+        "new_stars": 1,
         "pushes": 0,
         "issues_closed": 0
       },
       "contributors_count": 37,
       "window_8w": {
-        "new_stars": 4,
+        "new_stars": 5,
         "pushes": 336,
         "issues_closed": 3
       },
@@ -102,7 +102,7 @@
       "total_repos": 55,
       "attributes": {
         "stars": 67,
-        "new_stars": 19,
+        "new_stars": 21,
         "pushes": 77,
         "contributors": 59,
         "issues_closed": 20,
@@ -140,7 +140,7 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://everdemand.co",
-      "forks_count": 470,
+      "forks_count": 471,
       "open_issues_count": 52,
       "created_at": "2018-08-25T16:53:47Z",
       "archived": false,
@@ -191,20 +191,20 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://ever.team",
-      "forks_count": 122,
-      "open_issues_count": 219,
+      "forks_count": 123,
+      "open_issues_count": 220,
       "created_at": "2022-10-11T15:31:48Z",
       "archived": false,
-      "size": 134819,
+      "size": 135824,
       "weekly": {
         "new_stars": 0,
-        "pushes": 27,
+        "pushes": 26,
         "issues_closed": 0
       },
       "contributors_count": 47,
       "window_8w": {
-        "new_stars": 21,
-        "pushes": 6904,
+        "new_stars": 20,
+        "pushes": 6893,
         "issues_closed": 296
       },
       "rank": 4,
@@ -244,8 +244,8 @@
       ],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://timetrack.ever.works",
-      "forks_count": 32,
-      "open_issues_count": 1,
+      "forks_count": 33,
+      "open_issues_count": 2,
       "created_at": "2023-11-04T12:58:22Z",
       "archived": false,
       "size": 6575,
@@ -268,14 +268,14 @@
         "pushes": 32,
         "contributors": 29,
         "issues_closed": 26,
-        "forks": 35
+        "forks": 36
       },
       "attributes_scale": "benchmark"
     },
     {
       "name": "ever-co/works",
       "owner": "ever-co",
-      "stars_total": 212,
+      "stars_total": 215,
       "description": "Ever® Works™ - The Workshop for AI. An open agentic runtime that autonomously researches, ships, and maintains entire businesses, 24/7 - https://ever.works",
       "language": "TypeScript",
       "topics": [
@@ -287,29 +287,29 @@
       ],
       "license": "AGPL-3.0",
       "homepage": "https://ever.works",
-      "forks_count": 34,
-      "open_issues_count": 52,
+      "forks_count": 36,
+      "open_issues_count": 27,
       "created_at": "2025-01-06T16:50:16Z",
       "archived": false,
-      "size": 260444,
+      "size": 314982,
       "weekly": {
-        "new_stars": 0,
-        "pushes": 282,
+        "new_stars": 3,
+        "pushes": 614,
         "issues_closed": 0
       },
-      "contributors_count": 10,
+      "contributors_count": 11,
       "window_8w": {
-        "new_stars": 31,
-        "pushes": 2035,
+        "new_stars": 34,
+        "pushes": 2013,
         "issues_closed": 3
       },
       "rank": 5,
       "total_repos": 55,
       "attributes": {
         "stars": 47,
-        "new_stars": 41,
+        "new_stars": 42,
         "pushes": 100,
-        "contributors": 39,
+        "contributors": 40,
         "issues_closed": 20,
         "forks": 36
       },
@@ -318,7 +318,7 @@
     {
       "name": "ever-works/awesome-startup-books",
       "owner": "ever-works",
-      "stars_total": 168,
+      "stars_total": 172,
       "description": "A curated list of books for Startups",
       "language": null,
       "topics": [],
@@ -336,7 +336,7 @@
       },
       "contributors_count": 1,
       "window_8w": {
-        "new_stars": 103,
+        "new_stars": 105,
         "pushes": 3,
         "issues_closed": 0
       },
@@ -421,7 +421,7 @@
       ],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://mcpserver.ever.works",
-      "forks_count": 191,
+      "forks_count": 193,
       "open_issues_count": 10,
       "created_at": "2025-05-14T01:00:14Z",
       "archived": false,
@@ -429,11 +429,11 @@
       "weekly": {
         "new_stars": 1,
         "pushes": 0,
-        "issues_closed": 3
+        "issues_closed": 4
       },
       "contributors_count": 2,
       "window_8w": {
-        "new_stars": 20,
+        "new_stars": 18,
         "pushes": 29,
         "issues_closed": 59
       },
@@ -441,7 +441,7 @@
       "total_repos": 56,
       "attributes": {
         "stars": 43,
-        "new_stars": 36,
+        "new_stars": 35,
         "pushes": 45,
         "contributors": 18,
         "issues_closed": 59,
@@ -899,7 +899,7 @@
       "size": 54385,
       "weekly": {
         "new_stars": 0,
-        "pushes": 62,
+        "pushes": 55,
         "issues_closed": 0
       },
       "contributors_count": 11,
@@ -1057,10 +1057,10 @@
       "license": "NOASSERTION",
       "homepage": "https://docs.gauzy.co",
       "forks_count": 5,
-      "open_issues_count": 6,
+      "open_issues_count": 7,
       "created_at": "2019-08-05T16:28:25Z",
       "archived": false,
-      "size": 13894,
+      "size": 14115,
       "weekly": {
         "new_stars": 0,
         "pushes": 0,
@@ -1294,20 +1294,20 @@
       "topics": [],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://mcpserver.works",
-      "forks_count": 96,
-      "open_issues_count": 6,
+      "forks_count": 101,
+      "open_issues_count": 14,
       "created_at": "2025-05-14T00:02:15Z",
       "archived": false,
-      "size": 15795,
+      "size": 16337,
       "weekly": {
         "new_stars": 1,
-        "pushes": 104,
+        "pushes": 118,
         "issues_closed": 1
       },
-      "contributors_count": 85,
+      "contributors_count": 88,
       "window_8w": {
         "new_stars": 2,
-        "pushes": 499,
+        "pushes": 515,
         "issues_closed": 5
       },
       "rank": 8,
@@ -1318,7 +1318,7 @@
         "pushes": 82,
         "contributors": 72,
         "issues_closed": 26,
-        "forks": 46
+        "forks": 47
       },
       "attributes_scale": "benchmark"
     },
@@ -1729,10 +1729,10 @@
       "license": "NOASSERTION",
       "homepage": "https://docs.ever.team",
       "forks_count": 1,
-      "open_issues_count": 10,
+      "open_issues_count": 11,
       "created_at": "2023-11-02T20:19:50Z",
       "archived": false,
-      "size": 75122,
+      "size": 75341,
       "weekly": {
         "new_stars": 0,
         "pushes": 0,
@@ -1885,14 +1885,14 @@
       "topics": [],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://timetrack.works",
-      "forks_count": 13,
-      "open_issues_count": 0,
+      "forks_count": 14,
+      "open_issues_count": 1,
       "created_at": "2025-05-13T22:44:34Z",
       "archived": false,
       "size": 14026,
       "weekly": {
         "new_stars": 0,
-        "pushes": 11,
+        "pushes": 9,
         "issues_closed": 0
       },
       "contributors_count": 15,
@@ -1977,8 +1977,8 @@
       "archived": false,
       "size": 8597,
       "weekly": {
-        "new_stars": 1,
-        "pushes": 4,
+        "new_stars": 0,
+        "pushes": 1,
         "issues_closed": 0
       },
       "contributors_count": 3,
@@ -2104,7 +2104,7 @@
       "contributors_count": 3,
       "window_8w": {
         "new_stars": 0,
-        "pushes": 22,
+        "pushes": 18,
         "issues_closed": 0
       },
       "rank": 33,
@@ -2112,7 +2112,7 @@
       "attributes": {
         "stars": 12,
         "new_stars": 0,
-        "pushes": 41,
+        "pushes": 39,
         "contributors": 22,
         "issues_closed": 0,
         "forks": 7
@@ -2129,13 +2129,13 @@
       "license": "AGPL-3.0",
       "homepage": "https://gauzy.ai",
       "forks_count": 0,
-      "open_issues_count": 9,
+      "open_issues_count": 10,
       "created_at": "2026-11-05T13:28:29Z",
       "archived": false,
-      "size": 4202,
+      "size": 4613,
       "weekly": {
         "new_stars": 0,
-        "pushes": 5,
+        "pushes": 4,
         "issues_closed": 1
       },
       "contributors_count": 1,
@@ -2172,16 +2172,16 @@
       "open_issues_count": 2,
       "created_at": "2025-05-04T18:14:58Z",
       "archived": false,
-      "size": 7321,
+      "size": 7392,
       "weekly": {
         "new_stars": 0,
-        "pushes": 18,
+        "pushes": 19,
         "issues_closed": 0
       },
       "contributors_count": 6,
       "window_8w": {
         "new_stars": 0,
-        "pushes": 144,
+        "pushes": 145,
         "issues_closed": 0
       },
       "rank": 18,
@@ -2189,7 +2189,7 @@
       "attributes": {
         "stars": 12,
         "new_stars": 0,
-        "pushes": 65,
+        "pushes": 66,
         "contributors": 31,
         "issues_closed": 0,
         "forks": 21
@@ -2709,7 +2709,7 @@
       "size": 2689,
       "weekly": {
         "new_stars": 0,
-        "pushes": 8,
+        "pushes": 6,
         "issues_closed": 0
       },
       "contributors_count": 1,
@@ -2746,7 +2746,7 @@
       "size": 3277,
       "weekly": {
         "new_stars": 1,
-        "pushes": 301,
+        "pushes": 299,
         "issues_closed": 0
       },
       "contributors_count": 1,
@@ -2817,16 +2817,16 @@
       "open_issues_count": 1,
       "created_at": "2026-02-13T14:48:35Z",
       "archived": false,
-      "size": 1603,
+      "size": 1610,
       "weekly": {
         "new_stars": 0,
-        "pushes": 6,
+        "pushes": 5,
         "issues_closed": 0
       },
       "contributors_count": 3,
       "window_8w": {
         "new_stars": 0,
-        "pushes": 13,
+        "pushes": 14,
         "issues_closed": 0
       },
       "rank": 27,
@@ -2834,7 +2834,7 @@
       "attributes": {
         "stars": 10,
         "new_stars": 0,
-        "pushes": 35,
+        "pushes": 36,
         "contributors": 22,
         "issues_closed": 0,
         "forks": 14
@@ -2894,7 +2894,7 @@
       "size": 2145,
       "weekly": {
         "new_stars": 0,
-        "pushes": 2,
+        "pushes": 0,
         "issues_closed": 0
       },
       "contributors_count": 2,
@@ -3294,31 +3294,31 @@
       "topics": [],
       "license": "CC-BY-SA-4.0",
       "homepage": "https://ai-tools.ever.works",
-      "forks_count": 19,
-      "open_issues_count": 6,
+      "forks_count": 21,
+      "open_issues_count": 11,
       "created_at": "2026-12-07T20:04:27Z",
       "archived": false,
-      "size": 14495,
+      "size": 14807,
       "weekly": {
         "new_stars": 1,
-        "pushes": 42,
-        "issues_closed": 17
+        "pushes": 45,
+        "issues_closed": 18
       },
       "contributors_count": 16,
       "window_8w": {
         "new_stars": 2,
-        "pushes": 76,
-        "issues_closed": 23
+        "pushes": 81,
+        "issues_closed": 24
       },
       "rank": 40,
       "total_repos": 56,
       "attributes": {
         "stars": 10,
         "new_stars": 13,
-        "pushes": 57,
+        "pushes": 58,
         "contributors": 46,
-        "issues_closed": 46,
-        "forks": 30
+        "issues_closed": 47,
+        "forks": 31
       },
       "attributes_scale": "benchmark"
     },
@@ -3749,7 +3749,7 @@
       "size": 495,
       "weekly": {
         "new_stars": 0,
-        "pushes": 80,
+        "pushes": 77,
         "issues_closed": 0
       },
       "contributors_count": 1,
@@ -4095,19 +4095,19 @@
       "license": "NOASSERTION",
       "homepage": null,
       "forks_count": 3,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "created_at": "2026-11-21T01:01:34Z",
       "archived": false,
-      "size": 179,
+      "size": 181,
       "weekly": {
         "new_stars": 0,
-        "pushes": 0,
+        "pushes": 2,
         "issues_closed": 0
       },
       "contributors_count": 3,
       "window_8w": {
         "new_stars": 1,
-        "pushes": 13,
+        "pushes": 15,
         "issues_closed": 1
       },
       "rank": 48,
@@ -4115,7 +4115,7 @@
       "attributes": {
         "stars": 6,
         "new_stars": 8,
-        "pushes": 35,
+        "pushes": 36,
         "contributors": 22,
         "issues_closed": 10,
         "forks": 14
@@ -4283,16 +4283,16 @@
       "open_issues_count": 4,
       "created_at": "2026-12-07T17:51:50Z",
       "archived": false,
-      "size": 4640,
+      "size": 4770,
       "weekly": {
         "new_stars": 0,
         "pushes": 28,
         "issues_closed": 9
       },
-      "contributors_count": 10,
+      "contributors_count": 11,
       "window_8w": {
         "new_stars": 1,
-        "pushes": 59,
+        "pushes": 61,
         "issues_closed": 12
       },
       "rank": 53,
@@ -4301,7 +4301,7 @@
         "stars": 6,
         "new_stars": 8,
         "pushes": 54,
-        "contributors": 39,
+        "contributors": 40,
         "issues_closed": 37,
         "forks": 27
       },
@@ -4317,19 +4317,19 @@
       "license": "NOASSERTION",
       "homepage": "https://startup-tools.ever.works",
       "forks_count": 2,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "created_at": "2026-12-07T18:26:35Z",
       "archived": false,
-      "size": 657,
+      "size": 698,
       "weekly": {
         "new_stars": 1,
-        "pushes": 9,
+        "pushes": 10,
         "issues_closed": 0
       },
       "contributors_count": 1,
       "window_8w": {
         "new_stars": 1,
-        "pushes": 18,
+        "pushes": 19,
         "issues_closed": 0
       },
       "rank": 54,
@@ -4365,16 +4365,16 @@
       "open_issues_count": 0,
       "created_at": "2026-12-07T20:22:12Z",
       "archived": false,
-      "size": 10979,
+      "size": 11334,
       "weekly": {
         "new_stars": 0,
-        "pushes": 7,
+        "pushes": 8,
         "issues_closed": 0
       },
       "contributors_count": 1,
       "window_8w": {
         "new_stars": 1,
-        "pushes": 18,
+        "pushes": 19,
         "issues_closed": 0
       },
       "rank": 55,

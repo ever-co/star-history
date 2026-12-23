@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 22,
-      "stars_total": 8972
+      "new_stars": 24,
+      "stars_total": 8976
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 13,
-      "stars_total": 168
+      "stars_total": 172
+    },
+    {
+      "name": "ever-co/works",
+      "new_stars": 3,
+      "stars_total": 215
     },
     {
       "name": "ever-co/jobs",
@@ -20,6 +25,11 @@
       "name": "ever-works/awesome-rust-ai-libraries",
       "new_stars": 2,
       "stars_total": 28
+    },
+    {
+      "name": "ever-co/traduora",
+      "new_stars": 1,
+      "stars_total": 2141
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -42,11 +52,6 @@
       "stars_total": 7
     },
     {
-      "name": "ever-works/directory-web-minimal-template",
-      "new_stars": 1,
-      "stars_total": 4
-    },
-    {
       "name": "ever-co/primitives",
       "new_stars": 1,
       "stars_total": 2
@@ -62,11 +67,6 @@
       "stars_total": 1
     },
     {
-      "name": "ever-co/traduora",
-      "new_stars": 0,
-      "stars_total": 2140
-    },
-    {
       "name": "ever-co/demand",
       "new_stars": 0,
       "stars_total": 1876
@@ -75,11 +75,6 @@
       "name": "ever-co/teams",
       "new_stars": 0,
       "stars_total": 617
-    },
-    {
-      "name": "ever-co/works",
-      "new_stars": 0,
-      "stars_total": 212
     },
     {
       "name": "ever-co/opensaas",
@@ -248,6 +243,11 @@
     },
     {
       "name": "ever-works/awesome-remote-team-tools",
+      "new_stars": 0,
+      "stars_total": 4
+    },
+    {
+      "name": "ever-works/directory-web-minimal-template",
       "new_stars": 0,
       "stars_total": 4
     },
