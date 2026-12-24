@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8976
+      "stars_total": 8975
     },
     {
       "name": "ever-co/traduora",
-      "stars_total": 2141
+      "stars_total": 2142
     },
     {
       "name": "ever-co/demand",
@@ -23,11 +23,11 @@
     },
     {
       "name": "ever-co/works",
-      "stars_total": 215
+      "stars_total": 216
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 172
+      "stars_total": 173
     },
     {
       "name": "ever-co/jobs",
@@ -39,7 +39,7 @@
     },
     {
       "name": "ever-co/opensaas",
-      "stars_total": 66
+      "stars_total": 67
     },
     {
       "name": "ever-co/api-starter-kit",
