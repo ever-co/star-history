@@ -248,8 +248,8 @@ export default function RepoInputer({ setChartVisibility }: RepoInputerProps) {
                     {state.repos.map((item) => (
                         <div key={item.name} className="leading-8 px-3 pr-2 mb-2 text-dark dark:text-gray-200 rounded flex flex-row justify-center items-center border border-hairline dark:border-hairline-dark mr-3 last:mr-0">
                             <span className="relative w-3 h-3 mr-1 flex flex-row justify-center items-center cursor-pointer hover:opacity-60" onClick={() => handleDeleteRepoBtnClick(item.name)}>
-                                <span className="w-3 rotate-45 h-px bg-black absolute top-1/2"></span>
-                                <span className="w-3 -rotate-45 h-px bg-black absolute top-1/2"></span>
+                                <span className="w-3 rotate-45 h-px bg-black dark:bg-white absolute top-1/2"></span>
+                                <span className="w-3 -rotate-45 h-px bg-black dark:bg-white absolute top-1/2"></span>
                             </span>
                             <span
                                 className={`mr-1 cursor-pointer hover:line-through select-none ${item.visible ? "" : "line-through text-gray-400"}`}
