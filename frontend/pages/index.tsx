@@ -8,12 +8,24 @@ import StarChartViewer from "../components/StarChartViewer"
 import Head from "next/head"
 import { SITE_URL, canonicalUrl } from "../helpers/consts"
 import { BRANDS, currentBrand, type Brand } from "../helpers/brand"
+import { useAppStore } from "../store"
 
 const Index: NextPage = () => {
     const [isChartVisible, setChartVisibility] = useState(false)
     const [brand, setBrand] = useState<Brand>(BRANDS["ever-co"])
+    const { repos, actions } = useAppStore()
 
     useEffect(() => setBrand(currentBrand()), [])
+
+    // On arrival only: "Clear all" must leave the chart empty.
+    useEffect(() => {
+        const { defaultSeries } = currentBrand()
+        const hashNamesRepo = window.location.hash.includes("/")
+        if (defaultSeries && !hashNamesRepo && repos.length === 0) {
+            actions.setRepos([defaultSeries])
+        }
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [])
 
     const metadata = {
         // One static build serves three hostnames, so the tab title is branded at
