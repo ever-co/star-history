@@ -19,6 +19,8 @@ import { initAllowlist, rejectedRepos, allowedFor, isAllowlistEnabled, ownerList
 import { CHART_SIZES, MAX_REQUEST_AMOUNT, MAX_REPOS_PER_REQUEST } from "./const.js";
 import { initOgAssets, renderOgCard } from "./og-card.js";
 import { loadRepos } from "../shared/common/repo-data.js";
+import { isOwnerTotal, ownerOf } from "../shared/common/owner-total.js";
+import { loadOwnerTotals } from "./owner-totals.js";
 
 // Derived from CACHE_TTL_SECONDS so the LRU and any CDN in front of us agree.
 // stale-while-revalidate keeps README badges serving instantly while a chart refreshes.
@@ -34,6 +36,22 @@ const startServer = async () => {
   initAllowlist();
   initOgAssets();
   const repoStore = loadRepos();
+  const ownerTotals = loadOwnerTotals();
+
+  /** The "owner/*" names we have no combined history for (an owner added since the last daily refresh). */
+  const withoutTotal = (names: string[]): string[] =>
+    names.filter((name) => isOwnerTotal(name) && !ownerTotals.records(ownerOf(name)));
+
+  /** An "owner/*" series in the shape of a repo's star data, cached like one. */
+  const ownerTotalData = async (name: string) => {
+    const owner = ownerOf(name);
+    const starRecords = ownerTotals.records(owner) ?? [];
+    // The logo is decoration: without it the chart is still right.
+    const logoUrl = await getBase64Image(`${ownerTotals.avatarUrl(owner)}&size=22`).catch(() => "");
+    const starAmount = starRecords[starRecords.length - 1].count;
+    cache.set(name, { starRecords, starAmount, logoUrl });
+    return { repo: name, starRecords, logoUrl };
+  };
 
   const app = new Hono();
   app.use(cors());
@@ -108,6 +126,11 @@ const startServer = async () => {
       );
     }
 
+    const noTotal = withoutTotal(repos);
+    if (noTotal.length > 0) {
+      return c.json({ error: `No combined star history for ${noTotal.join(", ")}`, repo: asRequested(noTotal[0]) }, 404);
+    }
+
     const data: { repo: string; starRecords: unknown; logoUrl: string }[] = [];
     const missing: string[] = [];
     for (const repo of repos) {
@@ -117,7 +140,8 @@ const startServer = async () => {
         data.push({ repo, starRecords: hit.starRecords, logoUrl: hit.logoUrl });
       } else {
         recordCacheMiss("starData");
-        missing.push(repo);
+        if (isOwnerTotal(repo)) data.push(await ownerTotalData(repo));
+        else missing.push(repo);
       }
     }
 
@@ -208,6 +232,11 @@ const startServer = async () => {
           `("owner/*" means that owner's public repositories.)\n`,
         403
       );
+    }
+
+    const noTotal = withoutTotal(repos);
+    if (noTotal.length > 0) {
+      return c.text(`No combined star history for ${noTotal.join(", ")}`, 404);
     }
 
     // Landscape1 card: returns a 1200x630 SVG with radar chart and attributes
@@ -335,7 +364,8 @@ const startServer = async () => {
         });
       } else {
         recordCacheMiss("starData");
-        nodataRepos.push(repo);
+        if (isOwnerTotal(repo)) repoData.push(await ownerTotalData(repo));
+        else nodataRepos.push(repo);
       }
     }
 

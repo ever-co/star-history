@@ -66,6 +66,12 @@ beforeEach(() => {
     })
 })
 
+test("the combined owner/* chart is served only where the Host lists that wildcard", async () => {
+    assert.deepEqual(await rejectedRepos(HOST, ["ever-co/*", "ever-co/gauzy"]), [])
+    assert.deepEqual(await rejectedRepos(HOST, ["someone-else/*", "*/*"]), ["someone-else/*", "*/*"])
+    assert.deepEqual(await rejectedRepos("stats-github.cloc.com", ["cloc-co/*", "ever-co/*"]), ["cloc-co/*", "ever-co/*"])
+})
+
 test("isValidRepoName accepts GitHub names and rejects anything that could bend a URL", () => {
     for (const ok of ["ever-co/gauzy", "Ever-Co/Ever.Gauzy", "a/b", "ever-works/.github", "x/a_b-c.d"]) {
         assert.equal(isValidRepoName(ok), true, ok)
