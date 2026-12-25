@@ -34,6 +34,8 @@ badges are backed by our own PAT quota and our own uptime.
 | `frontend/components/ThemeToggle.tsx` | **New.** light → dark → system. |
 | `backend/main.ts` | Adds `GET /api/star-data` (allowlisted JSON star data). |
 | `ever/seed-gh-data.mjs` | **New.** Builds `gh/data/*.json` from the allowlist via the GitHub REST API, replacing upstream's BigQuery pipeline (which we have no access to). |
+| `ever/star-totals.mjs` | **New.** Adds up the star history of an owner's repos for the seed script. See "The combined chart". |
+| `shared/common/owner-total.ts`, `backend/owner-totals.ts` | **New.** The `owner/*` series: its name, label and data. |
 | `ever/nginx.conf` | **New.** Serves the frontend's static export. |
 | `backend/allowlist.ts` | **New.** Loads the allowlist and answers "may this Host see this repo". |
 | `backend/main.ts` | Allowlist gate on `/svg`; allowlist status in `/healthz`; `PORT` is configurable; `Cache-Control` derives from the cache TTL. |
@@ -43,6 +45,8 @@ badges are backed by our own PAT quota and our own uptime.
 | `frontend/Dockerfile` | **Rewritten** — see below. |
 | `frontend/helpers/consts.tsx` | `SITE_URL` / `API_URL` are build-time configurable; adds `absoluteApiUrl()`. |
 | `frontend/components/EmbedMarkdownSection.tsx` | Uses `absoluteApiUrl()` so copied embed snippets stay absolute. |
+| `frontend/components/GenerateEmbedCodeDialog.tsx` | The Embed button shows that README snippet; upstream's asked for a GitHub token and pointed at an `/embed` page this instance does not have. |
+| `frontend/pages/index.tsx` | Charts the brand's `defaultSeries` when the URL names no repo. |
 | `frontend/next-sitemap.config.js` | `siteUrl` follows `NEXT_PUBLIC_SITE_URL`. |
 | `.dockerignore` | **New.** See below. |
 | `.gitignore` | `gh/data/*.json` is now committed (we generate it, upstream doesn't). |
@@ -161,6 +165,23 @@ GITHUB_TOKEN=<pat-with-public_repo> node ever/seed-gh-data.mjs
 
 Repos the token cannot see are skipped with a warning rather than failing the run — that is how
 `cloc-co/zero` behaves while it is still private.
+
+## The combined chart (`owner/*`)
+
+`owner/*` is one line with the stars of **all** of an owner's public repos added up, forks and archived ones
+included. It goes wherever a repo name goes, alone or next to repos:
+
+```markdown
+[![Star History Chart](https://stats-github.ever.co/svg?repos=ever-co/*&type=date)](https://stats-github.ever.co/#ever-co/*&type=date)
+```
+
+- `stats-github.ever.co` opens on `ever-co/*` when the URL names no repo (`defaultSeries` in `brand.ts`).
+- A Host answers for `owner/*` only if its allowlist has that same wildcard.
+- The numbers come from `gh/data/star-totals.json`, written by the daily refresh, so they are at most about a
+  day old and a new repo joins with the next refresh. The backend does not add the repos up itself: that is
+  ~465 GitHub requests for `ever-co` per pod, and two pods starting together would pass GitHub's limit of 900
+  a minute, which stops every other chart too.
+- If one repo's history cannot be read, the refresh keeps the previous total: a sum that misses a repo is wrong.
 
 ## Configuration
 
