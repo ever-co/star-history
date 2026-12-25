@@ -13,6 +13,7 @@ import drawLegend from "./utils/drawLegend"
 import { drawWatermark } from "./utils/drawWatermark"
 import getFormatTimeline, { getTimestampFormatUnit } from "./utils/getFormatTimeline"
 import { D3Selection, Position, LegendPosition, colors, darkColors } from "./types"
+import { ownerOfLabel } from "../common/owner-total"
 
 const margin = {
     top: 50,
@@ -222,7 +223,7 @@ const XYChart = (
     drawWatermark(svgChart, chartWidth, chartHeight, watermark);
 
     if (title) {
-        if (uniq(datasets.map((d) => d.label.split("/")[0])).length === 1) {
+        if (uniq(datasets.map((d) => ownerOfLabel(d.label))).length === 1) {
             drawTitle(d3Selection, title, datasets[0].logo, options.strokeColor, options.chartWidth)
         } else {
             drawTitle(d3Selection, title, "", options.strokeColor, options.chartWidth)
