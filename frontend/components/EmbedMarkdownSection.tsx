@@ -4,6 +4,16 @@ import utils from "@shared/common/utils"
 import toast from "../helpers/toast"
 import { SketchStarIcon } from "./SketchIcons"
 import { absoluteApiUrl } from "../helpers/consts"
+import { isOwnerTotal, ownerOf } from "@shared/common/owner-total"
+
+const readmeOf = (series: string) => {
+    if (isOwnerTotal(series)) {
+        const owner = ownerOf(series)
+        // An organisation's page on GitHub shows this file.
+        return { name: `the ${owner} organization's`, url: `https://github.com/${owner}/.github/blob/HEAD/profile/README.md` }
+    }
+    return { name: series.split("/")[1], url: `https://github.com/${series}/blob/HEAD/README.md` }
+}
 
 const EmbedChart: React.FC = () => {
     const store = useAppStore()
@@ -13,7 +23,7 @@ const EmbedChart: React.FC = () => {
         setSingleRepo(store.repos.length === 1 ? store.repos[0] : null)
     }, [store.repos])
 
-    const repoText = singleRepo ? singleRepo.split("/")[1] : "your repository's"
+    const readme = singleRepo ? readmeOf(singleRepo) : null
 
     const buildQueryParams = (theme?: string) => {
         const type = store.chartMode === "Date" ? "date" : "timeline"
@@ -43,11 +53,11 @@ const EmbedChart: React.FC = () => {
     }
 
     return (
-        <div className="w-full h-auto mb-12 px-3 mx-auto max-w-4xl flex flex-col justify-start items-center">
+        <div className="w-full h-auto px-3 mx-auto max-w-4xl flex flex-col justify-start items-center">
             <p className="leading-8 mb-3">
-                <SketchStarIcon size={18} /> Show real-time chart on {repoText}{" "}
-                {singleRepo ? (
-                    <a className="link-mono" href={`https://github.com/${singleRepo}/blob/master/README.md`} target="_blank">
+                <SketchStarIcon size={18} /> Show this chart on {readme ? readme.name : "your repository's"}{" "}
+                {readme ? (
+                    <a className="link-mono" href={readme.url} target="_blank">
                         README.md
                     </a>
                 ) : (
@@ -74,7 +84,7 @@ const EmbedChart: React.FC = () => {
                     </p>
                     <div className="bg-gray-100" style={{ width: "1px" }} />
                     <p
-                        className="text-center py-4 bg-gray-200 text-dark font-mono rounded-b-md cursor-pointer hover:bg-gray-300"
+                        className="text-center py-4 px-3 bg-gray-200 text-dark font-mono rounded-b-md cursor-pointer hover:bg-gray-300"
                         style={{
                             width: "30%",
                             minWidth: "max-content",

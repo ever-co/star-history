@@ -14,6 +14,11 @@
  *   weekly-ranking.json - new stars in the last 7 days
  *   star-count.json     - star-tier pyramid
  *
+ * and one of our own:
+ *
+ *   star-totals.json    - per "owner/*" entry, the star history of ALL its public repos (forks and
+ *                         archived ones too) added up, for the combined "owner/*" chart
+ *
  * Run: GITHUB_TOKEN=<pat> node ever/seed-gh-data.mjs
  * Runs DAILY in CI (.github/workflows/ever-refresh-data.yml), which commits the result
  * and rebuilds the images — the pages bake this data in at build time, so without
@@ -27,6 +32,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { sumOf, sumWeeks } from "./star-totals.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
@@ -93,20 +99,33 @@ const countViaLastPage = async (path, accept) => {
   return Array.isArray(body) ? body.length : 0;
 };
 
+const fetchedWeeks = new Map();
+
 /**
- * Every day of a repo's star history, oldest first: [{ t: ms, n: stars that day }].
+ * Every week of a repo's star history, oldest first, fetched once a run: the weekly numbers and
+ * the owner's combined history both need it.
  * From GET /repos/{repo}/stargazers/history (public since 2026-09-04): weeks, newest first,
- * 30 a page, each with a Sunday-first `days` array. Days after now are dropped.
+ * 30 a page, each with a Sunday-first `days` array.
  */
-const starHistoryDays = async (repo) => {
+const starHistoryWeeks = async (repo) => {
+  const key = repo.toLowerCase();
+  if (fetchedWeeks.has(key)) return fetchedWeeks.get(key);
+
   const first = await gh(`/repos/${repo}/stargazers/history?per_page=30`, { raw: true });
   const pages = Math.min(lastPageOf(first), 100);
   const weeks = [...(await first.json())];
   for (let page = 2; page <= pages; page++) {
     weeks.push(...(await gh(`/repos/${repo}/stargazers/history?per_page=30&page=${page}`)));
   }
+  weeks.sort((a, b) => a.week - b.week);
+  fetchedWeeks.set(key, weeks);
+  return weeks;
+};
+
+/** Every day of a repo's star history, oldest first: [{ t: ms, n: stars that day }]. Days after now are dropped. */
+const starHistoryDays = async (repo) => {
   const days = [];
-  for (const w of weeks.sort((a, b) => a.week - b.week)) {
+  for (const w of await starHistoryWeeks(repo)) {
     w.days.forEach((n, d) => {
       const t = w.week * 1000 + d * DAY_MS;
       if (t <= NOW.getTime()) days.push({ t, n: Number(n) || 0 });
@@ -204,13 +223,15 @@ const metric = async (repo, label, fetchIt, kept) => {
 // --- collect the allowlisted repos (union across hosts, deduped) ---------------
 
 /**
- * An owner's public repos that belong in the UI: not forks (someone else's project), not
+ * Whether a public repo belongs in the UI: not a fork (someone else's project), not
  * archived, and with at least SEED_MIN_STARS stars, so the hundreds of zero-star data repos
  * under ever-works do not bury the products. The backend still charts every public repo of a
  * wildcard owner; this only decides which get a card, a page and a leaderboard row.
  */
 const SEED_MIN_STARS = Number(process.env.SEED_MIN_STARS ?? 1);
-const listOwnerRepos = async (owner) => {
+const belongsInUi = (r) => !r.fork && !r.archived && r.stargazers_count >= SEED_MIN_STARS;
+
+const listPublicRepos = async (owner) => {
   const found = [];
   for (const base of [`/orgs/${owner}/repos?type=public`, `/users/${owner}/repos?type=owner`]) {
     try {
@@ -226,7 +247,7 @@ const listOwnerRepos = async (owner) => {
       throw err;
     }
   }
-  return found.filter((r) => r.private === false && !r.fork && !r.archived && r.stargazers_count >= SEED_MIN_STARS);
+  return found.filter((r) => r.private === false);
 };
 
 const allowlist = JSON.parse(readFileSync(join(HERE, "allowlist.json"), "utf-8"));
@@ -236,8 +257,11 @@ const wanted = entries.filter((r) => !r.endsWith("/*"));
 // The listing already holds each repo's metadata (the same object GET /repos/{name} returns
 // for these fields), so a listed repo skips that call: ~100 fewer requests a run.
 const listedMeta = new Map();
+const publicReposOf = new Map();
 for (const owner of wildcardOwners) {
-  const listed = await listOwnerRepos(owner);
+  const publicRepos = await listPublicRepos(owner);
+  publicReposOf.set(owner, publicRepos);
+  const listed = publicRepos.filter(belongsInUi);
   console.log(`${owner}/*: ${listed.length} public repos (not forks, not archived, ${SEED_MIN_STARS}+ stars)`);
   for (const r of listed) {
     const name = r.full_name.toLowerCase();
@@ -328,6 +352,43 @@ if (collected.length === 0) {
   process.exit(1);
 }
 
+// --- combined star history of each wildcard owner ------------------------------
+
+const combinedHistory = async (publicRepos) => {
+  const histories = [];
+  for (const repo of publicRepos) {
+    if (repo.stargazers_count > 0) histories.push(await starHistoryWeeks(repo.full_name));
+  }
+  const weeks = sumWeeks(histories);
+  return {
+    avatar_url: publicRepos[0].owner.avatar_url,
+    repos: publicRepos.length,
+    stars_total: sumOf(weeks.map((w) => w.total)),
+    weeks,
+  };
+};
+
+let previousTotals = {};
+try {
+  previousTotals = JSON.parse(readFileSync(join(DATA_DIR, "star-totals.json"), "utf-8")).owners ?? {};
+} catch {
+  // first run: nothing to carry forward
+}
+
+const starTotals = {};
+for (const [owner, publicRepos] of publicReposOf) {
+  if (publicRepos.length === 0) continue;
+  try {
+    starTotals[owner] = await combinedHistory(publicRepos);
+  } catch (err) {
+    // A total that misses one repo would be a wrong number, so keep the last complete one.
+    if (!previousTotals[owner]) throw new Error(`combined history of ${owner}: ${err.message} (no previous one to keep)`);
+    console.warn(`  ! combined history of ${owner}: ${err.message} — keeping the previous one`);
+    starTotals[owner] = previousTotals[owner];
+  }
+  console.log(`${owner}/*: ${starTotals[owner].stars_total}★ over ${starTotals[owner].repos} public repos`);
+}
+
 // --- rank WITHIN each owner, radar scores against fixed benchmarks -------------
 // Each host serves exactly one owner, so ranking across owners put ever-works repos into
 // stats-github.ever.co's "#n of 20" and its prev/next links.
@@ -407,8 +468,8 @@ const tiers = TIERS.map((t) => ({
 })).filter((t) => t.threshold === 0 || t.count > 0);
 
 mkdirSync(DATA_DIR, { recursive: true });
-const write = (file, data) => {
-  writeFileSync(join(DATA_DIR, file), JSON.stringify(data, null, 2) + "\n");
+const write = (file, data, indent = 2) => {
+  writeFileSync(join(DATA_DIR, file), JSON.stringify(data, null, indent) + "\n");
   console.log(`  wrote gh/data/${file}`);
 };
 
@@ -424,5 +485,7 @@ write("weekly-ranking.json", {
     .sort((a, b) => b.new_stars - a.new_stars),
 });
 write("star-count.json", { updated_at, tiers });
+// Not indented: ~10 years of daily counts would be thousands of lines.
+write("star-totals.json", { updated_at, owners: starTotals }, 0);
 
 console.log(`Done — ${repos.length} repos seeded.`);

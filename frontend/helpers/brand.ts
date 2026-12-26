@@ -22,6 +22,8 @@ export interface Brand {
     site: string
     /** GitHub org whose repos this host serves. */
     org: string
+    /** What the home page charts when the URL names no repo. Unset = nothing until one is added. */
+    defaultSeries?: string
     /** Accent gradient, used for the logo mark and highlights. */
     accentFrom: string
     accentTo: string
@@ -47,6 +49,7 @@ export const BRANDS: Record<BrandId, Brand> = {
         tagline: "Star history for Ever open-source platforms",
         site: "https://ever.co",
         org: "ever-co",
+        defaultSeries: "ever-co/*",
         accentFrom: "#5B33D6",
         accentTo: "#EC4899",
         legalSite: "https://ever.co",

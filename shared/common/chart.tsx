@@ -1,6 +1,7 @@
 import { XYChartData, XYData } from "../packages/xy-chart"
 import { ChartMode, RepoStarData, RepoData } from "../types/chart"
 import api from "./api"
+import { seriesLabel } from "./owner-total"
 import utils from "./utils"
 
 export interface ChartDataOptions {
@@ -229,7 +230,7 @@ export const convertDataToChartData = (repoData: RepoData[], chartMode: ChartMod
             }
 
             return {
-                label: repo,
+                label: seriesLabel(repo),
                 logo: logoUrl,
                 data: chartData
             }
@@ -254,7 +255,7 @@ export const convertDataToChartData = (repoData: RepoData[], chartMode: ChartMod
             }
 
             return {
-                label: repo,
+                label: seriesLabel(repo),
                 logo: logoUrl,
                 data: chartData
             }

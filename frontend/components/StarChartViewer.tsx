@@ -356,7 +356,7 @@ function StarChartViewer({ compact = false }: StarChartViewerProps) {
                 )}
                 {!compact && state.chartData && (
                     <>
-                        <div className="absolute top-0 left-1 p-2 flex flex-row">
+                        <div className="sm:absolute sm:top-0 sm:left-1 sm:p-2 flex flex-row">
                             <div className="flex flex-row justify-center items-center rounded leading-8 text-sm px-3 z-10 text-dark dark:text-gray-200 select-none">
                                 <span className="mr-2">Legend</span>
                                 <label className="mr-2 cursor-pointer hover:opacity-80 flex items-center">
@@ -381,7 +381,7 @@ function StarChartViewer({ compact = false }: StarChartViewerProps) {
                                 </label>
                             </div>
                         </div>
-                        <div className="absolute top-0 right-1 p-2 flex flex-row">
+                        <div className="sm:absolute sm:top-0 sm:right-1 sm:p-2 flex flex-row">
                             <div
                                 className="flex flex-row justify-center items-center rounded leading-8 text-sm px-3 cursor-pointer z-10 text-dark dark:text-gray-200 select-none hover:bg-gray-100 dark:hover:bg-white/10"
                                 onClick={handleToggleLogScaleBtnClick}

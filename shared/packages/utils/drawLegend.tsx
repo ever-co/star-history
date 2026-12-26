@@ -1,5 +1,6 @@
 import { D3Selection, LegendPosition } from "../types"
 import uniq from "lodash/uniq"
+import { ownerOfLabel } from "../../common/owner-total"
 
 interface DrawLegendConfig {
     items: {
@@ -27,7 +28,7 @@ const drawLegend = (selection: D3Selection, { items, strokeColor, backgroundColo
     const textLayer = legend.append("svg")
     let maxTextLength = 0
     // If repos have more than one unique owner, draw logo before legend.
-    const shouldDrawLogo = uniq(items.map((i) => i.text.split("/")[0])).length > 1
+    const shouldDrawLogo = uniq(items.map((i) => ownerOfLabel(i.text))).length > 1
 
     // Calculate background dimensions first
     items.forEach((item) => {
@@ -48,6 +49,8 @@ const drawLegend = (selection: D3Selection, { items, strokeColor, backgroundColo
     }
 
     items.forEach((item, i) => {
+        // A space or a bracket in the id would break the url(#…) reference to it.
+        const clipId = `clip-circle-title-${item.text.replace(/[^\w./-]/g, "-")}`
         // draw color dot
         textLayer
             .append("rect")
@@ -63,7 +66,7 @@ const drawLegend = (selection: D3Selection, { items, strokeColor, backgroundColo
             textLayer
                 .append("defs")
                 .append("clipPath")
-                .attr("id", `clip-circle-title-${item.text}`)
+                .attr("id", clipId)
                 .append("circle")
                 .attr("r", logoSize / 2)
                 .attr("cx", legendX + legendXPadding + colorBlockWidth + legendXPadding + logoSize / 2)
@@ -75,7 +78,7 @@ const drawLegend = (selection: D3Selection, { items, strokeColor, backgroundColo
                 .attr("height", logoSize)
                 .attr("width", logoSize)
                 .attr("href", item.logo)
-                .attr("clip-path", `url(#clip-circle-title-${item.text})`)
+                .attr("clip-path", `url(#${clipId})`)
         }
         // draw text
         textLayer

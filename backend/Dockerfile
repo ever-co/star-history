@@ -23,7 +23,7 @@ COPY shared/ ./shared/
 COPY backend/ ./backend/
 
 # Copy gh data (committed in this fork — see ever/seed-gh-data.mjs)
-COPY gh/data/repos.json ./gh/data/repos.json
+COPY gh/data/repos.json gh/data/star-totals.json ./gh/data/
 
 # Ever fork: the per-Host repo allowlist. backend/allowlist.ts resolves this as
 # process.cwd()/../ever/allowlist.json, i.e. /app/ever/allowlist.json, since the

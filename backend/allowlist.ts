@@ -22,6 +22,9 @@
  *   - with no successful read in MAX_AGE_MS the answer is "no" (fail closed): a failed re-read
  *     keeps the last good one only that long, so a repo made private during an outage stops.
  *
+ * A request may also name "owner/*" itself (the combined chart). That is allowed where the Host
+ * lists the same wildcard, and only ever adds up public repos (ever/seed-gh-data.mjs).
+ *
  * Callers must use normalizeRepo() and then the SAME normalized names for the cache key and
  * the GitHub URL. Any name that is not a valid GitHub "owner/repo" is rejected, so "..", "/"
  * or "?" can never reach a GitHub API URL built from it.
@@ -33,6 +36,7 @@ import * as fs from "fs";
 import * as path from "path";
 import logger from "./logger.js";
 import { getNextToken, markTokenExhausted } from "./token.js";
+import { isOwnerTotal } from "../shared/common/owner-total.js";
 
 interface AllowlistConfig {
   default?: string[];
@@ -311,6 +315,7 @@ export const ownerListingStats = (): Record<string, { publicRepos: number | null
 
 /** `repo` must already be normalized. */
 const isAllowed = async (patterns: string[], repo: string): Promise<boolean> => {
+  if (isOwnerTotal(repo)) return patterns.includes(repo);
   if (!isValidRepoName(repo)) return false;
   if (patterns.includes(repo)) return exactEntryIsPublic(repo);
   const owner = ownerOf(repo);
