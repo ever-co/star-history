@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 22,
-      "stars_total": 8982
+      "new_stars": 21,
+      "stars_total": 8984
     },
     {
       "name": "ever-works/awesome-startup-books",
       "new_stars": 9,
-      "stars_total": 174
+      "stars_total": 175
     },
     {
       "name": "ever-co/works",
@@ -18,7 +18,7 @@
     },
     {
       "name": "ever-co/jobs",
-      "new_stars": 5,
+      "new_stars": 4,
       "stars_total": 149
     },
     {
@@ -42,9 +42,9 @@
       "stars_total": 67
     },
     {
-      "name": "ever-works/awesome-mcp-servers-data",
+      "name": "ever-works/awesome-affiliate-marketing-data",
       "new_stars": 1,
-      "stars_total": 7
+      "stars_total": 1
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -150,6 +150,11 @@
       "name": "ever-co/handbook",
       "new_stars": 0,
       "stars_total": 11
+    },
+    {
+      "name": "ever-works/awesome-mcp-servers-data",
+      "new_stars": 0,
+      "stars_total": 7
     },
     {
       "name": "ever-co/gauzy-agent",

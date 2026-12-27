@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8982
+      "stars_total": 8984
     },
     {
       "name": "ever-co/traduora",
@@ -27,7 +27,7 @@
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 174
+      "stars_total": 175
     },
     {
       "name": "ever-co/jobs",
@@ -415,6 +415,10 @@
     },
     {
       "name": "ever-works/awesome-uptime-monitoring",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-affiliate-marketing-data",
       "stars_total": 1
     },
     {
