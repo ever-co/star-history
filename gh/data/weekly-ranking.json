@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "repos": [
     {
       "name": "ever-co/gauzy",
       "new_stars": 21,
-      "stars_total": 8984
-    },
-    {
-      "name": "ever-works/awesome-startup-books",
-      "new_stars": 9,
-      "stars_total": 175
+      "stars_total": 8985
     },
     {
       "name": "ever-co/works",
       "new_stars": 8,
       "stars_total": 219
+    },
+    {
+      "name": "ever-works/awesome-startup-books",
+      "new_stars": 6,
+      "stars_total": 175
     },
     {
       "name": "ever-co/jobs",
@@ -24,7 +24,12 @@
     {
       "name": "ever-co/traduora",
       "new_stars": 3,
-      "stars_total": 2143
+      "stars_total": 2144
+    },
+    {
+      "name": "ever-co/demand",
+      "new_stars": 2,
+      "stars_total": 1878
     },
     {
       "name": "ever-co/teams",
@@ -32,9 +37,14 @@
       "stars_total": 618
     },
     {
-      "name": "ever-co/demand",
+      "name": "ever-works/awesome-time-tracking",
       "new_stars": 1,
-      "stars_total": 1877
+      "stars_total": 247
+    },
+    {
+      "name": "ever-works/awesome-mcp-servers",
+      "new_stars": 1,
+      "stars_total": 144
     },
     {
       "name": "ever-co/opensaas",
@@ -42,19 +52,14 @@
       "stars_total": 67
     },
     {
+      "name": "ever-works/awesome-rust-ai-libraries",
+      "new_stars": 1,
+      "stars_total": 29
+    },
+    {
       "name": "ever-works/awesome-affiliate-marketing-data",
       "new_stars": 1,
       "stars_total": 1
-    },
-    {
-      "name": "ever-works/awesome-time-tracking",
-      "new_stars": 0,
-      "stars_total": 246
-    },
-    {
-      "name": "ever-works/awesome-mcp-servers",
-      "new_stars": 0,
-      "stars_total": 143
     },
     {
       "name": "ever-co/api-starter-kit",
@@ -73,11 +78,6 @@
     },
     {
       "name": "ever-co/gauzy-pulumi",
-      "new_stars": 0,
-      "stars_total": 28
-    },
-    {
-      "name": "ever-works/awesome-rust-ai-libraries",
       "new_stars": 0,
       "stars_total": 28
     },

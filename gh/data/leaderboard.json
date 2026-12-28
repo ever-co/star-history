@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8984
+      "stars_total": 8985
     },
     {
       "name": "ever-co/traduora",
-      "stars_total": 2143
+      "stars_total": 2144
     },
     {
       "name": "ever-co/demand",
-      "stars_total": 1877
+      "stars_total": 1878
     },
     {
       "name": "ever-co/teams",
@@ -19,7 +19,7 @@
     },
     {
       "name": "ever-works/awesome-time-tracking",
-      "stars_total": 246
+      "stars_total": 247
     },
     {
       "name": "ever-co/works",
@@ -35,7 +35,7 @@
     },
     {
       "name": "ever-works/awesome-mcp-servers",
-      "stars_total": 143
+      "stars_total": 144
     },
     {
       "name": "ever-co/opensaas",
@@ -54,11 +54,11 @@
       "stars_total": 29
     },
     {
-      "name": "ever-co/gauzy-pulumi",
-      "stars_total": 28
+      "name": "ever-works/awesome-rust-ai-libraries",
+      "stars_total": 29
     },
     {
-      "name": "ever-works/awesome-rust-ai-libraries",
+      "name": "ever-co/gauzy-pulumi",
       "stars_total": 28
     },
     {
