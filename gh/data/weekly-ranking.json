@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 21,
-      "stars_total": 8985
+      "new_stars": 24,
+      "stars_total": 8991
     },
     {
       "name": "ever-co/works",
-      "new_stars": 8,
-      "stars_total": 219
+      "new_stars": 6,
+      "stars_total": 220
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "new_stars": 6,
-      "stars_total": 175
+      "new_stars": 4,
+      "stars_total": 176
     },
     {
       "name": "ever-co/jobs",
@@ -23,7 +23,7 @@
     },
     {
       "name": "ever-co/traduora",
-      "new_stars": 3,
+      "new_stars": 2,
       "stars_total": 2144
     },
     {
@@ -38,8 +38,33 @@
     },
     {
       "name": "ever-works/awesome-time-tracking",
-      "new_stars": 1,
-      "stars_total": 247
+      "new_stars": 2,
+      "stars_total": 248
+    },
+    {
+      "name": "ever-co/ops",
+      "new_stars": 2,
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/zero",
+      "new_stars": 2,
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/one",
+      "new_stars": 2,
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/fire",
+      "new_stars": 2,
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/pinler",
+      "new_stars": 2,
+      "stars_total": 2
     },
     {
       "name": "ever-works/awesome-mcp-servers",
@@ -55,6 +80,21 @@
       "name": "ever-works/awesome-rust-ai-libraries",
       "new_stars": 1,
       "stars_total": 29
+    },
+    {
+      "name": "ever-co/pay",
+      "new_stars": 1,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/now",
+      "new_stars": 1,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/fire-kb",
+      "new_stars": 1,
+      "stars_total": 1
     },
     {
       "name": "ever-works/awesome-affiliate-marketing-data",

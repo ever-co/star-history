@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8985
+      "stars_total": 8991
     },
     {
       "name": "ever-co/traduora",
@@ -19,15 +19,15 @@
     },
     {
       "name": "ever-works/awesome-time-tracking",
-      "stars_total": 247
+      "stars_total": 248
     },
     {
       "name": "ever-co/works",
-      "stars_total": 219
+      "stars_total": 220
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 175
+      "stars_total": 176
     },
     {
       "name": "ever-co/jobs",
@@ -274,6 +274,26 @@
       "stars_total": 2
     },
     {
+      "name": "ever-co/ops",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/zero",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/one",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/fire",
+      "stars_total": 2
+    },
+    {
+      "name": "ever-co/pinler",
+      "stars_total": 2
+    },
+    {
       "name": "ever-works/awesome-remote-team-tools-data",
       "stars_total": 2
     },
@@ -379,6 +399,18 @@
     },
     {
       "name": "ever-co/works-desktop",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/pay",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/now",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/fire-kb",
       "stars_total": 1
     },
     {
