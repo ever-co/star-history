@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8991
+      "stars_total": 8995
     },
     {
       "name": "ever-co/traduora",
-      "stars_total": 2144
+      "stars_total": 2143
     },
     {
       "name": "ever-co/demand",
@@ -27,7 +27,7 @@
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 176
+      "stars_total": 178
     },
     {
       "name": "ever-co/jobs",
@@ -79,7 +79,7 @@
     },
     {
       "name": "ever-works/directory-web-template",
-      "stars_total": 22
+      "stars_total": 23
     },
     {
       "name": "ever-co/gauzy-server",
@@ -118,11 +118,27 @@
       "stars_total": 11
     },
     {
+      "name": "ever-co/one",
+      "stars_total": 7
+    },
+    {
       "name": "ever-works/awesome-mcp-servers-data",
       "stars_total": 7
     },
     {
       "name": "ever-co/gauzy-agent",
+      "stars_total": 6
+    },
+    {
+      "name": "ever-co/ops",
+      "stars_total": 6
+    },
+    {
+      "name": "ever-co/zero",
+      "stars_total": 6
+    },
+    {
+      "name": "ever-co/fire",
       "stars_total": 6
     },
     {
@@ -139,6 +155,18 @@
     },
     {
       "name": "ever-co/gauzy-mcp-server",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-co/pay",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-co/now",
+      "stars_total": 5
+    },
+    {
+      "name": "ever-co/pinler",
       "stars_total": 5
     },
     {
@@ -178,6 +206,14 @@
       "stars_total": 4
     },
     {
+      "name": "ever-co/gauzy-ai",
+      "stars_total": 4
+    },
+    {
+      "name": "ever-co/fire-kb",
+      "stars_total": 4
+    },
+    {
       "name": "ever-works/awesome-time-tracking-data",
       "stars_total": 4
     },
@@ -199,10 +235,6 @@
     },
     {
       "name": "ever-co/gauzy-plugins-plane",
-      "stars_total": 3
-    },
-    {
-      "name": "ever-co/gauzy-ai",
       "stars_total": 3
     },
     {
@@ -274,26 +306,6 @@
       "stars_total": 2
     },
     {
-      "name": "ever-co/ops",
-      "stars_total": 2
-    },
-    {
-      "name": "ever-co/zero",
-      "stars_total": 2
-    },
-    {
-      "name": "ever-co/one",
-      "stars_total": 2
-    },
-    {
-      "name": "ever-co/fire",
-      "stars_total": 2
-    },
-    {
-      "name": "ever-co/pinler",
-      "stars_total": 2
-    },
-    {
       "name": "ever-works/awesome-remote-team-tools-data",
       "stars_total": 2
     },
@@ -350,6 +362,10 @@
       "stars_total": 2
     },
     {
+      "name": "ever-works/awesome-ai-tools",
+      "stars_total": 2
+    },
+    {
       "name": "ever-co/moppaza-website",
       "stars_total": 1
     },
@@ -399,18 +415,6 @@
     },
     {
       "name": "ever-co/works-desktop",
-      "stars_total": 1
-    },
-    {
-      "name": "ever-co/pay",
-      "stars_total": 1
-    },
-    {
-      "name": "ever-co/now",
-      "stars_total": 1
-    },
-    {
-      "name": "ever-co/fire-kb",
       "stars_total": 1
     },
     {
@@ -471,10 +475,6 @@
     },
     {
       "name": "ever-works/awesome-startup-tools",
-      "stars_total": 1
-    },
-    {
-      "name": "ever-works/awesome-ai-tools",
       "stars_total": 1
     },
     {
