@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "new_stars": 24,
-      "stars_total": 8995
+      "new_stars": 22,
+      "stars_total": 8997
     },
     {
       "name": "ever-co/one",
       "new_stars": 7,
       "stars_total": 7
+    },
+    {
+      "name": "ever-works/awesome-startup-books",
+      "new_stars": 6,
+      "stars_total": 179
     },
     {
       "name": "ever-co/ops",
@@ -25,11 +30,6 @@
       "name": "ever-co/fire",
       "new_stars": 6,
       "stars_total": 6
-    },
-    {
-      "name": "ever-works/awesome-startup-books",
-      "new_stars": 5,
-      "stars_total": 178
     },
     {
       "name": "ever-co/pay",
@@ -52,39 +52,34 @@
       "stars_total": 4
     },
     {
-      "name": "ever-co/works",
-      "new_stars": 3,
-      "stars_total": 220
-    },
-    {
-      "name": "ever-co/traduora",
-      "new_stars": 2,
-      "stars_total": 2143
-    },
-    {
-      "name": "ever-co/demand",
-      "new_stars": 2,
-      "stars_total": 1878
-    },
-    {
       "name": "ever-works/awesome-time-tracking",
       "new_stars": 2,
       "stars_total": 248
     },
     {
-      "name": "ever-co/jobs",
+      "name": "ever-works/awesome-mcp-servers",
       "new_stars": 2,
-      "stars_total": 149
+      "stars_total": 145
+    },
+    {
+      "name": "ever-co/traduora",
+      "new_stars": 1,
+      "stars_total": 2143
+    },
+    {
+      "name": "ever-co/demand",
+      "new_stars": 1,
+      "stars_total": 1878
     },
     {
       "name": "ever-co/teams",
       "new_stars": 1,
-      "stars_total": 618
+      "stars_total": 619
     },
     {
-      "name": "ever-works/awesome-mcp-servers",
+      "name": "ever-co/works",
       "new_stars": 1,
-      "stars_total": 144
+      "stars_total": 220
     },
     {
       "name": "ever-works/awesome-rust-ai-libraries",
@@ -110,6 +105,16 @@
       "name": "ever-works/awesome-affiliate-marketing-data",
       "new_stars": 1,
       "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-open-source-alternatives-data",
+      "new_stars": 1,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-co/jobs",
+      "new_stars": 0,
+      "stars_total": 149
     },
     {
       "name": "ever-co/opensaas",
