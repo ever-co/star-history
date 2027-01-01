@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "repos": [
     {
       "name": "ever-co/gauzy",
-      "stars_total": 8997
+      "stars_total": 8999
     },
     {
       "name": "ever-co/traduora",
@@ -15,7 +15,7 @@
     },
     {
       "name": "ever-co/teams",
-      "stars_total": 619
+      "stars_total": 620
     },
     {
       "name": "ever-works/awesome-time-tracking",
@@ -23,11 +23,11 @@
     },
     {
       "name": "ever-co/works",
-      "stars_total": 220
+      "stars_total": 221
     },
     {
       "name": "ever-works/awesome-startup-books",
-      "stars_total": 179
+      "stars_total": 180
     },
     {
       "name": "ever-co/jobs",
@@ -50,11 +50,11 @@
       "stars_total": 38
     },
     {
-      "name": "ever-works/awesome-vector-databases",
-      "stars_total": 29
+      "name": "ever-works/awesome-rust-ai-libraries",
+      "stars_total": 30
     },
     {
-      "name": "ever-works/awesome-rust-ai-libraries",
+      "name": "ever-works/awesome-vector-databases",
       "stars_total": 29
     },
     {
@@ -119,18 +119,18 @@
     },
     {
       "name": "ever-co/one",
-      "stars_total": 7
+      "stars_total": 8
     },
     {
       "name": "ever-works/awesome-mcp-servers-data",
+      "stars_total": 8
+    },
+    {
+      "name": "ever-co/ops",
       "stars_total": 7
     },
     {
       "name": "ever-co/gauzy-agent",
-      "stars_total": 6
-    },
-    {
-      "name": "ever-co/ops",
       "stars_total": 6
     },
     {
@@ -462,6 +462,10 @@
       "stars_total": 1
     },
     {
+      "name": "ever-works/awesome-restaurant-software",
+      "stars_total": 1
+    },
+    {
       "name": "ever-works/awesome-legal-tech",
       "stars_total": 1
     },
@@ -471,6 +475,10 @@
     },
     {
       "name": "ever-works/awesome-ai-startups-data",
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-ai-agents",
       "stars_total": 1
     },
     {
