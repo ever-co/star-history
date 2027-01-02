@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "repos": [
     {
       "name": "ever-co/gauzy",
       "new_stars": 23,
-      "stars_total": 8999
+      "stars_total": 9001
     },
     {
       "name": "ever-co/one",
@@ -12,14 +12,14 @@
       "stars_total": 8
     },
     {
+      "name": "ever-works/awesome-startup-books",
+      "new_stars": 7,
+      "stars_total": 182
+    },
+    {
       "name": "ever-co/ops",
       "new_stars": 7,
       "stars_total": 7
-    },
-    {
-      "name": "ever-works/awesome-startup-books",
-      "new_stars": 6,
-      "stars_total": 180
     },
     {
       "name": "ever-co/zero",
@@ -105,11 +105,6 @@
       "name": "ever-works/awesome-ai-tools",
       "new_stars": 1,
       "stars_total": 2
-    },
-    {
-      "name": "ever-works/awesome-affiliate-marketing-data",
-      "new_stars": 1,
-      "stars_total": 1
     },
     {
       "name": "ever-works/awesome-restaurant-software",
@@ -583,6 +578,11 @@
     },
     {
       "name": "ever-works/awesome-uptime-monitoring",
+      "new_stars": 0,
+      "stars_total": 1
+    },
+    {
+      "name": "ever-works/awesome-affiliate-marketing-data",
       "new_stars": 0,
       "stars_total": 1
     },
